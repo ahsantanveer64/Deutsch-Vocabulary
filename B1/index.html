@@ -338,7 +338,6 @@ tr.flash td{animation:flash 2.2s ease-out}
 .spk:focus-visible{outline:2px solid var(--der);outline-offset:2px}
 .sentwrap{display:flex;gap:4px;align-items:flex-start;justify-content:space-between}
 .sentwrap .spk{margin-left:6px;margin-top:1px}
-.vsel{appearance:auto;border:0;border-left:1px solid var(--line);background:transparent;font:inherit;font-size:12.5px;color:var(--sub);padding:0 6px;margin-left:4px;max-width:150px;cursor:pointer}
 .novoice{font-size:12.5px;color:var(--die)}
 
 /* Phone: rows become cards */
@@ -438,7 +437,7 @@ table.measure th,table.measure td{white-space:nowrap!important;width:auto!import
           <button data-k="p" aria-pressed="false">+ Präp.</button>
           <button data-k="r" aria-pressed="false">sich</button>
         </div>
-        <div class="seg speed" id="speed" role="group" aria-label="Audio-Tempo"><span class="sl" aria-hidden="true"><span class="spk spkicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>Audio</span><button data-r="0.95" aria-pressed="true">Normal</button><button data-r="0.7" aria-pressed="false">Langsam</button><select id="vsel" class="vsel" aria-label="Stimme wählen" title="Stimme wählen" hidden></select></div>
+        <div class="seg speed" id="speed" role="group" aria-label="Audio-Tempo"><span class="sl" aria-hidden="true"><span class="spk spkicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>Audio</span><button data-r="0.95" aria-pressed="true">Normal</button><button data-r="0.7" aria-pressed="false">Langsam</button></div>
       </div>
     </div>
     <div class="chips" id="chips"></div>
@@ -481,15 +480,12 @@ function pickVoice(){
     if(/Katja|Conrad|Amala|Florian|Seraphina|Killian|Anna|Helena|Petra|Markus|Yannick/i.test(n)) sc += 20;
     if(/de-DE/i.test(v.lang)) sc += 10; if(/eloquence|compact|espeak/i.test(n)) sc -= 50; return sc; };
   vs.sort((a,b) => score(b) - score(a));
-  let saved = ""; try { saved = localStorage.getItem("wb-voice") || ""; } catch(e) {}
-  voice = vs.find(v => v.name === saved) || vs[0] || null;
-  const sel = document.getElementById("vsel");
-  if(sel){ sel.hidden = vs.length < 2; sel.innerHTML = vs.map(v => `<option value="${v.name.replace(/"/g,"&quot;")}"${voice && v.name===voice.name ? " selected" : ""}>${v.name.replace(/^(Microsoft|Apple)\s+/,"").replace(/\s*\(.*?\)\s*/g," ").replace(/\s+-\s+German.*$/i,"").trim()}${/natural|neural|online|premium|enhanced/i.test(v.name) ? " ★" : ""}</option>`).join(""); }
+  // Google Deutsch whenever the browser has it (Chrome, Android); otherwise the best available German voice
+  voice = vs.find(v => /google/i.test(v.name)) || vs[0] || null;
   const info = document.getElementById("voiceinfo");
   if(info && TTS && speechSynthesis.getVoices().length && !vs.length) info.innerHTML = '<span class="novoice">Keine deutsche Stimme auf diesem Gerät gefunden. Bitte in den Systemeinstellungen eine deutsche Sprachausgabe installieren.</span>';
 }
 if(TTS){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-document.addEventListener("change", e => { if(e.target.id !== "vsel") return; const v = speechSynthesis.getVoices().find(x => x.name === e.target.value); if(v){ voice = v; try { localStorage.setItem("wb-voice", v.name); } catch(err) {} const b = document.querySelector(".speed .spkicon"); if(b){ const u = new SpeechSynthesisUtterance("Hallo, so klinge ich."); u.lang = v.lang; u.voice = v; u.rate = rate; speechSynthesis.cancel(); speechSynthesis.speak(u); } } });
 function cleanWord(g){
   return g.replace(/\([^)]*\)/g," ").replace(/\.\.\./g," ").replace(/\s*\/\s*/g,", ").replace(/\s+/g," ").trim();
 }
