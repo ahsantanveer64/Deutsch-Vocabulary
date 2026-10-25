@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deutsch · Ahsan Tanveer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<style>
+:root{--page:#e2d8c3;--card:#fff;--text:#141a26;--sub:#4b5468;--muted:#8a92a3;--line:#e8e4da;--ink:#0d5c63;--ink-2:#14838c;--ink-soft:#e3f2f1;--mast-a:#d9efe9;--mast-b:#fbf9f4;--title:#12302f;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Newsreader",Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;background:var(--page) radial-gradient(color-mix(in srgb,var(--ink) 12%,transparent) 1px,transparent 1.2px) 0 0/18px 18px;color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.flag{height:15px;background:linear-gradient(180deg,#000 0 5px,#dd0000 5px 10px,#ffce00 10px 15px)}
+.mast{background:radial-gradient(1200px 300px at 85% -40%,var(--mast-a) 0,transparent 60%),linear-gradient(180deg,#fff,var(--mast-b));border-bottom:1px solid var(--line)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+.mast .wrap{padding-top:28px;padding-bottom:30px}
+.who{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:var(--ink-soft);padding:4px 10px;border-radius:999px}
+.author{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--title)}
+.avatar{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--ink),var(--ink-2));color:#fff;font-size:11px;font-weight:700}
+h1{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.08;margin:14px 0 6px;letter-spacing:-.015em;color:var(--title)}
+.deflag{display:inline-block;width:46px;height:28px;border-radius:5px;margin-right:14px;vertical-align:-2px;background:linear-gradient(180deg,#000 0 33.34%,#dd0000 33.34% 66.67%,#ffce00 66.67%);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.lede{margin:0;color:var(--sub);font-size:15px;text-wrap:balance}
+main .wrap{padding-top:32px;padding-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px;align-items:stretch}
+.lvl{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(16,24,40,.05);transition:transform .15s,box-shadow .15s,border-color .15s}
+a.lvl:hover{transform:translateY(-2px);border-color:var(--ink-2);box-shadow:0 10px 24px -12px rgba(13,92,99,.45)}
+a.lvl:focus-visible{outline:3px solid var(--ink-2);outline-offset:2px}
+.badge{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:14px;font-family:var(--serif);font-size:26px;font-weight:600;color:#fff;background:linear-gradient(135deg,var(--ink),var(--ink-2))}
+.lvl h2{font-family:var(--serif);font-size:22px;font-weight:600;margin:14px 0 4px;color:var(--title)}
+.lvl p{margin:0;color:var(--sub);font-size:14px}
+.go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:600;font-size:14px;color:var(--ink)}
+.stats{display:flex;gap:14px;margin-top:12px;font-size:13px;color:var(--muted)}
+.stats b{color:var(--title);font-weight:600}
+.lvl .top{display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit}
+.lvl .top h2{margin:0 0 2px}
+.lvl .top .go{margin:0 0 0 auto}
+.lvl .top:hover .go{text-decoration:underline}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.part{display:block;min-height:136px;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.part:hover{border-color:var(--ink-2);transform:translateY(-1px)}
+.part b{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--ink);line-height:1}
+.part span{display:block;margin-top:4px;font-weight:600;color:var(--title)}
+.part small{display:block;margin-top:2px;font-size:12.5px;color:var(--sub);line-height:1.4}
+@media (max-width:480px){.parts{grid-template-columns:1fr}.part{min-height:116px}.lvl .top .go{display:none}}
+.author .by{font-weight:400;color:var(--muted);font-size:13px;margin-right:-3px}
+.author b{font-weight:600}
+.lvl.soon{background:color-mix(in srgb,var(--card) 70%,transparent);border:1.5px dashed var(--line-strong,#d8d2c4);box-shadow:none}
+.lvl.soon .badge{background:linear-gradient(135deg,color-mix(in srgb,var(--ink) 45%,#fff),color-mix(in srgb,var(--ink-2) 45%,#fff))}
+.lvl.soon .part{border-style:dashed;color:var(--muted)}
+.lvl.soon .part b{color:var(--muted)}
+.lvl.soon .part span{color:var(--sub)}
+.tag{margin-left:auto;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);background:var(--ink-soft);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.srch{margin:0 0 22px;max-width:1116px}
+#hq{width:100%;font:inherit;font-size:16px;padding:14px 16px 14px 46px;border:1px solid var(--line);border-radius:14px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%238a92a3' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 16px center;box-shadow:0 1px 2px rgba(16,24,40,.05);color:var(--text)}
+#hq:focus{outline:none;border-color:var(--ink-2);box-shadow:0 0 0 3px color-mix(in srgb,var(--ink-2) 20%,transparent)}
+.hres{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.hres[hidden]{display:none}
+.hcol{padding:6px 14px 10px}
+.hcol h3{margin:6px 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);display:flex;justify-content:space-between;align-items:baseline}
+.hcol h3 span{font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.hit{display:block;padding:7px 8px;border-radius:9px;text-decoration:none;color:inherit}
+.hit:hover,.hit:focus-visible{background:var(--ink-soft);outline:none}
+.hit b{font-weight:600;color:var(--title)}
+.hit .sec{margin-left:8px;font-size:11px;color:var(--ink-2);background:var(--ink-soft);padding:1px 7px;border-radius:999px;white-space:nowrap}
+.hit small{display:block;color:var(--sub);font-size:13px}
+.hit mark{background:#ffe9a8;color:inherit;border-radius:3px}
+.more{display:inline-block;margin:6px 8px 0;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none}
+.more:hover{text-decoration:underline}
+.none{padding:12px 16px;color:var(--sub)}
+.books{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.book{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;letter-spacing:.02em;color:var(--ink);background:var(--ink-soft);border:1px solid color-mix(in srgb,var(--ink-2) 25%,transparent);padding:4px 10px 4px 8px;border-radius:8px;white-space:nowrap}
+.book svg{flex:none;color:var(--ink-2)}
+.book b{font-weight:700}
+.books+.parts{margin-top:12px}
+footer{color:var(--sub);font-size:13px;padding-top:26px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:30px}.deflag{width:36px;height:22px;margin-right:10px}.wrap{padding:0 16px}}
+[data-theme="navy"]{--page:#d9e1f1;--ink:#1d3c8f;--ink-2:#3559c7;--ink-soft:#eaf0ff;--mast-a:#dfe7ff;--mast-b:#f7f9ff;--title:#0f1a3a;--head-bg:#eef2fb;--head-fg:#2a3a63;--head-line:#c9d3ea;--hover:#f8faff;--tint:#fbfcff;--tint-h:#f3f6ff;--syn:#2f6f8f}
+[data-theme="petrol"]{--page:#e2d8c3;--ink:#0d5c63;--ink-2:#14838c;--ink-soft:#e3f2f1;--mast-a:#d9efe9;--mast-b:#fbf9f4;--title:#12302f;--head-bg:#edf4f1;--head-fg:#1f4b49;--head-line:#c3dcd5;--hover:#f6fbf9;--tint:#fcfbf7;--tint-h:#eef6f3;--syn:#8a5a14;--line:#e8e4da;--line-strong:#d8d2c4}
+[data-theme="wald"]{--page:#d9e2cb;--ink:#2f5d3a;--ink-2:#4a7d52;--ink-soft:#e8f1e4;--mast-a:#e1edd6;--mast-b:#fafbf6;--title:#1d2f20;--head-bg:#eef3e8;--head-fg:#2f4a33;--head-line:#cddcc3;--hover:#f7faf3;--tint:#fbfcf8;--tint-h:#f0f5ea;--syn:#7a5326;--line:#e5e8dd;--line-strong:#d3d8c8}
+[data-theme="graphit"]{--page:#dfdce1;--ink:#262a33;--ink-2:#d1495b;--ink-soft:#f1eef0;--mast-a:#f6dde1;--mast-b:#fafafa;--title:#16181d;--head-bg:#f1f1f3;--head-fg:#3a3f4b;--head-line:#d6d7dc;--hover:#fafafb;--tint:#fcfcfd;--tint-h:#f4f4f6;--syn:#b23a4c}
+[data-theme="pflaume"]{--page:#e4d8ee;--ink:#4b2a6b;--ink-2:#7a4aa8;--ink-soft:#f0e9f7;--mast-a:#eadff6;--mast-b:#fcfbfd;--title:#24142f;--head-bg:#f3eef8;--head-fg:#43305a;--head-line:#ddd0ea;--hover:#fbf9fd;--tint:#fdfcfe;--tint-h:#f5f0fa;--syn:#2e7a6f}
+.themes{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.themes span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
+.sw{appearance:none;width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #d8d2c4;cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
+.sw:focus-visible{outline:2px solid var(--ink-2);outline-offset:2px}
+@media (max-width:600px){.themes{margin-left:0}}
+</style>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("wb-theme")||"petrol"}catch(e){document.documentElement.dataset.theme="petrol"}</script>
+</head>
+<body>
+<div class="flag"></div>
+<header class="mast"><div class="wrap">
+  <div class="who"><span class="eyebrow">Deutsch lernen</span><span class="author"><span class="avatar">AT</span><span class="by">Erstellt von</span><b>Ahsan Tanveer</b></span><span class="themes" id="themes"><span>Farbe</span><button class="sw" data-t="navy" style="background:#1d3c8f" title="Navy"></button><button class="sw" data-t="petrol" style="background:#0d5c63" title="Petrol &amp; Sand"></button><button class="sw" data-t="wald" style="background:#2f5d3a" title="Waldgrün"></button><button class="sw" data-t="graphit" style="background:linear-gradient(135deg,#262a33 50%,#d1495b 50%)" title="Graphit &amp; Koralle"></button><button class="sw" data-t="pflaume" style="background:#4b2a6b" title="Pflaume"></button></span></div>
+  <h1><span class="deflag" aria-hidden="true"></span>Deutsch: Wortschatz &amp; Grammatik</h1>
+  <p class="lede">Lernmaterial aus meinem Kurs: Wortschatz, Synonyme, Präpositionen und Grammatik, mit Beispielen und Aussprache.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="srch">
+    <input id="hq" type="search" placeholder="Wort suchen in B1 und B2, Deutsch oder Englisch …" aria-label="In B1 und B2 suchen" autocomplete="off">
+    <div id="hres" class="hres" hidden></div>
+  </div>
+  <div class="grid">
+    <div class="lvl">
+      <a class="top" href="B1/"><span class="badge">B1</span><span><h2>Niveau B1</h2><p>Kapitel 1 bis 12</p></span><span class="go">Öffnen &rarr;</span></a>
+      <div class="parts">
+        <a class="part" href="B1/#k1-2"><b>872</b><span>Wortschatz</span><small>Wörter aus 12 Kapiteln, mit Verbformen, Nomen und Beispielsätzen</small></a>
+        <a class="part" href="B1/#kS"><b>74</b><span>Synonyme</span><small>Wortgruppen mit gleicher Bedeutung</small></a>
+        <a class="part" href="B1/#kP"><b>60</b><span>Präpositionen</span><small>Verben mit festen Präpositionen und W-Fragen</small></a>
+        <a class="part" href="B1/#kG"><b>20</b><span>Grammatik</span><small>Themen nach dem B1-Syllabus, mit Tabellen und Übungen</small></a>
+      </div>
+    </div>
+    <div class="lvl">
+      <a class="top" href="B2/"><span class="badge">B2</span><span><h2>Niveau B2</h2><p>Lesetexte &amp; Unterricht</p></span><span class="go">Öffnen &rarr;</span></a>
+      <div class="parts">
+        <a class="part" href="B2/"><b>2751</b><span>Wortschatz</span><small>Wörter in 21 Kategorien aus meinem Heft, mit Verbformen, Nomen und Beispielsätzen</small></a>
+        <a class="part" href="B2/#kS"><b>101</b><span>Synonyme</span><small>Wortgruppen mit gleicher Bedeutung</small></a>
+        <a class="part" href="B2/#kP"><b>94</b><span>Präpositionen</span><small>Verben mit festen Präpositionen und W-Fragen</small></a>
+        <div class="part"><b aria-hidden="true">&nbsp;</b><span>Grammatik</span><small>Kommt bald</small></div>
+      </div>
+    </div>
+  </div>
+  <footer>© 2026 Ahsan Tanveer</footer>
+</div></main>
+<script>
+(function(){var cur=document.documentElement.dataset.theme;
+function set(x){document.documentElement.dataset.theme=x;document.querySelectorAll(".sw").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.t===x)});try{localStorage.setItem("wb-theme",x)}catch(e){}}
+document.getElementById("themes").addEventListener("click",function(e){var b=e.target.closest(".sw");if(b)set(b.dataset.t)});set(cur);})();
+</script>
+<script>
+(function(){
+var IDX=null,inp=document.getElementById("hq"),box=document.getElementById("hres");
+var N=function(s){return (s||"").toLowerCase().replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u")};
+var E=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+function load(){ if(IDX) return Promise.resolve(IDX); return fetch("search.json").then(function(r){return r.json()}).then(function(d){IDX=d.map(function(x){return {l:x[0],g:x[1],e:x[2],s:x[3],ng:N(x[1]),ne:N(x[2])}});return IDX}); }
+function hl(t,q){ var n=N(t),i=n.indexOf(q); if(i<0||!q) return E(t); return E(t.slice(0,i))+"<mark>"+E(t.slice(i,i+q.length))+"</mark>"+E(t.slice(i+q.length)); }
+function run(){
+  var raw=inp.value.trim(), q=N(raw);
+  if(q.length<2){ box.hidden=true; box.innerHTML=""; return; }
+  load().then(function(I){
+    var hits=I.filter(function(x){return x.ng.indexOf(q)>=0||x.ne.indexOf(q)>=0}).map(function(x){
+      var core=x.ng.replace(/^(der|die|das|sich) /,"");
+      x.r=(core.indexOf(q)===0?0:x.ng.indexOf(q)>=0?1:2)+(x.s==="Synonyme"||x.s==="Präpositionen"?0.5:0); return x;}).sort(function(a,b){return a.r-b.r||a.g.length-b.g.length});
+    var html="";
+    ["B1","B2"].forEach(function(l){
+      var h=hits.filter(function(x){return x.l===l});
+      var link=l+"/#q="+encodeURIComponent(raw);
+      html+='<div class="hcol"><h3>Niveau '+l+'<span>'+h.length+' Treffer</span></h3>';
+      if(!h.length) html+='<div class="none">Keine Treffer.</div>';
+      h.slice(0,8).forEach(function(x){ html+='<a class="hit" href="'+l+'/#q='+encodeURIComponent(x.g.replace(/\s*[\(\[][^)\]]*[\)\]]/g,"").replace(/^(der|die|das|sich) /,"").split(" / ")[0].trim())+'"><b>'+hl(x.g,q)+'</b><span class="sec">'+E(x.s)+'</span><small>'+hl(x.e,q)+'</small></a>'; });
+      if(h.length>8) html+='<a class="more" href="'+link+'">Alle '+h.length+' Treffer in '+l+' anzeigen &rarr;</a>';
+      html+='</div>';
+    });
+    box.innerHTML=html; box.hidden=false;
+  });
+}
+var t; inp.addEventListener("input",function(){clearTimeout(t);t=setTimeout(run,120)});
+inp.addEventListener("keydown",function(e){ if(e.key==="Enter"){ var a=box.querySelector(".hit"); if(a) location.href=a.href; } if(e.key==="Escape"){ inp.value=""; run(); } });
+inp.addEventListener("focus",load,{once:true});
+})();
+</script>
+<script data-goatcounter="https://ahsan-deutsch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
