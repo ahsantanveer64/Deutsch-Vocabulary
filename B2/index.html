@@ -578,7 +578,7 @@ try { if (location.hash.startsWith("#q=")) { q = decodeURIComponent(location.has
 const BASE = DATA.filter(d=>d.c!=="S" && d.c!=="P");
 const nV = BASE.filter(d=>kind(d)==="v").length, nN = BASE.filter(d=>kind(d)==="n").length;
 const NP = DATA.filter(d=>d.c==="P").length;
-const SECS = [["W","Wortschatz",BASE.filter(d=>!d.cp).length,"Wörter · 27 Themen",""],["S","Synonyme",SG.length,"Synonymgruppen","v"],["P","Präpositionen",NP,"Verben + Präposition","n"],["A","Adjektive",BASE.filter(d=>d.c==="A").length,"Adjektive & Adverbien","a"],["G","Grammatik",GR.filter(g=>!g.cs).length,"Grammatikthemen","k"]].filter(x => x[0]!=="G" || GR.length);
+const SECS = [["W","Wortschatz",BASE.filter(d=>!d.cp).length,"Wörter · 27 Themen",""],["S","Synonyme",DATA.filter(d=>d.c==="S").length,"Wörter in Synonymgruppen","v"],["P","Präpositionen",NP,"Verben + Präposition","n"],["A","Adjektive",BASE.filter(d=>d.c==="A").length,"Adjektive & Adverbien","a"],["G","Grammatik",GR.filter(g=>!g.cs).length,"Grammatikthemen","k"]].filter(x => x[0]!=="G" || GR.length);
 if(cur==="G" && !GR.length) cur = CH[0];
 let lastCh = CH.includes(cur) ? cur : CH[0];
 const secOf = c => c==="A" ? "A" : CH.includes(c) ? "W" : c;
