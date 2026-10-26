@@ -89,15 +89,18 @@ footer{color:var(--sub);font-size:13px;padding-top:22px;display:flex;flex-wrap:w
 .sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
 .sw:focus-visible{outline:2px solid var(--ink-2);outline-offset:2px}
 @media (max-width:600px){.themes{margin-left:0}}
+@media print{body::after{content:attr(data-ow);display:block;margin-top:14px;text-align:center;font-size:10pt;color:#555}}
 </style>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("wb-theme")||"petrol"}catch(e){document.documentElement.dataset.theme="petrol"}</script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<meta name="author" content="Ahsan Tanveer">
+<meta name="copyright" content="© 2026 Ahsan Tanveer">
 </head>
 <body>
 <div class="flag"></div>
 <header class="mast"><div class="wrap">
-  <div class="who"><span class="eyebrow">Deutsch lernen</span><span class="author"><span class="avatar">AT</span><span class="by">Erstellt von</span><b>Ahsan Tanveer</b></span><span class="themes" id="themes"><span>Farbe</span><button class="sw" data-t="navy" style="background:#1d3c8f" title="Navy"></button><button class="sw" data-t="petrol" style="background:#0d5c63" title="Petrol &amp; Sand"></button><button class="sw" data-t="wald" style="background:#2f5d3a" title="Waldgrün"></button><button class="sw" data-t="graphit" style="background:linear-gradient(135deg,#262a33 50%,#d1495b 50%)" title="Graphit &amp; Koralle"></button><button class="sw" data-t="pflaume" style="background:#4b2a6b" title="Pflaume"></button></span></div>
+  <div class="who"><span class="eyebrow">Deutsch lernen</span><span class="author"><span class="avatar">AT</span><span class="by">Erstellt von</span> <b>Ahsan Tanveer</b></span><span class="themes" id="themes"><span>Farbe</span><button class="sw" data-t="navy" style="background:#1d3c8f" title="Navy"></button><button class="sw" data-t="petrol" style="background:#0d5c63" title="Petrol &amp; Sand"></button><button class="sw" data-t="wald" style="background:#2f5d3a" title="Waldgrün"></button><button class="sw" data-t="graphit" style="background:linear-gradient(135deg,#262a33 50%,#d1495b 50%)" title="Graphit &amp; Koralle"></button><button class="sw" data-t="pflaume" style="background:#4b2a6b" title="Pflaume"></button></span></div>
   <h1><span class="deflag" aria-hidden="true"></span>Deutsch: Wortschatz &amp; Grammatik</h1>
   <p class="lede">Lernmaterial aus meinem Kurs: Wortschatz, Synonyme, Präpositionen und Grammatik, mit Beispielen und Aussprache.</p>
 </div></header>
@@ -185,6 +188,21 @@ d.innerHTML='<div style="background:#fff;color:#141a26;max-width:440px;width:100
 document.body.appendChild(d);document.body.style.overflow="hidden";
 }
 if(document.body) show(); else document.addEventListener("DOMContentLoaded",show);
+})();
+</script>
+<script>
+(function(){
+var N=String.fromCharCode(65,104,115,97,110,32,84,97,110,118,101,101,114),U="ahsantanveer.vercel.app";
+function fix(){
+ var b=document.querySelector(".author b"); if(b&&b.textContent!==N) b.textContent=N;
+ var v=document.querySelector(".author .avatar"); if(v&&v.textContent!=="AT") v.textContent="AT";
+ var c=document.querySelector(".copy")||document.querySelector("footer > span:first-child");
+ if(c&&c.textContent.indexOf(N)<0) c.textContent="© 2026 "+N+(c.className==="copy"&&typeof LVL!=="undefined"?" · Erstellt für den "+LVL+"-Kurs":"");
+ if(document.title.indexOf(N)<0) document.title=document.title.replace(/\s*·.*$/,"")+" · "+N;
+ var o="© "+N+" · "+U; if(document.body&&document.body.getAttribute("data-ow")!==o) document.body.setAttribute("data-ow",o);
+}
+function go(){fix();new MutationObserver(fix).observe(document.documentElement,{subtree:true,childList:true,characterData:true});}
+if(document.body) go(); else document.addEventListener("DOMContentLoaded",go);
 })();
 </script>
 </body>
