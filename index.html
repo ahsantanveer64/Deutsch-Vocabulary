@@ -48,7 +48,6 @@ a.lvl:focus-visible{outline:3px solid var(--ink-2);outline-offset:2px}
 @media (max-width:480px){.parts{grid-template-columns:1fr}.part{min-height:116px}.lvl .top .go{display:none}}
 .author .by{font-weight:400;color:var(--muted);font-size:13px;margin-right:-3px}
 .author b{font-weight:600}
-.upd{margin:14px 2px 0;text-align:right;font-size:13px;color:var(--sub)}
 .lvl.soon{background:color-mix(in srgb,var(--card) 70%,transparent);border:1.5px dashed var(--line-strong,#d8d2c4);box-shadow:none}
 .lvl.soon .badge{background:linear-gradient(135deg,color-mix(in srgb,var(--ink) 45%,#fff),color-mix(in srgb,var(--ink-2) 45%,#fff))}
 .lvl.soon .part{border-style:dashed;color:var(--muted)}
@@ -77,7 +76,7 @@ a.lvl:focus-visible{outline:3px solid var(--ink-2);outline-offset:2px}
 .book svg{flex:none;color:var(--ink-2)}
 .book b{font-weight:700}
 .books+.parts{margin-top:12px}
-footer{color:var(--sub);font-size:13px;padding-top:26px}
+footer{color:var(--sub);font-size:13px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px}
 @media (max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:30px}.deflag{width:36px;height:22px;margin-right:10px}.wrap{padding:0 16px}}
 [data-theme="navy"]{--page:#d9e1f1;--ink:#1d3c8f;--ink-2:#3559c7;--ink-soft:#eaf0ff;--mast-a:#dfe7ff;--mast-b:#f7f9ff;--title:#0f1a3a;--head-bg:#eef2fb;--head-fg:#2a3a63;--head-line:#c9d3ea;--hover:#f8faff;--tint:#fbfcff;--tint-h:#f3f6ff;--syn:#2f6f8f}
 [data-theme="petrol"]{--page:#e2d8c3;--ink:#0d5c63;--ink-2:#14838c;--ink-soft:#e3f2f1;--mast-a:#d9efe9;--mast-b:#fbf9f4;--title:#12302f;--head-bg:#edf4f1;--head-fg:#1f4b49;--head-line:#c3dcd5;--hover:#f6fbf9;--tint:#fcfbf7;--tint-h:#eef6f3;--syn:#8a5a14;--line:#e8e4da;--line-strong:#d8d2c4}
@@ -127,8 +126,7 @@ footer{color:var(--sub);font-size:13px;padding-top:26px}
       </div>
     </div>
   </div>
-  <p class="upd">Zuletzt aktualisiert: 26.10.2026, 10:40 Uhr</p>
-  <footer>© 2026 Ahsan Tanveer</footer>
+  <footer><span>© 2026 Ahsan Tanveer</span><span class="upd">Zuletzt aktualisiert: 26.10.2026, 10:40 Uhr</span></footer>
 </div></main>
 <script>
 (function(){var cur=document.documentElement.dataset.theme;
