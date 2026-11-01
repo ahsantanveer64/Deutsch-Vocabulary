@@ -405,9 +405,9 @@ table.measure th,table.measure td{white-space:nowrap!important;width:auto!import
 .sgx a:hover{text-decoration:underline}
 @media print{body::after{content:attr(data-ow);display:block;margin-top:14px;text-align:center;font-size:10pt;color:#555}}
 thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:bottom}
-.segstar{color:#e0a400}
+.segstar{color:#1a3a8f}
 @media (max-width:640px){#seg{max-width:100%}#seg button{white-space:nowrap;padding:3px 7px}#seg .segtxt{display:none}#seg button[data-k="s"]{font-size:15px;padding:1px 9px}}
-.star{appearance:none;border:0;background:none;padding:0 2px 0 6px;margin:0;font:inherit;font-size:17px;line-height:1;color:#d4b25a;cursor:pointer;vertical-align:-1px}.star:hover{color:#e0a400}.star.on{color:#e0a400;text-shadow:0 0 1px rgba(160,110,0,.35)}@media print{.star{display:none}}
+.star{appearance:none;border:0;background:none;padding:0 2px 0 6px;margin:0;font:inherit;font-size:17px;line-height:1;color:#8193c7;cursor:pointer;vertical-align:-1px}.star:hover{color:#1a3a8f}.star.on{color:#1a3a8f;text-shadow:0 0 1px rgba(26,58,143,.35)}@media print{.star{display:none}}
 #tabs .tab[hidden],.brow[hidden]{display:none!important}.brow .wrap{padding-top:5px!important;padding-bottom:5px!important;align-items:center}.brow .btab{font-weight:600}.brow + .chrow{border-top:0}
 .tab .tcnt{margin-left:6px;font-size:11px;font-weight:600;color:var(--muted)}.tab[aria-selected=true] .tcnt{color:inherit;opacity:.8}
 .srcb{display:inline-block;margin-left:8px;vertical-align:2px;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:1px 7px;border-radius:999px;border:1px solid}
@@ -547,7 +547,7 @@ function setTheme(x){ theme = x; document.documentElement.dataset.theme = x; doc
 document.getElementById("themes").addEventListener("click", e => { const b = e.target.closest(".sw"); if(b) setTheme(b.dataset.t); });
 setTheme(theme);
 const LVL = "B2";
-// golden star: bookmark difficult words (saved in this browser)
+// dark blue star: bookmark difficult words (saved in this browser)
 let STARS = new Set(); try { STARS = new Set(JSON.parse(localStorage.getItem("wb-stars-"+LVL) || "[]")); } catch(e) {}
 const starKey = d => (d.g + "|" + d.en).replace(/\u200b/g, "");
 const starBtn = d => { const k = starKey(d), on = STARS.has(k); return `<button class="star${on?" on":""}" data-star="${esc(k)}" aria-pressed="${on}" aria-label="Wort markieren" title="Markieren">${on?"★":"☆"}</button>`; };
