@@ -84,6 +84,9 @@ footer{color:var(--sub);font-size:13px;padding-top:22px;display:flex;flex-wrap:w
 [data-theme="graphit"]{--page:#dfdce1;--ink:#262a33;--ink-2:#d1495b;--ink-soft:#f1eef0;--mast-a:#f6dde1;--mast-b:#fafafa;--title:#16181d;--head-bg:#f1f1f3;--head-fg:#3a3f4b;--head-line:#d6d7dc;--hover:#fafafb;--tint:#fcfcfd;--tint-h:#f4f4f6;--syn:#b23a4c}
 [data-theme="pflaume"]{--page:#e4d8ee;--ink:#4b2a6b;--ink-2:#7a4aa8;--ink-soft:#f0e9f7;--mast-a:#eadff6;--mast-b:#fcfbfd;--title:#24142f;--head-bg:#f3eef8;--head-fg:#43305a;--head-line:#ddd0ea;--hover:#fbf9fd;--tint:#fdfcfe;--tint-h:#f5f0fa;--syn:#2e7a6f}
 .themes{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+footer{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:baseline}footer .total{text-align:center}footer .upd{text-align:right}
+.total b{margin-left:4px;font-weight:700;color:var(--ink)}
+@media (max-width:600px){footer{grid-template-columns:1fr!important}footer .total,footer .upd{text-align:left}}
 .themes span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
 .sw{appearance:none;width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #d8d2c4;cursor:pointer;padding:0}
 .sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
@@ -131,7 +134,7 @@ footer{color:var(--sub);font-size:13px;padding-top:22px;display:flex;flex-wrap:w
       </div>
     </div>
   </div>
-  <footer><span>© 2026 Ahsan Tanveer</span><span class="upd">Zuletzt aktualisiert: 26.10.2026, 11:10 Uhr</span></footer>
+  <footer><span>© 2026 Ahsan Tanveer</span><span class="total" title="B1 + B2 zusammen, jedes Wort nur einmal gezählt">Total <b id="totN">4.029</b></span><span class="upd">Zuletzt aktualisiert: 26.10.2026, 11:10 Uhr</span></footer>
 </div></main>
 <script>
 (function(){var cur=document.documentElement.dataset.theme;
