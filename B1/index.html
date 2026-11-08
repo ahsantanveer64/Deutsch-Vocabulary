@@ -573,7 +573,7 @@ try { if (location.hash.startsWith("#q=")) { q = decodeURIComponent(location.has
 
 // A noun already shown in the Nomen column of a verb gets no row of its own
 { const vb = new Set(); DATA.forEach(d => { if(d.pt && d.n && d.c!=="S" && d.c!=="P" && d.c!=="A") vb.add(d.n.replace(/,.*$/,"").trim()); });
-  DATA.forEach(d => { if(d.c!=="S" && d.c!=="P" && d.c!=="A" && !d.pt && /^(der|die|das) /.test(d.g) && vb.has(d.g.replace(/\s*\(.*?\)/g,"").trim())) d.c = "_" + d.c; }); }
+  DATA.forEach(d => { if(d.c!=="S" && d.c!=="P" && d.c!=="A" && !d.pt && !d.kp && /^(der|die|das) /.test(d.g) && vb.has(d.g.replace(/\s*\(.*?\)/g,"").trim())) d.c = "_" + d.c; }); }
 const BASE = DATA.filter(d=>d.c!=="S" && d.c!=="P" && d.c[0]!=="_");
 const nV = BASE.filter(d=>kind(d)==="v").length, nN = BASE.filter(d=>kind(d)==="n").length;
 const NP = DATA.filter(d=>d.c==="P").length;
