@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-21: A word with several meanings shows the synonyms of all its meanings: same meaning in Syn and Familie, other meanings in the "Auch" line, labelled with the meaning (Ahsan wants to see both when revising).
 - 2026-11-20: Synonyms form one family across all three books: a pair linked in one book is linked in every book that has both words, and each word shows its family from the other books ("Familie" line).
 - 2026-11-20: Home page numbers are always calculated from the data, never typed.
 - 2026-11-20: Synonyms two-way everywhere. Exceptions only when the target row has a different meaning or the words are related but not equal; they are listed in one_way_synonyms.csv. Example: scheinbar lists anscheinend, but not the other way (standard German: scheinbar = only seemingly).

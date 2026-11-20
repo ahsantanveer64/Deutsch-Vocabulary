@@ -153,34 +153,54 @@ def families(books):
                 if not s or s == a:
                     continue
                 edges.setdefault(a, {}).setdefault(s, []).append(d)
-                if (a, s) not in oneway and s in rows[b]:
-                    edges.setdefault(s, {}).setdefault(a, []).append(rows[b][s])
+                if s in rows[b]:  # reverse direction; context = the row that made the link
+                    edges.setdefault(s, {}).setdefault(a, []).append(d if (a, s) in oneway else rows[b][s])
     order = list(books)
+
+    def item(ob, o):
+        return [ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])]
+
+    def label(en):
+        en = re.sub(r"\s*\([^)]*\)", "", en or "").strip()
+        return ", ".join(p.strip() for p in re.split(r"[,;/]", en)[:2] if p.strip())
+
     for b, R in books.items():
         for d in R:
             a, mine = norm(d["g"]), en_words(d["en"])
-            out = []
-            for ob in order:
+            own = {norm(x) for x in (d.get("sy") or "").split(", ")}
+            fam, other = [], {}
+            for ob in order:  # the same word in the other books
                 if ob != b and a in rows[ob]:
                     o = rows[ob][a]
-                    out.append([ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])])
-            for s, srcs in sorted(edges.get(a, {}).items(), key=lambda kv: kv[0]):
-                if s in rows[b] or not any(en_words(x["en"]) & mine for x in srcs):
-                    continue
-                for ob in order:
-                    if ob != b and s in rows[ob]:
-                        o = rows[ob][s]
-                        out.append([ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])])
-            seen, res = set(), []
-            for x in out:
-                if (x[0], norm(x[1])) not in seen:
-                    seen.add((x[0], norm(x[1])))
-                    res.append(x)
-            if res:
-                d["xb"] = res[:10]
-            elif "xb" in d:
-                del d["xb"]
+                    if en_words(o["en"]) & mine or not mine:
+                        fam.append(item(ob, o))
+                    else:
+                        other.setdefault(label(o["en"]), []).append(item(ob, o))
+            for s, ctx in sorted(edges.get(a, {}).items(), key=lambda kv: kv[0]):
+                same = [x for x in ctx if en_words(x["en"]) & mine]
+                if same:
+                    if s in rows[b]:
+                        continue  # same book: already in the Syn line
+                    fam += [item(ob, rows[ob][s]) for ob in order if ob != b and s in rows[ob]]
+                elif s not in own:  # synonym for another meaning of this word
+                    lab = label(ctx[0]["en"])
+                    other.setdefault(lab, []).extend(item(ob, rows[ob][s]) for ob in order if s in rows[ob])
 
+            def dedup(xs, n):
+                seen, res = set(), []
+                for x in xs:
+                    k = (x[0], norm(x[1]))
+                    if k not in seen:
+                        seen.add(k)
+                        res.append(x)
+                return res[:n]
+            fam = dedup(fam, 10)
+            oth = [[l, dedup(xs, 6)] for l, xs in other.items() if l and xs][:4]
+            for k, v in (("xb", fam), ("xo", oth)):
+                if v:
+                    d[k] = v
+                elif k in d:
+                    del d[k]
 
 # ---------- home page, search and total ----------
 def label(book, c, tname):

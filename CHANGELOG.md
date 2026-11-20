@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-11-21
+- New "Auch" line: synonyms for a word's other meanings, grouped by meaning, from all three books (for example B1 annehmen = to accept shows "to assume: ausgehen von"). B1 50, B2 101, C1 13 words.
+
 ## 2026-11-20
 - Word families across B1, B2 and C1: new "Familie" line under a word shows the same word and its synonyms in the other books, with a link (B1 438, B2 795, C1 196 words). Synonym pairs known in one book are now also linked inside the other books that have both words (384 rows; 15 pairs not linked because the meaning differs, see not_linked.csv).
 - B1 sidebar: back to "Kapitel 1 & 2", "Kapitel 3" … on every line.

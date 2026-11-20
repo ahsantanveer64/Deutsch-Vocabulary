@@ -75,7 +75,7 @@ If you edit on GitHub without running the build, the data is saved but the websi
 
 ## Word families across books
 
-The build adds a "Familie" line under a word when the same word or one of its synonyms is also in another book (for example C1 die Datensicherheit: B2 die Datensicherheit, B2 die Informationssicherheit). Clicking opens that book with the word searched. It is calculated from the synonym columns of all three books, so nothing extra has to be typed. A synonym from another book is shown only when that book uses the word in the same meaning (shared English word).
+The build adds a "Familie" line under a word when the same word or one of its synonyms is also in another book (for example C1 die Datensicherheit: B2 die Datensicherheit, B2 die Informationssicherheit). Clicking opens that book with the word searched. It is calculated from the synonym columns of all three books, so nothing extra has to be typed. A synonym from another book appears in "Familie" when that book uses the word in the same meaning (shared English word). Synonyms that belong to another meaning of the word appear in a second line, "Auch", grouped by that meaning (for example annehmen = to accept: Auch, to assume: ausgehen von). Both lines are built automatically.
 
 ## Numbers on the home page
 
