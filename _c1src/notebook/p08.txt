@@ -1,0 +1,60 @@
+# TOPIC Geschwindigkeitsbegrenzung
+der Verkehrsfluss | traffic flow
+der Verkehrsstau | traffic jam
+die Verkehrsbelastung | traffic congestion
+die Unfallgefahr | risk of accidents
+der Verkehrsunfall | traffic accident
+die Unfallursache | cause of accident
+die Unfallstatistik | accident statistics
+die Bremsstrecke | braking distance
+der Anhalteweg | stopping distance
+die Reaktionszeit | reaction time
+der Sicherheitsabstand | safe following distance
+das Fahrverhalten | driving behaviour
+die Fahrweise | driving style
+das Fahrtempo | driving speed
+der Raser | speeding driver
+der Bußgeldbescheid | fine notice
+das Bußgeld | fine
+der Führerschein | driving licence
+die Verkehrskontrolle | traffic check
+die Radarfalle | speed camera
+die Geschwindigkeitsbegrenzung | speed limit
+das Tempolimit | speed limit
+die Höchstgeschwindigkeit | maximum speed
+die Richtgeschwindigkeit | recommended speed
+die Verkehrssicherheit | road safety
+der Straßenverkehr | road traffic
+die Verkehrsregel | traffic rule
+die Straßenverkehrsordnung | road traffic regulations
+der Blitzer | speed camera
+die Messung | measurement
+das Messgerät | measuring device
+die Überwachung | monitoring
+die Kontrolle | inspection, control
+die Prävention | prevention
+die Rücksichtnahme | consideration
+die Eigenverantwortung | personal responsibility
+die Gefährdung | endangerment
+die Fahrlässigkeit | negligence
+die Ablenkung | distraction
+der Fahrstreifen | traffic lane
+die Autobahn | motorway, highway
+die Landstraße | country road
+die Innerortsstraße | urban road
+der Verkehrsminister | transport minister
+die Gesetzgebung | legislation
+die Vorschrift | regulation
+die Regelung | regulation
+die Umsetzung | implementation
+die Missachtung | disregard
+die Zustimmung | approval
+die Ablehnung | rejection
+die Debatte | debate
+die Kontroverse | controversy
+das Argument | argument
+das Gegenargument | counterargument
+die Umweltbelastung | environmental pollution
+der CO2-Ausstoß | CO2 emission
+der Kraftstoffverbrauch | fuel consumption
+die Energieeffizienz | energy efficiency

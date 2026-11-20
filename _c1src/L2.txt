@@ -1,0 +1,30 @@
+der Kampf | battle, struggle | Kämpfe | Der Kampf um Parkplätze sorgt in der Straße oft für Streit.
+die Papiertonne | paper recycling bin | Papiertonnen | Kartons gehören in die Papiertonne.
+der Verpackungsmüll | packaging waste | - | Durch Onlinebestellungen entsteht viel Verpackungsmüll.
+das Lieferauto | delivery vehicle, delivery van | Lieferautos | Das Lieferauto parkte wieder auf dem Gehweg. | das Lieferfahrzeug
+das Lieferfahrzeug | delivery vehicle, delivery van | Lieferfahrzeuge | Lieferfahrzeuge blockieren morgens oft die Einfahrt. | das Lieferauto
+der Bürgersteig | pavement, sidewalk | Bürgersteige | Bitte stellen Sie die Fahrräder nicht auf den Bürgersteig. | der Gehweg
+die Wut | anger, rage | - | Seine Wut über den Lärm war deutlich zu spüren. | der Zorn, der Ärger
+die Besitzerin | female owner | Besitzerinnen | Die Besitzerin des Ladens hat sich bei den Nachbarn entschuldigt. | | ds=männlich: der Besitzer
+der Schülermediator | student mediator | Schülermediatoren | Die Schülermediatoren helfen bei Streit auf dem Schulhof.
+die Streitigkeit | dispute, quarrel | Streitigkeiten | Kleine Streitigkeiten im Team sollte man schnell klären. | der Streit, der Streitfall
+stören | to bother, to annoy | er stört; störte; hat gestört | Entschuldigung, darf ich kurz stören? | belästigen | n=die Störung, -en | cs=A
+begegnen | to encounter | er begegnet; begegnete; ist begegnet | Im Treppenhaus bin ich meinem neuen Nachbarn begegnet. | treffen | n=die Begegnung, -en | cs=D
+sich aufstauen | to build up | es staut sich auf; staute sich auf; hat sich aufgestaut | Wenn man Probleme nicht anspricht, staut sich der Ärger auf. | | rf=Akk
+jemanden stehen lassen | to ignore somebody | er lässt jmdn stehen; ließ jmdn stehen; hat jmdn stehen lassen | Mitten im Gespräch hat er mich einfach stehen lassen. | ignorieren | ds=wörtlich: jemanden einfach stehen lassen und weggehen
+schlichten | to settle (a dispute) | er schlichtet; schlichtete; hat geschlichtet | Eine neutrale Person kann den Streit oft besser schlichten. | beilegen | n=die Schlichtung, -en
+die Neugier | curiosity | - | Aus Neugier habe ich mich für den Kurs angemeldet.
+die Zielgruppe | target group | Zielgruppen | Die Zielgruppe des Angebots sind Familien mit Kindern.
+die Gewalt | violence | - | Gewalt ist nie eine Lösung für Konflikte.
+der Streitfall | dispute, legal conflict | Streitfälle | Im Streitfall entscheidet ein Gericht. | die Streitigkeit
+die Gegend | area, neighbourhood | Gegenden | In unserer Gegend gibt es viele junge Familien. | die Umgebung, die Wohngegend
+das Mediationsangebot | mediation service | Mediationsangebote | Die Stadt hat ein kostenloses Mediationsangebot für Nachbarn.
+sich setzen | to sit down | er setzt sich; setzte sich; hat sich gesetzt | Bitte setzen Sie sich, das Meeting beginnt gleich. | Platz nehmen | rf=Akk
+rauslassen | to let out (emotions) | er lässt raus; ließ raus; hat rausgelassen | Manchmal muss man seine Wut einfach rauslassen. | | ds=umgangssprachlich für herauslassen
+anschwellen | to grow, to increase | es schwillt an; schwoll an; ist angeschwollen | Der Lärm schwoll am Abend immer weiter an. | zunehmen
+ausarten | to escalate, to get out of control | es artet aus; artete aus; ist ausgeartet | Die Diskussion ist leider in einen Streit ausgeartet. | eskalieren
+vereinbaren | to agree on | er vereinbart; vereinbarte; hat vereinbart | Wir haben einen Termin für nächsten Dienstag vereinbart. | abmachen | n=die Vereinbarung, -en
+mit etwas leben können | to be able to live with something (accept it) | er kann mit etw. leben; konnte mit etw. leben; hat mit etw. leben können | Mit diesem Kompromiss kann ich gut leben. | akzeptieren | px=mit + Dat
+begleiten | to accompany | er begleitet; begleitete; hat begleitet | Ein Mediator begleitet beide Seiten durch das Gespräch. | | n=die Begleitung, -en
+scheinen | to seem | es scheint; schien; hat geschienen | Das Problem scheint gelöst zu sein. | wirken
+nachfragen | to ask again, to inquire | er fragt nach; fragte nach; hat nachgefragt | Wenn etwas unklar ist, fragen Sie bitte nach. | | n=die Nachfrage, -n

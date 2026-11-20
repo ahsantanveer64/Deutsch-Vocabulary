@@ -1,0 +1,77 @@
+der Spracherwerb | language acquisition | - | Der Spracherwerb fällt Kindern leichter als Erwachsenen. | die Sprachaneignung
+die Sprachaneignung | language acquisition | - | Die Sprachaneignung braucht Zeit und Geduld. | der Spracherwerb
+die Fremdsprachenkompetenz | foreign language proficiency | Fremdsprachenkompetenzen | Für internationale Firmen ist Fremdsprachenkompetenz unverzichtbar. | die Sprachkompetenz
+die Sprachbeherrschung | command of a language | - | Für die Stelle ist eine sichere Sprachbeherrschung auf C1-Niveau erforderlich.
+die Sprachfertigkeit | language skill | Sprachfertigkeiten | Hören, Lesen, Sprechen und Schreiben sind die vier Sprachfertigkeiten.
+die Sprachgewandtheit | linguistic fluency | - | Ihre Sprachgewandtheit hat im Interview alle überzeugt.
+die Ausdrucksfähigkeit | ability to express oneself | - | Durch viel Lesen verbessert sich die Ausdrucksfähigkeit.
+die Kommunikationsfähigkeit | communication ability | - | Kommunikationsfähigkeit ist ein wichtiger Soft Skill.
+die Sprachkompetenz | language competence | Sprachkompetenzen | Seine Sprachkompetenz im Deutschen ist beeindruckend. | die Fremdsprachenkompetenz
+die Sprachpraxis | language practice | - | Ohne regelmäßige Sprachpraxis vergisst man schnell viel.
+die Sprachkenntnisse | language knowledge | Pl | Bitte geben Sie im Lebenslauf Ihre Sprachkenntnisse an. | | ds=meist im Plural; Singular: die Sprachkenntnis
+der Wortschatzumfang | vocabulary range | - | Der Wortschatzumfang auf C1-Niveau ist deutlich größer als auf B2.
+der Fachwortschatz | specialised vocabulary | - | Im Job braucht man vor allem den Fachwortschatz der eigenen Branche.
+der Grundwortschatz | basic vocabulary | - | Mit einem Grundwortschatz von 2000 Wörtern versteht man viel.
+die Sprachstruktur | language structure | Sprachstrukturen | Die Sprachstruktur des Deutschen unterscheidet sich stark vom Englischen.
+die Lautbildung | sound formation | - | Bei der Lautbildung hilft es, Muttersprachler nachzusprechen.
+die Betonung | stress, emphasis | Betonungen | Die Betonung liegt bei diesem Wort auf der ersten Silbe.
+die Sprachbarriere | language barrier | Sprachbarrieren | Am Anfang war die Sprachbarriere im Büro groß.
+die Verständigungsschwierigkeit | difficulty in communicating | Verständigungsschwierigkeiten | Trotz kleiner Verständigungsschwierigkeiten lief das Meeting gut.
+die Lernstrategie | learning strategy | Lernstrategien | Jeder sollte die Lernstrategie finden, die zu ihm passt.
+die Lernbereitschaft | willingness to learn | - | Arbeitgeber erwarten von Bewerbern hohe Lernbereitschaft.
+der Lernfortschritt | learning progress | Lernfortschritte | Ich dokumentiere meinen Lernfortschritt in einer App.
+die Lernleistung | learning performance | Lernleistungen | Schlaf hat einen großen Einfluss auf die Lernleistung.
+die Merkfähigkeit | ability to memorise | - | Mit Wiederholung verbessert sich die Merkfähigkeit.
+das Sprachgedächtnis | language memory | - | Lautes Lesen trainiert das Sprachgedächtnis.
+die Aufnahmefähigkeit | ability to absorb information | - | Nach acht Stunden Unterricht lässt die Aufnahmefähigkeit nach.
+die Eigeninitiative | personal initiative | - | Im Lebenslauf sollte man Beispiele für Eigeninitiative zeigen.
+die Lernroutine | learning routine | Lernroutinen | Eine feste Lernroutine am Morgen hilft mir sehr.
+die Lernumgebung | learning environment | Lernumgebungen | Eine ruhige Lernumgebung fördert die Konzentration.
+die Lernprogression | learning progression | - | Das Lehrbuch hat eine klare Lernprogression.
+das Eintauchen in die Sprache | immersion in the language | - | Ein Auslandsaufenthalt ermöglicht das Eintauchen in die Sprache.
+der Sprachaustausch | language exchange | - | Beim Sprachaustausch lernen beide Partner voneinander.
+der Tandempartner | language exchange partner | Tandempartner | Mein Tandempartner hilft mir mit der Aussprache.
+der Auslandsaufenthalt | stay abroad | Auslandsaufenthalte | Ein Auslandsaufenthalt macht sich gut im Lebenslauf.
+der Schüleraustausch | student exchange | Schüleraustausche | Durch einen Schüleraustausch war sie ein Jahr in Kanada.
+das Austauschprogramm | exchange programme | Austauschprogramme | Die Universität bietet viele Austauschprogramme an.
+die Auslandserfahrung | experience abroad | Auslandserfahrungen | Für die Stelle ist Auslandserfahrung von Vorteil.
+die kulturelle Sensibilität | cultural sensitivity | - | In internationalen Teams ist kulturelle Sensibilität wichtig.
+die kulturelle Prägung | cultural influence | kulturellen Prägungen | Unsere kulturelle Prägung beeinflusst, wie wir kommunizieren.
+das kulturelle Bewusstsein | cultural awareness | - | Reisen stärkt das kulturelle Bewusstsein.
+die Erstsprache | first language | Erstsprachen | Meine Erstsprache ist Urdu. | die Muttersprache
+die Zielsprache | target language | Zielsprachen | Im Kurs sprechen wir nur in der Zielsprache.
+mehrsprachig | multilingual | | Unser Team ist mehrsprachig: Wir sprechen Deutsch, Englisch und Spanisch. | | an=einsprachig
+zweisprachig | bilingual | | Die Kinder wachsen zweisprachig auf.
+einsprachig | monolingual | | Das Wörterbuch ist einsprachig, also nur auf Deutsch. | | an=mehrsprachig
+sprachbegabt | gifted at languages | | Sie ist sehr sprachbegabt und spricht fünf Sprachen. | sprachkundig, sprachlich versiert
+sprachkundig | knowledgeable in languages | | Für die Reise suchen wir einen sprachkundigen Begleiter. | sprachbegabt, sprachlich versiert
+sprachlich versiert | linguistically skilled | | Als Übersetzerin ist sie sprachlich sehr versiert. | sprachbegabt, sprachkundig
+fließend beherrschen | to master fluently | er beherrscht fließend; beherrschte fließend; hat fließend beherrscht | Er beherrscht drei Sprachen fließend. | | n=die Beherrschung
+sich etwas aneignen | to acquire something | er eignet sich etw. an; eignete sich etw. an; hat sich etw. angeeignet | Den Fachwortschatz habe ich mir im Job angeeignet. | erwerben, erlernen | rf=Dat | n=die Aneignung
+sich Kenntnisse aneignen | to acquire knowledge | er eignet sich Kenntnisse an; eignete sich Kenntnisse an; hat sich Kenntnisse angeeignet | Power BI-Kenntnisse habe ich mir über Online-Kurse angeeignet. | | rf=Dat
+sich in einer Sprache ausdrücken | to express oneself in a language | er drückt sich in einer Sprache aus; drückte sich … aus; hat sich … ausgedrückt | Inzwischen kann ich mich in Meetings gut auf Deutsch ausdrücken. | | rf=Akk | n=der Ausdruck, ¨-e
+sich verständigen | to communicate | er verständigt sich; verständigte sich; hat sich verständigt | Mit den Kollegen aus Polen verständigen wir uns auf Englisch. | kommunizieren | rf=Akk | n=die Verständigung
+sich sprachlich weiterentwickeln | to develop linguistically | er entwickelt sich sprachlich weiter; entwickelte sich … weiter; hat sich … weiterentwickelt | Im Job habe ich mich sprachlich stark weiterentwickelt. | | rf=Akk | n=die Weiterentwicklung
+Sprachkenntnisse vertiefen | to deepen language knowledge | er vertieft Sprachkenntnisse; vertiefte Sprachkenntnisse; hat Sprachkenntnisse vertieft | Im C1-Kurs möchte ich meine Sprachkenntnisse vertiefen. | | n=die Vertiefung
+Sprachkenntnisse erweitern | to expand language knowledge | er erweitert Sprachkenntnisse; erweiterte Sprachkenntnisse; hat Sprachkenntnisse erweitert | Durch Podcasts erweitere ich meine Sprachkenntnisse. | | n=die Erweiterung
+Sprachkenntnisse auffrischen | to refresh language knowledge | er frischt Sprachkenntnisse auf; frischte Sprachkenntnisse auf; hat Sprachkenntnisse aufgefrischt | Vor dem Urlaub frische ich meine Spanischkenntnisse auf. | | n=die Auffrischung
+Vokabeln einprägen | to memorise vocabulary | er prägt sich Vokabeln ein; prägte sich Vokabeln ein; hat sich Vokabeln eingeprägt | Mit Karteikarten präge ich mir neue Vokabeln ein. | sich Wörter merken | rf=Dat | ds=meist reflexiv: sich (Dat) Vokabeln einprägen
+sich Wörter merken | to memorise words | er merkt sich Wörter; merkte sich Wörter; hat sich Wörter gemerkt | Mit Beispielsätzen kann ich mir Wörter besser merken. | Vokabeln einprägen | rf=Dat
+grammatische Regeln beherrschen | to master grammar rules | er beherrscht grammatische Regeln; beherrschte …; hat … beherrscht | Wer die grammatischen Regeln beherrscht, schreibt sicherer.
+sprachliche Zusammenhänge erfassen | to grasp linguistic connections | er erfasst sprachliche Zusammenhänge; erfasste …; hat … erfasst | Beim Lesen lernt man, sprachliche Zusammenhänge zu erfassen.
+Missverständnisse vermeiden | to avoid misunderstandings | er vermeidet Missverständnisse; vermied Missverständnisse; hat Missverständnisse vermieden | Um Missverständnisse zu vermeiden, fasse ich das Meeting per E-Mail zusammen.
+Fehler in Kauf nehmen | to accept making mistakes | er nimmt Fehler in Kauf; nahm Fehler in Kauf; hat Fehler in Kauf genommen | Wer schnell sprechen lernen will, muss Fehler in Kauf nehmen.
+aus Fehlern lernen | to learn from mistakes | er lernt aus Fehlern; lernte aus Fehlern; hat aus Fehlern gelernt | Im Projekt haben wir viel aus unseren Fehlern gelernt.
+Fehlerquellen erkennen | to identify sources of errors | er erkennt Fehlerquellen; erkannte Fehlerquellen; hat Fehlerquellen erkannt | Durch die Analyse konnten wir die Fehlerquellen schnell erkennen.
+sich korrigieren lassen | to have oneself corrected | er lässt sich korrigieren; ließ sich korrigieren; hat sich korrigieren lassen | Ich lasse mich gern korrigieren, so lerne ich am meisten. | | rf=Akk
+Rückmeldung erhalten | to receive feedback | er erhält Rückmeldung; erhielt Rückmeldung; hat Rückmeldung erhalten | Nach jeder Präsentation erhalte ich Rückmeldung von meiner Lehrerin. | Feedback einholen
+die Sprachpraxis intensivieren | to intensify language practice | er intensiviert die Sprachpraxis; intensivierte …; hat … intensiviert | Vor der Prüfung will ich meine Sprachpraxis intensivieren.
+regelmäßige Übung voraussetzen | to require regular practice | es setzt regelmäßige Übung voraus; setzte … voraus; hat … vorausgesetzt | Eine Sprache zu lernen setzt regelmäßige Übung voraus.
+sich einer Sprache widmen | to devote oneself to a language | er widmet sich einer Sprache; widmete sich …; hat sich … gewidmet | Nach der Arbeit widme ich mich jeden Abend eine Stunde der deutschen Sprache. | | rf=Akk | ds=widmen + Dativ: sich einer Sache widmen
+Zeitaufwand investieren | to invest time | er investiert Zeitaufwand; investierte Zeitaufwand; hat Zeitaufwand investiert | Für die C1-Prüfung muss man viel Zeitaufwand investieren. | | ds=natürlicher: Zeit investieren
+Fortschritte erzielen | to make progress | er erzielt Fortschritte; erzielte Fortschritte; hat Fortschritte erzielt | In den letzten Monaten habe ich große Fortschritte erzielt. | Fortschritte machen, Fortschritte verzeichnen
+Fortschritte verzeichnen | to register progress | er verzeichnet Fortschritte; verzeichnete Fortschritte; hat Fortschritte verzeichnet | Das Projekt kann deutliche Fortschritte verzeichnen. | Fortschritte erzielen
+Kenntnisse anwenden | to apply knowledge | er wendet Kenntnisse an; wandte / wendete Kenntnisse an; hat Kenntnisse angewandt / angewendet | Im Praktikum konnte ich meine Kenntnisse direkt anwenden. | | n=die Anwendung, -en
+theoretisches Wissen in die Praxis umsetzen | to put theoretical knowledge into practice | er setzt theoretisches Wissen in die Praxis um; setzte … um; hat … umgesetzt | Im Projekt kann ich theoretisches Wissen in die Praxis umsetzen.
+das eigenständige Lernen | independent learning | - | Online-Kurse erfordern viel eigenständiges Lernen.
+das computergestützte Lernen | computer-assisted learning | - | Computergestütztes Lernen ist heute in vielen Schulen Standard.

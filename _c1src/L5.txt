@@ -1,0 +1,12 @@
+das Lastenrad | cargo bike | Lastenräder | Mit dem Lastenrad bringt sie die Kinder zur Kita.
+nachhaltig | sustainable | | Unsere Firma will nachhaltiger produzieren. | umweltfreundlich, klimaschonend
+die Schublade | drawer | Schubladen | Die alten Rechnungen liegen noch in der Schublade.
+das Dach | roof | Dächer | Auf dem Dach haben wir eine Solaranlage installiert.
+auf Ökostrom umsteigen | to switch to green electricity | er steigt auf Ökostrom um; stieg auf Ökostrom um; ist auf Ökostrom umgestiegen | Letztes Jahr sind wir zu Hause auf Ökostrom umgestiegen. | | px=auf + Akk
+der Anbieter | provider | Anbieter | Wir haben den Anbieter gewechselt und sparen jetzt Geld.
+gefragt sein | to be in high demand | er ist gefragt; war gefragt; ist gefragt gewesen | IT-Fachkräfte sind auf dem Arbeitsmarkt sehr gefragt. | begehrt
+die Energieberaterin | energy consultant | Energieberaterinnen | Die Energieberaterin hat uns Tipps zum Stromsparen gegeben. | | ds=männlich: der Energieberater
+der Eindruck | impression | Eindrücke | Der Bewerber hat einen sehr guten Eindruck gemacht.
+umweltfeindlich | hostile to the environment | | Einwegplastik ist besonders umweltfeindlich. | umweltschädlich | an=umweltfreundlich
+energiesparend | energy-saving | | LED-Lampen sind sehr energiesparend. | energieeffizient
+energieeffizient | energy-efficient | | Neue Kühlschränke sind deutlich energieeffizienter. | energiesparend

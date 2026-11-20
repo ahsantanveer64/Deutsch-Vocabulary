@@ -1,0 +1,59 @@
+der Verkehrsfluss | traffic flow | - | Ein Tempolimit kann den Verkehrsfluss gleichmäßiger machen.
+der Verkehrsstau | traffic jam | Verkehrsstaus | Wegen eines Unfalls stand ich eine Stunde im Verkehrsstau. | der Stau
+die Verkehrsbelastung | traffic congestion | Verkehrsbelastungen | Die Verkehrsbelastung in den Innenstädten nimmt weiter zu.
+die Unfallgefahr | risk of accidents | - | Bei Nebel steigt die Unfallgefahr deutlich.
+der Verkehrsunfall | traffic accident | Verkehrsunfälle | Jedes Jahr sterben in Deutschland Tausende Menschen bei Verkehrsunfällen.
+die Unfallursache | cause of accident | Unfallursachen | Zu hohe Geschwindigkeit ist die häufigste Unfallursache.
+die Unfallstatistik | accident statistics | Unfallstatistiken | Laut Unfallstatistik passieren die meisten Unfälle auf Landstraßen.
+die Bremsstrecke | braking distance | Bremsstrecken | Bei nasser Fahrbahn wird die Bremsstrecke länger.
+der Anhalteweg | stopping distance | Anhaltewege | Der Anhalteweg setzt sich aus Reaktionsweg und Bremsweg zusammen.
+die Reaktionszeit | reaction time | Reaktionszeiten | Müdigkeit verlängert die Reaktionszeit am Steuer.
+der Sicherheitsabstand | safe following distance | Sicherheitsabstände | Auf der Autobahn sollte man genug Sicherheitsabstand halten.
+das Fahrverhalten | driving behaviour | - | Ein Tempolimit verändert auch das Fahrverhalten der Menschen. | die Fahrweise
+die Fahrweise | driving style | Fahrweisen | Eine ruhige Fahrweise spart Kraftstoff. | das Fahrverhalten
+das Fahrtempo | driving speed | - | Bei Regen sollte man das Fahrtempo anpassen.
+der Raser | speeding driver | Raser | Die Polizei hat am Wochenende mehrere Raser gestoppt.
+der Bußgeldbescheid | fine notice | Bußgeldbescheide | Zwei Wochen nach der Fahrt kam der Bußgeldbescheid per Post.
+das Bußgeld | fine | Bußgelder | Für zu schnelles Fahren musste er ein Bußgeld von 100 Euro zahlen. | die Geldbuße, die Strafe
+der Führerschein | driving licence | Führerscheine | Wer viel zu schnell fährt, kann seinen Führerschein verlieren.
+die Verkehrskontrolle | traffic check | Verkehrskontrollen | Bei der Verkehrskontrolle musste ich meinen Führerschein zeigen.
+die Radarfalle | speed camera | Radarfallen | Kurz vor dem Ortseingang steht eine Radarfalle. | der Blitzer
+die Geschwindigkeitsbegrenzung | speed limit | Geschwindigkeitsbegrenzungen | Auf vielen Autobahnabschnitten gibt es keine Geschwindigkeitsbegrenzung. | das Tempolimit
+das Tempolimit | speed limit | Tempolimits | Über ein generelles Tempolimit auf Autobahnen wird seit Jahren gestritten. | die Geschwindigkeitsbegrenzung
+die Höchstgeschwindigkeit | maximum speed | Höchstgeschwindigkeiten | Die zulässige Höchstgeschwindigkeit in der Stadt beträgt 50 km/h.
+die Richtgeschwindigkeit | recommended speed | Richtgeschwindigkeiten | Auf deutschen Autobahnen gilt eine Richtgeschwindigkeit von 130 km/h.
+die Verkehrssicherheit | road safety | - | Mehr Kontrollen sollen die Verkehrssicherheit erhöhen.
+der Straßenverkehr | road traffic | - | Im Straßenverkehr muss man immer aufmerksam sein.
+die Verkehrsregel | traffic rule | Verkehrsregeln | Kinder lernen die wichtigsten Verkehrsregeln schon in der Grundschule.
+die Straßenverkehrsordnung | road traffic regulations | - | Die Straßenverkehrsordnung regelt das Verhalten im Straßenverkehr.
+der Blitzer | speed camera | Blitzer | Der Blitzer hat mich mit 68 km/h erwischt. | die Radarfalle
+die Messung | measurement | Messungen | Die Messung ergab eine Überschreitung von 18 km/h.
+das Messgerät | measuring device | Messgeräte | Das Messgerät muss jedes Jahr geeicht werden.
+die Überwachung | monitoring | Überwachungen | Die Überwachung des Verkehrs erfolgt zunehmend digital. | die Kontrolle
+die Kontrolle | inspection, control | Kontrollen | Vor Schulen gibt es regelmäßig Kontrollen. | die Überwachung
+die Prävention | prevention | Präventionen | Prävention ist besser als Strafe. | die Vorbeugung
+die Rücksichtnahme | consideration | - | Im Straßenverkehr ist gegenseitige Rücksichtnahme wichtig.
+die Eigenverantwortung | personal responsibility | - | Gegner des Tempolimits setzen auf die Eigenverantwortung der Fahrer.
+die Gefährdung | endangerment | Gefährdungen | Wer rast, nimmt die Gefährdung anderer in Kauf.
+die Fahrlässigkeit | negligence | - | Der Unfall wurde durch Fahrlässigkeit verursacht.
+die Ablenkung | distraction | Ablenkungen | Das Handy am Steuer ist eine gefährliche Ablenkung.
+der Fahrstreifen | traffic lane | Fahrstreifen | Wegen einer Baustelle ist nur ein Fahrstreifen frei. | die Fahrspur
+die Autobahn | motorway, highway | Autobahnen | Auf der Autobahn A3 gab es heute einen langen Stau.
+die Landstraße | country road | Landstraßen | Auf Landstraßen gilt meistens Tempo 100.
+die Innerortsstraße | urban road | Innerortsstraßen | Auf Innerortsstraßen gilt in der Regel Tempo 50.
+der Verkehrsminister | transport minister | Verkehrsminister | Der Verkehrsminister lehnt ein generelles Tempolimit ab.
+die Gesetzgebung | legislation | - | Die Gesetzgebung zum Datenschutz ist in der EU sehr streng.
+die Vorschrift | regulation | Vorschriften | Im Labor müssen alle Mitarbeiter die Vorschriften einhalten. | die Regelung, die Regel
+die Regelung | regulation | Regelungen | Für Homeoffice gibt es in unserer Firma eine klare Regelung. | die Vorschrift
+die Umsetzung | implementation | Umsetzungen | Die Umsetzung des Projekts dauerte länger als geplant. | die Realisierung, die Durchführung
+die Missachtung | disregard | - | Die Missachtung der Regeln kann teuer werden.
+die Zustimmung | approval | Zustimmungen | Für die Änderung brauchen wir die Zustimmung der Geschäftsführung. | die Genehmigung, die Einwilligung
+die Ablehnung | rejection | Ablehnungen | Die Ablehnung des Antrags kam per E-Mail.
+die Debatte | debate | Debatten | Im Bundestag gab es eine lange Debatte über das Tempolimit. | die Diskussion
+die Kontroverse | controversy | Kontroversen | Der Vorschlag löste eine heftige Kontroverse aus.
+das Argument | argument | Argumente | Das stärkste Argument für ein Tempolimit ist die Sicherheit.
+das Gegenargument | counterargument | Gegenargumente | Im Aufsatz sollte man auch die Gegenargumente nennen.
+die Umweltbelastung | environmental pollution | Umweltbelastungen | Ein Tempolimit könnte die Umweltbelastung verringern.
+der CO2-Ausstoß | CO2 emission | - | Langsameres Fahren senkt den CO2-Ausstoß.
+der Kraftstoffverbrauch | fuel consumption | - | Bei hohem Tempo steigt der Kraftstoffverbrauch stark an.
+die Energieeffizienz | energy efficiency | - | Neue Geräte haben eine deutlich bessere Energieeffizienz.

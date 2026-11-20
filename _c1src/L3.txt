@@ -1,0 +1,40 @@
+die Klimaforschung | climate research | - | Die Klimaforschung braucht langfristige Messdaten.
+die Umweltforschungsstation | environmental research station | Umweltforschungsstationen | Auf der Zugspitze gibt es eine Umweltforschungsstation.
+die Höhenforschung | high-altitude research | - | Die Höhenforschung untersucht die Luft in großen Höhen.
+die Höhenlage | high-altitude location | Höhenlagen | In dieser Höhenlage wachsen kaum noch Bäume.
+die Bedingung | condition | Bedingungen | Die Forscher arbeiten dort unter extremen Bedingungen. | die Voraussetzung
+der Wissenschaftler | scientist | Wissenschaftler | Die Wissenschaftler messen täglich die Temperatur.
+der Ökostrom | green electricity | - | Die Station wird komplett mit Ökostrom betrieben.
+der Einsatz | use, application | Einsätze | Der Einsatz von Drohnen erleichtert die Messungen. | die Verwendung, die Anwendung
+das Wärmepumpensystem | heat pump system | Wärmepumpensysteme | Das Gebäude wird mit einem Wärmepumpensystem beheizt.
+der Betrieb | operation | - | Der Betrieb der Station kostet jedes Jahr viel Geld. | ds=auch: company, business (Plural: die Betriebe)
+das Kohlendioxid | carbon dioxide | - | Die Messgeräte erfassen den Gehalt an Kohlendioxid in der Luft. | das CO2
+die Zugspitze | Germany's highest peak | - | Die Zugspitze ist 2962 Meter hoch.
+die Höhe | height | Höhen | In dieser Höhe ist die Luft deutlich dünner.
+die Grenze | border | Grenzen | Die Zugspitze liegt direkt an der Grenze zu Österreich.
+das Gebirge | mountain range | Gebirge | Die Alpen sind das größte Gebirge Europas.
+die Erstbesteigung | first ascent | Erstbesteigungen | Die Erstbesteigung der Zugspitze war im Jahr 1820.
+die Gondel | cable car cabin | Gondeln | Mit der Gondel ist man in wenigen Minuten oben.
+der Gletscher | glacier | Gletscher | Die Gletscher in den Alpen schmelzen immer schneller.
+die Eisschicht | ice layer | Eisschichten | Die Eisschicht wird jedes Jahr dünner.
+der Erdbewohner | inhabitant of the Earth | Erdbewohner | Der Klimawandel betrifft alle Erdbewohner.
+das Gletschermessnetz | glacier monitoring network | Gletschermessnetze | Das Gletschermessnetz liefert Daten aus mehreren Ländern.
+die Messung | measurement | Messungen | Die Messungen zeigen einen klaren Trend.
+das Eisvolumen | ice volume | Eisvolumen | Das Eisvolumen des Gletschers hat sich halbiert.
+die Biodiversitätsdatenbank | biodiversity database | Biodiversitätsdatenbanken | In der Biodiversitätsdatenbank sind tausende Arten erfasst.
+das Vorkommen | occurrence, presence | Vorkommen | Das Vorkommen dieser Pflanze ist auf die Alpen beschränkt.
+die Gefährdung | endangerment, threat | Gefährdungen | Die Gefährdung vieler Arten nimmt zu. | die Bedrohung
+die Pflanzenart | plant species | Pflanzenarten | Einige Pflanzenarten wandern wegen der Wärme nach oben.
+die Pilzart | fungal species | Pilzarten | Forscher haben eine neue Pilzart entdeckt.
+die Grundlage | basis, foundation | Grundlagen | Die Daten sind die Grundlage für politische Entscheidungen. | die Basis
+der Naturschutz | nature conservation | - | Der Naturschutz in den Bergen wird immer wichtiger. | der Umweltschutz
+erkunden | to explore, to investigate | er erkundet; erkundete; hat erkundet | Am ersten Tag haben wir die Umgebung erkundet. | erforschen, untersuchen | n=die Erkundung, -en
+umsetzen | to implement, to put into practice | er setzt um; setzte um; hat umgesetzt | Wir setzen das neue Konzept ab Januar um. | realisieren, durchführen | n=die Umsetzung, -en
+versorgen | to supply, to provide | er versorgt; versorgte; hat versorgt | Solarzellen versorgen die Station mit Strom. | beliefern | n=die Versorgung | px=mit + Dat
+erfolgen | to take place, to occur | es erfolgt; erfolgte; ist erfolgt | Die Auszahlung erfolgt am Ende des Monats. | stattfinden, geschehen
+durchführen | to conduct, to carry out | er führt durch; führte durch; hat durchgeführt | Wir führen jeden Monat eine Kundenumfrage durch. | umsetzen, realisieren | n=die Durchführung, -en
+gewährleisten | to ensure, to guarantee | er gewährleistet; gewährleistete; hat gewährleistet | Die Firma muss die Sicherheit der Daten gewährleisten. | sicherstellen, garantieren | n=die Gewährleistung, -en
+zusammentragen | to collect, to compile | er trägt zusammen; trug zusammen; hat zusammengetragen | Wir tragen alle Informationen für den Bericht zusammen. | sammeln
+erleichtern | to make easier | er erleichtert; erleichterte; hat erleichtert | Gute Tools erleichtern die tägliche Arbeit. | vereinfachen | n=die Erleichterung, -en
+ermöglichen | to enable | er ermöglicht; ermöglichte; hat ermöglicht | Das Stipendium ermöglicht ihr ein Studium im Ausland.
+vorkommen | to occur, to be found | es kommt vor; kam vor; ist vorgekommen | Diese Pflanze kommt nur in großen Höhen vor. | auftreten | n=das Vorkommen, -

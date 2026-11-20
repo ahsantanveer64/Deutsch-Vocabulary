@@ -1,0 +1,130 @@
+die Denkfähigkeit | ability to think | - | Zu viel Fernsehen soll die Denkfähigkeit von Kindern schwächen. | das Denkvermögen
+die Konzentrationsfähigkeit | ability to concentrate | - | Ständige Benachrichtigungen senken die Konzentrationsfähigkeit.
+die Aufmerksamkeitsspanne | attention span | Aufmerksamkeitsspannen | Durch kurze Videos wird die Aufmerksamkeitsspanne immer kürzer.
+das Denkvermögen | thinking capacity | - | Rätsel und Schach trainieren das Denkvermögen. | die Denkfähigkeit
+die Vorstellungskraft | imagination | - | Bücher fördern die Vorstellungskraft mehr als Filme. | die Fantasie
+die Kreativität | creativity | - | Langeweile kann die Kreativität fördern.
+die geistige Leistungsfähigkeit | intellectual performance | - | Genug Schlaf erhält die geistige Leistungsfähigkeit.
+die Auffassungsgabe | ability to understand quickly | - | Der neue Praktikant hat eine schnelle Auffassungsgabe.
+die kognitive Entwicklung | cognitive development | - | Spielen ist wichtig für die kognitive Entwicklung von Kindern.
+die Informationsflut | flood of information | - | Bei der täglichen Informationsflut ist es schwer, den Überblick zu behalten.
+die Informationsverarbeitung | processing of information | - | Das Gehirn braucht Pausen für die Informationsverarbeitung.
+der Medienkonsum | media consumption | - | Eltern sollten den Medienkonsum ihrer Kinder begleiten.
+der Fernsehkonsum | television consumption | - | Der Fernsehkonsum junger Menschen sinkt seit Jahren.
+der übermäßige Fernsehkonsum | excessive TV consumption | - | Übermäßiger Fernsehkonsum kann zu Bewegungsmangel führen.
+die Unterhaltungssendung | entertainment programme | Unterhaltungssendungen | Am Samstagabend laufen viele Unterhaltungssendungen.
+die Nachrichtensendung | news programme | Nachrichtensendungen | Die Tagesschau ist die bekannteste Nachrichtensendung in Deutschland.
+die Wissenssendung | educational programme | Wissenssendungen | In Wissenssendungen werden komplizierte Themen einfach erklärt.
+das Fernsehprogramm | television programme | Fernsehprogramme | Das Fernsehprogramm am Wochenende ist oft langweilig.
+die Fernsehserie | TV series | Fernsehserien | Ich lerne Deutsch auch mit deutschen Fernsehserien.
+der Zuschauer | viewer | Zuschauer | Über sechs Millionen Zuschauer sahen das Finale.
+das Publikum | audience | - | Das Publikum hat am Ende lange geklatscht.
+die Einschaltquote | viewing figures, ratings | Einschaltquoten | Die Sendung hatte eine sehr hohe Einschaltquote.
+die Gewohnheit | habit | Gewohnheiten | Abends fernzusehen ist für viele eine feste Gewohnheit.
+die Abhängigkeit | dependence, addiction | Abhängigkeiten | Die Abhängigkeit vom Smartphone ist ein wachsendes Problem. | die Sucht
+die Fernsehsucht | TV addiction | - | Fernsehsucht kann soziale Kontakte zerstören.
+die Ablenkung | distraction | Ablenkungen | Der Fernseher ist beim Lernen eine große Ablenkung. | die Zerstreuung
+die Zerstreuung | diversion, distraction | Zerstreuungen | Nach der Arbeit suchen viele Menschen Zerstreuung vor dem Fernseher. | die Ablenkung
+die Langeweile | boredom | - | Aus Langeweile schaltet man oft den Fernseher ein.
+die Freizeitgestaltung | organisation, use of leisure time | - | Die Stadt bietet viele Möglichkeiten zur Freizeitgestaltung.
+die sinnvolle Freizeitgestaltung | meaningful use of leisure time | - | Sport im Verein ist eine sinnvolle Freizeitgestaltung.
+die Urteilsfähigkeit | ability to judge | - | Medienkompetenz stärkt die Urteilsfähigkeit.
+die Entscheidungsfähigkeit | decision-making ability | - | Führungskräfte brauchen eine schnelle Entscheidungsfähigkeit.
+die Selbstständigkeit | independence | - | Im Homeoffice ist Selbstständigkeit besonders gefragt.
+die Eigeninitiative | personal initiative | - | Wir suchen Mitarbeiter mit viel Eigeninitiative.
+die Sprachkompetenz | language competence | Sprachkompetenzen | Gute Kindersendungen können die Sprachkompetenz fördern.
+die Aufmerksamkeit | attention, attentiveness | - | Vielen Dank für Ihre Aufmerksamkeit! | | fx=Im Heft: "Ability to learn". Richtig: attention, attentiveness.
+die Lernbereitschaft | willingness to learn | - | Wer viel fernsieht, zeigt oft weniger Lernbereitschaft.
+die soziale Interaktion | social interaction | sozialen Interaktionen | Kinder brauchen soziale Interaktion mehr als Bildschirmzeit.
+die zwischenmenschliche Kommunikation | interpersonal communication | - | Smartphones verändern die zwischenmenschliche Kommunikation.
+der Bewegungsmangel | lack of physical activity | - | Bewegungsmangel ist bei Büroarbeit ein großes Risiko.
+der Lebensstil | lifestyle | Lebensstile | Ein gesunder Lebensstil schützt vor vielen Krankheiten.
+die Medienvielfalt | diversity of media | - | Die Medienvielfalt ist wichtig für eine Demokratie.
+der Medienwandel | transformation of the media | - | Durch den Medienwandel verlieren Zeitungen viele Leser. | | ds=Im Heft zweimal notiert (Nr. 43 und 44).
+der technologische Fortschritt | technological progress | - | Der technologische Fortschritt verändert unsere Arbeitswelt.
+die Meinungsbildung | formation of opinions | - | Medien spielen eine zentrale Rolle bei der Meinungsbildung.
+die öffentliche Meinung | public opinion | - | Talkshows beeinflussen die öffentliche Meinung.
+die Beeinflussung | influence | Beeinflussungen | Werbung zielt auf die Beeinflussung der Kunden. | der Einfluss
+die Informationsvermittlung | communication, transmission of information | - | Die Informationsvermittlung im Fernsehen ist oft zu oberflächlich.
+der Wahrheitsgehalt | truthfulness, content of truth | - | Den Wahrheitsgehalt von Nachrichten sollte man immer prüfen.
+die Glaubwürdigkeit | credibility | - | Durch Fake News leidet die Glaubwürdigkeit der Medien.
+die Objektivität | objectivity | - | Journalisten sollten Objektivität bewahren.
+die Oberflächlichkeit | superficiality | - | Viele kritisieren die Oberflächlichkeit von Reality-Shows.
+die Unterhaltungskultur | entertainment culture | Unterhaltungskulturen | Streamingdienste prägen die heutige Unterhaltungskultur.
+der Bildungsauftrag | educational responsibility, mission | Bildungsaufträge | Das öffentlich-rechtliche Fernsehen hat einen Bildungsauftrag.
+bildungsfern | distant from education | | Kinder aus bildungsfernen Familien sehen oft mehr fern.
+anspruchsvoll | demanding, sophisticated | | Arte zeigt eher anspruchsvolle Dokumentationen. | | an=anspruchslos
+unterhaltsam | entertaining | | Die Serie ist unterhaltsam, aber nicht sehr lehrreich. | | an=langweilig
+manipulativ | manipulative | | Manche Werbespots sind sehr manipulativ.
+aufmerksamkeitsfördernd | promoting attention | | Kurze Pausen wirken aufmerksamkeitsfördernd. | konzentrationsfördernd
+die Reaktionsfähigkeit herabsetzen | to reduce the ability to react | es setzt die Reaktionsfähigkeit herab; setzte … herab; hat … herabgesetzt | Müdigkeit kann die Reaktionsfähigkeit stark herabsetzen. | | fx=Im Heft: "Reduce Performance". Genauer: die Fähigkeit zu reagieren verringern.
+die Entwicklung fördern | to promote development | er fördert die Entwicklung; förderte die Entwicklung; hat die Entwicklung gefördert | Gute Kindersendungen können die Entwicklung fördern.
+fördern | to promote | er fördert; förderte; hat gefördert | Unsere Firma fördert die Weiterbildung ihrer Mitarbeiter. | unterstützen, anregen | n=die Förderung, -en
+anregen | to stimulate | er regt an; regte an; hat angeregt | Gute Fragen regen die Diskussion an. | fördern | n=die Anregung, -en
+beeinflussen | to influence | er beeinflusst; beeinflusste; hat beeinflusst | Bewertungen im Internet beeinflussen unsere Kaufentscheidungen. | prägen | n=die Beeinflussung, -en
+ablenken | to distract | er lenkt ab; lenkte ab; hat abgelenkt | Das Handy lenkt mich beim Lernen ständig ab. | | n=die Ablenkung, -en
+berieseln | to passively consume | er berieselt; berieselte; hat berieselt | Viele lassen sich abends nur noch vom Fernsehen berieseln. | | ds=meist: sich berieseln lassen
+hinterfragen | to question critically | er hinterfragt; hinterfragte; hat hinterfragt | Man sollte Informationen aus dem Internet immer hinterfragen. | etwas kritisch hinterfragen
+bewerten | to evaluate | er bewertet; bewertete; hat bewertet | Die Jury bewertet die Projekte nach drei Kriterien. | beurteilen, einschätzen | n=die Bewertung, -en
+beurteilen | to assess, to judge | er beurteilt; beurteilte; hat beurteilt | Es ist schwer, die Qualität einer Quelle zu beurteilen. | bewerten, einschätzen | n=die Beurteilung, -en
+verarbeiten | to process | er verarbeitet; verarbeitete; hat verarbeitet | Kinder müssen Bilder und Eindrücke erst verarbeiten. | | n=die Verarbeitung, -en
+aufnehmen | to absorb, to take in | er nimmt auf; nahm auf; hat aufgenommen | Nach dem langen Meeting konnte ich nichts mehr aufnehmen. | | n=die Aufnahme, -n
+einordnen | to put into context, to classify | er ordnet ein; ordnete ein; hat eingeordnet | Gute Journalisten ordnen Nachrichten für die Zuschauer ein. | | n=die Einordnung, -en
+darstellen | to portray, to present | er stellt dar; stellte dar; hat dargestellt | Die Grafik stellt die Entwicklung der Umsätze dar. | präsentieren, zeigen | n=die Darstellung, -en
+veranschaulichen | to illustrate | er veranschaulicht; veranschaulichte; hat veranschaulicht | Ein Diagramm veranschaulicht die Zahlen besser als eine Tabelle. | verdeutlichen | n=die Veranschaulichung, -en
+vereinfachen | to simplify | er vereinfacht; vereinfachte; hat vereinfacht | Die neue App vereinfacht die Zeiterfassung. | erleichtern | n=die Vereinfachung, -en
+übertreiben | to exaggerate | er übertreibt; übertrieb; hat übertrieben | Die Werbung übertreibt die Wirkung des Produkts. | | n=die Übertreibung, -en
+unterschlagen | to omit, to suppress information | er unterschlägt; unterschlug; hat unterschlagen | Der Bericht unterschlägt wichtige Fakten. | verschweigen | ds=auch: Geld unterschlagen = to embezzle
+hervorheben | to emphasise | er hebt hervor; hob hervor; hat hervorgehoben | In der Präsentation möchte ich drei Punkte hervorheben. | betonen, etwas in den Vordergrund stellen | n=die Hervorhebung, -en
+verschweigen | to conceal, to keep silent about | er verschweigt; verschwieg; hat verschwiegen | Er hat seinem Chef den Fehler verschwiegen. | unterschlagen
+aufgreifen | to take up, to address a topic | er greift auf; griff auf; hat aufgegriffen | Die Talkshow greift ein aktuelles Thema auf. | thematisieren
+thematisieren | to address, to discuss a topic | er thematisiert; thematisierte; hat thematisiert | Der Film thematisiert die Folgen des Klimawandels. | aufgreifen
+prägen | to shape, to influence | er prägt; prägte; hat geprägt | Die Kindheit prägt einen Menschen stark. | beeinflussen | n=die Prägung, -en
+beeinflusst werden | to be influenced | er wird beeinflusst; wurde beeinflusst; ist beeinflusst worden | Kinder werden durch Werbung stark beeinflusst. | | ds=Passiv von beeinflussen
+sich auseinandersetzen mit | to engage critically with | er setzt sich auseinander; setzte sich auseinander; hat sich auseinandergesetzt | In der Schule setzen wir uns mit Fake News auseinander. | sich mit etwas auseinandersetzen | rf=Akk | px=mit + Dat | n=die Auseinandersetzung, -en
+sich orientieren an | to be guided by | er orientiert sich; orientierte sich; hat sich orientiert | Viele Jugendliche orientieren sich an Influencern. | | rf=Akk | px=an + Dat | n=die Orientierung
+sich gewöhnen an | to get used to | er gewöhnt sich; gewöhnte sich; hat sich gewöhnt | An das frühe Aufstehen habe ich mich gewöhnt. | | rf=Akk | px=an + Akk | n=die Gewöhnung
+abhängen von | to depend on | es hängt ab; hing ab; hat abgehangen | Der Erfolg hängt von vielen Faktoren ab. | auf etwas angewiesen sein | px=von + Dat | n=die Abhängigkeit, -en
+verzichten auf | to forgo something, to abstain | er verzichtet; verzichtete; hat verzichtet | Eine Woche lang hat die Familie auf den Fernseher verzichtet. | | px=auf + Akk | n=der Verzicht
+beitragen zu | to contribute to | er trägt bei; trug bei; hat beigetragen | Jeder kann zum Klimaschutz beitragen. | einen Beitrag zu etwas leisten | px=zu + Dat | n=der Beitrag, ¨-e
+führen zu | to lead to | es führt; führte; hat geführt | Zu wenig Schlaf führt zu Konzentrationsproblemen. | etwas zur Folge haben | px=zu + Dat
+sich auswirken auf | to affect, to have an impact on | es wirkt sich aus; wirkte sich aus; hat sich ausgewirkt | Der Stress wirkt sich auf die Gesundheit aus. | sich positiv auf etwas auswirken | rf=Akk | px=auf + Akk | n=die Auswirkung, -en
+entgegenwirken | to counteract | er wirkt entgegen; wirkte entgegen; hat entgegengewirkt | Mit Sport kann man dem Bewegungsmangel entgegenwirken. | einer Gefahr entgegenwirken | cs=D
+einschränken | to restrict, to limit | er schränkt ein; schränkte ein; hat eingeschränkt | Eltern sollten die Bildschirmzeit ihrer Kinder einschränken. | begrenzen | n=die Einschränkung, -en
+erweitern | to broaden, to expand | er erweitert; erweiterte; hat erweitert | Reisen erweitert den Horizont. | ausbauen | n=die Erweiterung, -en
+hemmen | to hinder | er hemmt; hemmte; hat gehemmt | Zu viel Fernsehen kann die Sprachentwicklung hemmen. | behindern | n=die Hemmung, -en
+bildungsfördernd | educational | | Viele Eltern suchen bildungsfördernde Sendungen für ihre Kinder. | lehrreich | an=bildungshemmend
+bildungsorientiert | education-oriented | | Das Programm ist stark bildungsorientiert.
+lehrreich | educational | | Die Dokumentation war sehr lehrreich. | bildungsfördernd, informativ
+informativ | informative | | Der Vortrag war kurz, aber sehr informativ. | aufschlussreich, lehrreich
+unterhaltsam | entertaining | | Die Präsentation war informativ und unterhaltsam. | | an=langweilig
+anspruchsvoll | demanding, sophisticated | | Das Programm richtet sich an ein anspruchsvolles Publikum. | | an=anspruchslos
+aufschlussreich | enlightening | | Das Gespräch mit dem Kunden war sehr aufschlussreich. | informativ
+hintergründig | profound, deep | | Der Film hat einen hintergründigen Humor. | tiefgründig
+vielschichtig | multifaceted | | Das Thema ist sehr vielschichtig. | komplex
+oberflächlich | superficial | | Die Berichterstattung war leider sehr oberflächlich. | | an=gründlich
+einseitig | one-sided | | Der Bericht ist einseitig und zeigt nur eine Meinung. | voreingenommen | an=ausgewogen
+verzerrt | distorted | | Social Media zeigt oft ein verzerrtes Bild der Realität.
+irreführend | misleading | | Die Überschrift ist irreführend.
+voreingenommen | biased | | Ein guter Journalist sollte nicht voreingenommen sein. | einseitig | an=unvoreingenommen
+glaubwürdig | credible | | Die Quelle wirkt glaubwürdig. | | an=unglaubwürdig
+unglaubwürdig | not credible | | Seine Ausrede klang ziemlich unglaubwürdig. | | an=glaubwürdig
+sachlich | factual, objective | | Bitte bleiben Sie in der Diskussion sachlich. | objektiv | an=unsachlich
+sachgerecht | appropriate, proper | | Die Daten müssen sachgerecht ausgewertet werden. | angemessen
+realitätsnah | close to reality | | Die Serie zeigt den Alltag in einer Klinik sehr realitätsnah. | wirklichkeitsgetreu | an=realitätsfern
+realitätsfern | detached from reality | | Viele Werbebilder sind völlig realitätsfern. | | an=realitätsnah
+wirklichkeitsgetreu | true to reality | | Der Film stellt die Ereignisse wirklichkeitsgetreu dar. | realitätsnah
+aufmerksamkeitsheischend | attention-seeking | | Viele Schlagzeilen sind nur aufmerksamkeitsheischend.
+quotenorientiert | ratings-oriented | | Private Sender sind meistens quotenorientiert.
+kommerziell | commercial | | Kommerzielle Sender finanzieren sich durch Werbung.
+mediengeprägt | shaped by media | | Wir leben in einer stark mediengeprägten Gesellschaft.
+medienkompetent | media-literate | | Schulen sollen Kinder medienkompetent machen.
+reflektiert | thoughtful, reflective | | Sie geht sehr reflektiert mit sozialen Medien um. | überlegt
+ablenkend | distracting | | Ein laufender Fernseher wirkt beim Lernen ablenkend.
+zeitaufwendig | time-consuming | | Gute Recherche ist zeitaufwendig. | zeitraubend
+zeitraubend | time-consuming | | Lange Meetings ohne Agenda sind zeitraubend. | zeitaufwendig
+konzentrationsfördernd | concentration-enhancing | | Eine ruhige Umgebung wirkt konzentrationsfördernd. | aufmerksamkeitsfördernd
+reizüberflutet | causing sensory overload | | Nach einem Tag im Einkaufszentrum fühle ich mich reizüberflutet. | | ds=genauer: von zu vielen Reizen überfordert
+meinungsbildend | opinion-forming | | Große Zeitungen sind stark meinungsbildend.
+suchtfördernd | addiction-promoting | | Endloses Scrollen ist suchtfördernd.
+bildungshemmend | hindering education | | Zu viel Fernsehen kann bildungshemmend wirken. | | an=bildungsfördernd

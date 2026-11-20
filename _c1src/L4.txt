@@ -1,0 +1,10 @@
+der Wohnraummangel | housing shortage | - | Der Wohnraummangel trifft vor allem Familien und Studierende. | die Wohnungsnot, die Wohnraumknappheit
+die Sanierung | renovation, modernisation | Sanierungen | Nach der Sanierung ist die Miete um 30 Prozent gestiegen. | die Renovierung, die Modernisierung
+sanieren | to renovate | er saniert; sanierte; hat saniert | Der Eigentümer will das ganze Haus sanieren. | renovieren, modernisieren | n=die Sanierung, -en
+modernisieren | to modernise | er modernisiert; modernisierte; hat modernisiert | Wir müssen unsere IT-Systeme dringend modernisieren. | sanieren, erneuern | n=die Modernisierung, -en
+der Wohnungseigentümer | apartment owner | Wohnungseigentümer | Der Wohnungseigentümer wohnt selbst im Ausland.
+kündigen | to terminate, to give notice | er kündigt; kündigte; hat gekündigt | Sie hat ihren Job gekündigt und ist nach Berlin gezogen. | | n=die Kündigung, -en
+die Immobilie | property, real estate | Immobilien | Immobilien in Großstädten sind eine beliebte Geldanlage.
+der Eigenbedarf | owner's personal need | - | Der Vermieter hat wegen Eigenbedarf gekündigt.
+das Spekulationsobjekt | speculative property | Spekulationsobjekte | Viele Wohnungen werden nur noch als Spekulationsobjekt gekauft.
+besitzen | to own | er besitzt; besaß; hat besessen | Seine Familie besitzt drei Wohnungen in der Stadt. | haben | n=der Besitz

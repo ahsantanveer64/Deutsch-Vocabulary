@@ -1,0 +1,93 @@
+das papierlose Büro | paperless office | papierlosen Büros | Seit letztem Jahr arbeiten wir im papierlosen Büro.
+die Digitalisierung | digitalisation | - | Die Digitalisierung verändert fast alle Arbeitsprozesse.
+die digitale Transformation | digital transformation | - | Die digitale Transformation braucht vor allem gut geschulte Mitarbeiter. | der digitale Wandel
+die Büroorganisation | office organisation | - | Eine gute Büroorganisation spart jeden Tag Zeit.
+die Büroverwaltung | office administration | - | Frau Klein ist für die gesamte Büroverwaltung zuständig.
+der Papierverbrauch | paper consumption | - | Durch digitale Rechnungen ist unser Papierverbrauch stark gesunken.
+der Papierkram | paperwork | - | Am Freitag erledige ich immer den Papierkram.
+die Dokumentenverwaltung | document management | - | Die Dokumentenverwaltung läuft bei uns über SharePoint.
+die elektronische Akte | electronic file | elektronischen Akten | Alle Kundendaten sind in der elektronischen Akte gespeichert.
+das Dokumentenmanagementsystem | document management system | Dokumentenmanagementsysteme | Das neue Dokumentenmanagementsystem wird im Mai eingeführt.
+die Datei | file | Dateien | Kannst du mir die Datei bitte noch einmal schicken?
+der Dateianhang | file attachment | Dateianhänge | Der Dateianhang war leider zu groß für das Postfach. | der Anhang
+die Cloud | cloud | Clouds | Wir speichern alle Projektdateien in der Cloud.
+der Cloud-Speicher | cloud storage | Cloud-Speicher | Der Cloud-Speicher ist fast voll.
+die Datenspeicherung | data storage | - | Die Datenspeicherung muss den Regeln der DSGVO entsprechen.
+die Datenübertragung | data transmission | Datenübertragungen | Die Datenübertragung zwischen den Systemen ist verschlüsselt.
+die elektronische Signatur | electronic signature | elektronischen Signaturen | Verträge können wir jetzt mit einer elektronischen Signatur unterschreiben. | die digitale Unterschrift
+die digitale Unterschrift | digital signature | digitalen Unterschriften | Für die Freigabe reicht eine digitale Unterschrift. | die elektronische Signatur
+der digitale Arbeitsplatz | digital workplace | digitalen Arbeitsplätze | Zum digitalen Arbeitsplatz gehören Laptop, Teams und Cloud-Zugang.
+die Büroausstattung | office equipment | Büroausstattungen | Die Büroausstattung wird jedes Jahr überprüft.
+der Drucker | printer | Drucker | Der Drucker im dritten Stock ist schon wieder kaputt.
+die Aktenablage | filing of documents | Aktenablagen | Die Aktenablage nimmt in unserem Büro viel Platz ein.
+die papierbasierte Verwaltung | paper-based administration | - | Die papierbasierte Verwaltung ist langsam und fehleranfällig.
+einscannen | to scan | er scannt ein; scannte ein; hat eingescannt | Bitte scannen Sie die Rechnung ein und laden Sie sie hoch. | scannen
+digitalisieren | to digitise | er digitalisiert; digitalisierte; hat digitalisiert | Das Archiv soll bis Ende des Jahres digitalisiert werden. | | n=die Digitalisierung, -en
+elektronisch speichern | to store electronically | er speichert elektronisch; speicherte elektronisch; hat elektronisch gespeichert | Alle Belege werden elektronisch gespeichert. | | n=die Speicherung
+Dokumente verwalten | to manage documents | er verwaltet Dokumente; verwaltete Dokumente; hat Dokumente verwaltet | Mit SharePoint können wir Dokumente zentral verwalten. | | n=die Dokumentenverwaltung
+auf Dateien zugreifen | to access files | er greift auf Dateien zu; griff auf Dateien zu; hat auf Dateien zugegriffen | Über VPN kann ich auch von zu Hause auf Dateien zugreifen. | | px=auf + Akk | n=der Zugriff, -e
+Daten abrufen | to retrieve data | er ruft Daten ab; rief Daten ab; hat Daten abgerufen | Power BI ruft die Daten jede Nacht automatisch ab. | | n=der Abruf, -e
+Dokumente weiterleiten | to forward documents | er leitet Dokumente weiter; leitete Dokumente weiter; hat Dokumente weitergeleitet | Ich leite Ihnen die Dokumente gleich weiter. | | n=die Weiterleitung, -en
+Unterlagen bearbeiten | to process documents | er bearbeitet Unterlagen; bearbeitete Unterlagen; hat Unterlagen bearbeitet | Die Personalabteilung bearbeitet Ihre Unterlagen bis Freitag. | | n=die Bearbeitung, -en
+Dokumente freigeben | to approve, to release documents | er gibt Dokumente frei; gab Dokumente frei; hat Dokumente freigegeben | Der Teamleiter muss die Dokumente noch freigeben. | | n=die Freigabe, -n
+eine Datei aktualisieren | to update a file | er aktualisiert eine Datei; aktualisierte eine Datei; hat eine Datei aktualisiert | Ich habe die Datei mit den neuen Zahlen aktualisiert. | | n=die Aktualisierung, -en
+Informationen austauschen | to exchange information | er tauscht Informationen aus; tauschte Informationen aus; hat Informationen ausgetauscht | Über Teams tauschen wir Informationen schneller aus. | | n=der Austausch
+Arbeitsabläufe optimieren | to optimise workflows | er optimiert Arbeitsabläufe; optimierte Arbeitsabläufe; hat Arbeitsabläufe optimiert | Mit Power Automate konnten wir viele Arbeitsabläufe optimieren. | Arbeitsprozesse beschleunigen | n=die Optimierung, -en
+Verwaltungsprozesse vereinfachen | to simplify administrative processes | er vereinfacht Verwaltungsprozesse; vereinfachte Verwaltungsprozesse; hat Verwaltungsprozesse vereinfacht | Digitale Formulare vereinfachen die Verwaltungsprozesse. | | n=die Vereinfachung, -en
+Arbeitsprozesse beschleunigen | to speed up work processes | er beschleunigt Arbeitsprozesse; beschleunigte Arbeitsprozesse; hat Arbeitsprozesse beschleunigt | Automatische Freigaben beschleunigen die Arbeitsprozesse. | Arbeitsabläufe optimieren | n=die Beschleunigung, -en
+papiergebundene Prozesse ersetzen | to replace paper-based processes | er ersetzt papiergebundene Prozesse; ersetzte papiergebundene Prozesse; hat papiergebundene Prozesse ersetzt | Wir wollen alle papiergebundenen Prozesse bis 2027 ersetzen. | | n=der Ersatz
+auf Papier verzichten | to do without paper | er verzichtet auf Papier; verzichtete auf Papier; hat auf Papier verzichtet | In der Buchhaltung verzichten wir inzwischen ganz auf Papier. | | px=auf + Akk | n=der Verzicht
+Dokumente digital bereitstellen | to provide documents digitally | er stellt Dokumente digital bereit; stellte Dokumente digital bereit; hat Dokumente digital bereitgestellt | Alle Schulungsunterlagen werden digital bereitgestellt. | | n=die Bereitstellung, -en
+ortsunabhängig arbeiten | to work independently of location | er arbeitet ortsunabhängig; arbeitete ortsunabhängig; hat ortsunabhängig gearbeitet | Dank Cloud und Laptop kann ich ortsunabhängig arbeiten.
+der standortunabhängige Zugriff | location-independent access | - | Der standortunabhängige Zugriff auf Dateien ist für Remote-Teams wichtig.
+Änderungen nachvollziehen | to track changes | er vollzieht Änderungen nach; vollzog Änderungen nach; hat Änderungen nachvollzogen | Mit dem Versionsverlauf kann man alle Änderungen nachvollziehen.
+Arbeitszeit einsparen | to save working time | er spart Arbeitszeit ein; sparte Arbeitszeit ein; hat Arbeitszeit eingespart | Durch die Automatisierung sparen wir pro Woche zehn Stunden Arbeitszeit ein. | | n=die Einsparung, -en
+den Verwaltungsaufwand reduzieren | to reduce administrative work | er reduziert den Verwaltungsaufwand; reduzierte den Verwaltungsaufwand; hat den Verwaltungsaufwand reduziert | Digitale Rechnungen reduzieren den Verwaltungsaufwand deutlich. | | n=die Reduzierung, -en
+die Effizienzsteigerung | increase in efficiency | Effizienzsteigerungen | Das neue System brachte eine Effizienzsteigerung von 20 Prozent.
+die Zeitersparnis | time saving | Zeitersparnisse | Die Zeitersparnis durch das Dashboard ist enorm.
+die Kostenersparnis | cost saving | Kostenersparnisse | Die Kostenersparnis liegt bei etwa 5.000 Euro im Jahr. | die Kostensenkung
+die Produktivitätssteigerung | increase in productivity | Produktivitätssteigerungen | Homeoffice kann zu einer Produktivitätssteigerung führen.
+die Ressourcenschonung | conservation of resources | - | Weniger Papier bedeutet auch mehr Ressourcenschonung.
+die Nachhaltigkeit | sustainability | - | Nachhaltigkeit ist ein wichtiges Ziel unserer Firma.
+die Platzersparnis | saving of space | - | Ohne Aktenschränke haben wir eine große Platzersparnis.
+die Kostensenkung | cost reduction | Kostensenkungen | Die Geschäftsführung erwartet eine Kostensenkung von zehn Prozent. | die Kostenersparnis
+die Arbeitserleichterung | simplification of work | Arbeitserleichterungen | Die neue Software ist eine echte Arbeitserleichterung.
+die Flexibilität | flexibility | - | Mitarbeiter wünschen sich mehr Flexibilität bei den Arbeitszeiten.
+die Zugänglichkeit | accessibility | - | Die Zugänglichkeit der Daten muss jederzeit gewährleistet sein. | die Erreichbarkeit
+die Verfügbarkeit | availability | Verfügbarkeiten | Die Verfügbarkeit des Servers liegt bei 99,9 Prozent.
+die Fehlerreduzierung | reduction in errors | Fehlerreduzierungen | Automatische Prüfungen führen zu einer deutlichen Fehlerreduzierung.
+die Bearbeitungszeit verkürzen | to shorten processing time | er verkürzt die Bearbeitungszeit; verkürzte die Bearbeitungszeit; hat die Bearbeitungszeit verkürzt | Mit digitalen Anträgen konnten wir die Bearbeitungszeit verkürzen. | | n=die Verkürzung, -en
+die Zusammenarbeit erleichtern | to facilitate collaboration | er erleichtert die Zusammenarbeit; erleichterte die Zusammenarbeit; hat die Zusammenarbeit erleichtert | Gemeinsame Ordner erleichtern die Zusammenarbeit im Team. | | n=die Erleichterung, -en
+Betriebskosten einsparen | to save operating costs | er spart Betriebskosten ein; sparte Betriebskosten ein; hat Betriebskosten eingespart | Durch weniger Drucker sparen wir Betriebskosten ein.
+wertvolle Arbeitszeit gewinnen | to gain valuable working time | er gewinnt wertvolle Arbeitszeit; gewann wertvolle Arbeitszeit; hat wertvolle Arbeitszeit gewonnen | Durch automatische Berichte gewinnen wir wertvolle Arbeitszeit.
+die Datensicherheit | data security | - | Die Datensicherheit hat in unserem Unternehmen höchste Priorität. | der Datenschutz
+der Datenschutz | data protection | - | Beim Datenschutz gibt es in der EU strenge Regeln. | die Datensicherheit
+die Cyberkriminalität | cybercrime | - | Cyberkriminalität verursacht jedes Jahr Schäden in Milliardenhöhe.
+der Datenverlust | data loss | Datenverluste | Regelmäßige Backups schützen vor Datenverlust.
+der Systemausfall | system failure | Systemausfälle | Wegen eines Systemausfalls konnten wir zwei Stunden nicht arbeiten.
+die technische Störung | technical disruption | technischen Störungen | Aufgrund einer technischen Störung ist die Website nicht erreichbar.
+die Abhängigkeit von der Technik | dependence on technology | - | Die Abhängigkeit von der Technik wird bei jedem Stromausfall sichtbar.
+die Umstellung | transition, conversion | Umstellungen | Die Umstellung auf das neue System dauerte drei Monate.
+der Umstellungsaufwand | effort required for the transition | - | Der Umstellungsaufwand wurde am Anfang unterschätzt.
+die Anschaffungskosten | acquisition costs | Pl | Die Anschaffungskosten für die Software sind hoch.
+die laufenden Kosten | ongoing costs | Pl | Neben den Lizenzen gibt es auch laufende Kosten für Wartung.
+der Schulungsbedarf | need for training | - | Bei älteren Kollegen ist der Schulungsbedarf größer.
+die Benutzerfreundlichkeit | user-friendliness | - | Die Benutzerfreundlichkeit der App wurde stark verbessert.
+die technische Infrastruktur | technical infrastructure | technischen Infrastrukturen | Ohne gute technische Infrastruktur funktioniert kein papierloses Büro.
+die mangelnde Akzeptanz | lack of acceptance | - | Das größte Problem war die mangelnde Akzeptanz bei den Mitarbeitern.
+die Bildschirmbelastung | strain caused by screens | - | Lange Arbeitstage am Laptop erhöhen die Bildschirmbelastung.
+die Ablenkungsgefahr | risk of distraction | - | Bei ständigen Benachrichtigungen ist die Ablenkungsgefahr groß.
+unbefugten Zugriff verhindern | to prevent unauthorised access | er verhindert unbefugten Zugriff; verhinderte unbefugten Zugriff; hat unbefugten Zugriff verhindert | Die Zwei-Faktor-Anmeldung soll unbefugten Zugriff verhindern. | | n=die Verhinderung
+sensible Daten schützen | to protect sensitive data | er schützt sensible Daten; schützte sensible Daten; hat sensible Daten geschützt | Wir verschlüsseln alle Laptops, um sensible Daten zu schützen. | | n=der Schutz
+technische Voraussetzungen erfüllen | to meet technical requirements | er erfüllt technische Voraussetzungen; erfüllte technische Voraussetzungen; hat technische Voraussetzungen erfüllt | Ältere Rechner erfüllen die technischen Voraussetzungen nicht mehr. | | n=die Erfüllung
+Mitarbeiterinnen und Mitarbeiter schulen | to train employees | er schult Mitarbeiterinnen und Mitarbeiter; schulte …; hat … geschult | Vor dem Go-live schulen wir alle Mitarbeiterinnen und Mitarbeiter. | | n=die Schulung, -en
+mögliche Risiken minimieren | to minimise potential risks | er minimiert mögliche Risiken; minimierte mögliche Risiken; hat mögliche Risiken minimiert | Mit klaren Zugriffsrechten minimieren wir mögliche Risiken. | | n=die Minimierung
+Papier und Druckertinte einsparen | to save paper and printer ink | er spart Papier und Druckertinte ein; sparte … ein; hat … eingespart | Mit digitalen Rechnungen sparen wir Papier und Druckertinte ein.
+den Papierbedarf verringern | to reduce paper requirements | er verringert den Papierbedarf; verringerte den Papierbedarf; hat den Papierbedarf verringert | Doppelseitiges Drucken verringert den Papierbedarf. | | n=die Verringerung
+natürliche Ressourcen schonen | to conserve natural resources | er schont natürliche Ressourcen; schonte natürliche Ressourcen; hat natürliche Ressourcen geschont | Recyclingpapier hilft, natürliche Ressourcen zu schonen. | | n=die Schonung
+die Umweltbelastung verringern | to reduce environmental impact | er verringert die Umweltbelastung; verringerte die Umweltbelastung; hat die Umweltbelastung verringert | Weniger Dienstreisen verringern die Umweltbelastung.
+langfristig umweltfreundlicher handeln | to act in a more environmentally friendly way in the long term | er handelt langfristig umweltfreundlicher; handelte …; hat … gehandelt | Unternehmen müssen langfristig umweltfreundlicher handeln.
+digitale Lösungen einsetzen | to use digital solutions | er setzt digitale Lösungen ein; setzte digitale Lösungen ein; hat digitale Lösungen eingesetzt | Im Kundenservice setzen wir immer mehr digitale Lösungen ein. | | n=der Einsatz
+die Digitalisierung vorantreiben | to drive digitalisation forward | er treibt die Digitalisierung voran; trieb die Digitalisierung voran; hat die Digitalisierung vorangetrieben | Unsere neue CIO will die Digitalisierung vorantreiben.
+zukunftsorientierte Arbeitsplätze schaffen | to create future-oriented workplaces | er schafft zukunftsorientierte Arbeitsplätze; schuf zukunftsorientierte Arbeitsplätze; hat zukunftsorientierte Arbeitsplätze geschaffen | Die Firma will in der Region zukunftsorientierte Arbeitsplätze schaffen.
+den digitalen Wandel gestalten | to shape digital transformation | er gestaltet den digitalen Wandel; gestaltete den digitalen Wandel; hat den digitalen Wandel gestaltet | Wir wollen den digitalen Wandel aktiv gestalten, statt nur zu reagieren. | | n=die Gestaltung

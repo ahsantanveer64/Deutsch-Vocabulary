@@ -1,0 +1,89 @@
+der Auszubildende | trainee | Auszubildenden | Der Auszubildende sucht eine günstige Wohnung in der Nähe des Betriebs. | der Azubi | ds=wird wie ein Adjektiv dekliniert: ein Auszubildender, die Auszubildende
+die Wohnmöglichkeit | housing option | Wohnmöglichkeiten | Für Azubis gibt es in der Stadt nur wenige Wohnmöglichkeiten.
+die Wohnungsnot | housing need, shortage | - | In Großstädten herrscht große Wohnungsnot. | der Wohnraummangel, die Wohnraumknappheit
+die Mietwohnung | rental apartment | Mietwohnungen | Eine Mietwohnung in München ist für Azubis kaum bezahlbar.
+das Studentenwohnheim | student residence | Studentenwohnheime | Im Studentenwohnheim ist die Miete relativ günstig. | das Wohnheim
+das Wohnheim | dormitory | Wohnheime | Das Wohnheim für Auszubildende liegt direkt am Bahnhof. | das Studentenwohnheim
+die Zwischenmiete | temporary subletting | Zwischenmieten | Für die ersten drei Monate wohnt sie zur Zwischenmiete.
+der Mietvertrag | rental contract | Mietverträge | Lesen Sie den Mietvertrag genau, bevor Sie unterschreiben.
+der Vermieter | landlord | Vermieter | Der Vermieter hat die Heizung immer noch nicht repariert.
+der Mieter | tenant | Mieter | Die Mieter beschweren sich über die hohen Nebenkosten.
+die Kaution | security deposit | Kautionen | Die Kaution beträgt drei Kaltmieten.
+die Nebenkosten | additional costs | Pl | In den Nebenkosten sind Wasser und Müllabfuhr enthalten.
+die Warmmiete | rent including utilities | Warmmieten | Die Warmmiete liegt bei 650 Euro im Monat.
+die Kaltmiete | rent excluding utilities | Kaltmieten | Die Kaltmiete ist niedrig, aber die Nebenkosten sind hoch.
+die Wohngegend | residential area | Wohngegenden | Das ist eine ruhige Wohngegend mit viel Grün. | die Gegend
+die Entfernung | distance | Entfernungen | Die Entfernung zum Ausbildungsbetrieb beträgt 15 Kilometer.
+die Verkehrsanbindung | transport connection | Verkehrsanbindungen | Die Wohnung hat eine gute Verkehrsanbindung an die Innenstadt.
+die Erreichbarkeit | accessibility | - | Für Pendler ist die Erreichbarkeit mit Bus und Bahn entscheidend. | die Zugänglichkeit
+die Lebenshaltungskosten | cost of living | Pl | Die Lebenshaltungskosten sind in den letzten Jahren stark gestiegen.
+die finanzielle Belastung | financial burden | finanziellen Belastungen | Die hohe Miete ist eine große finanzielle Belastung.
+die Mietpreiserhöhung | rent increase | Mietpreiserhöhungen | Der Vermieter hat eine Mietpreiserhöhung angekündigt. | die Mieterhöhung
+die Mietpreisbremse | rent control | Mietpreisbremsen | Die Mietpreisbremse soll Mieter vor zu starken Erhöhungen schützen.
+die Bezahlbarkeit | affordability | - | Die Bezahlbarkeit von Wohnraum ist ein großes politisches Thema.
+die Ausbildungsvergütung | training allowance | Ausbildungsvergütungen | Mit der Ausbildungsvergütung allein kann man keine Wohnung bezahlen.
+das Einkommen | income | Einkommen | Fast die Hälfte ihres Einkommens gibt sie für Miete aus.
+die Ausgaben | expenses | Pl | Ich schreibe alle meine Ausgaben in eine Excel-Tabelle. | die Kosten | ds=Singular: die Ausgabe (auch: edition, issue)
+der Zuschuss | subsidy, grant | Zuschüsse | Für die Miete bekommt sie einen Zuschuss vom Staat.
+die staatliche Förderung | government support | staatlichen Förderungen | Viele Azubis wissen nicht, dass sie eine staatliche Förderung beantragen können.
+die finanzielle Unabhängigkeit | financial independence | - | Mit der ersten eigenen Wohnung beginnt die finanzielle Unabhängigkeit.
+die Kostenübernahme | assumption of costs | Kostenübernahmen | Der Betrieb hat die Kostenübernahme für das Ticket zugesagt.
+die Mietbelastung | rental burden | Mietbelastungen | Die Mietbelastung liegt oft über 40 Prozent des Einkommens.
+die Preissteigerung | price increase | Preissteigerungen | Die Preissteigerung bei Energie trifft vor allem junge Leute.
+die Haushaltskosten | household expenses | Pl | In der WG teilen wir die Haushaltskosten durch vier.
+die Nebenkostenabrechnung | utility bill statement | Nebenkostenabrechnungen | Die Nebenkostenabrechnung kommt einmal im Jahr.
+die Mitbewohner | flatmates | Pl | Meine Mitbewohner kommen aus drei verschiedenen Ländern. | | ds=Singular: der Mitbewohner / die Mitbewohnerin
+die Privatsphäre | privacy | - | In einer WG hat man weniger Privatsphäre.
+die Gemeinschaft | community | Gemeinschaften | Im Wohnheim entsteht schnell eine gute Gemeinschaft.
+die Gemeinschaftsräume | communal areas | Pl | Die Gemeinschaftsräume werden einmal pro Woche geputzt. | | ds=Singular: der Gemeinschaftsraum
+die Aufgabenverteilung | division of tasks | Aufgabenverteilungen | Eine klare Aufgabenverteilung vermeidet Streit im Team.
+die Hausordnung | house rules | Hausordnungen | Laut Hausordnung ist ab 22 Uhr Ruhe.
+die Meinungsverschiedenheit | disagreement | Meinungsverschiedenheiten | Meinungsverschiedenheiten sollte man offen ansprechen.
+die Kompromissbereitschaft | willingness to compromise | - | Zusammenleben erfordert viel Kompromissbereitschaft.
+die gegenseitige Unterstützung | mutual support | - | Im Team ist gegenseitige Unterstützung selbstverständlich.
+die Eigenverantwortung | personal responsibility | - | In der eigenen Wohnung lernt man Eigenverantwortung.
+die Anpassungsfähigkeit | adaptability | - | Anpassungsfähigkeit ist im Berufsleben eine wichtige Stärke. | die Flexibilität
+die Wohnatmosphäre | living atmosphere | - | Pflanzen und warmes Licht schaffen eine angenehme Wohnatmosphäre.
+kostengünstig | inexpensive | | Wir suchen eine kostengünstige Lösung für das Problem. | günstig, preiswert, erschwinglich
+erschwinglich | affordable | | Für Azubis ist kaum eine Wohnung in der Innenstadt erschwinglich. | bezahlbar, kostengünstig
+geräumig | spacious | | Das Zimmer ist hell und geräumig.
+zweckmäßig | practical | | Die Möbel sind einfach, aber zweckmäßig. | praktisch
+zentral gelegen | centrally located | | Die Wohnung ist zentral gelegen, aber sehr laut.
+verkehrsgünstig | conveniently located for transport | | Unser Büro liegt verkehrsgünstig direkt an der U-Bahn.
+abgelegen | remote | | Das Dorf ist sehr abgelegen und schlecht erreichbar.
+überteuert | overpriced | | Die Wohnungen in der Altstadt sind völlig überteuert.
+renovierungsbedürftig | in need of renovation | | Die Wohnung ist billig, aber renovierungsbedürftig. | sanierungsbedürftig
+zweifelhaft | questionable | | Der Vertrag enthält einige zweifelhafte Klauseln. | fragwürdig
+vorteilhaft | advantageous | | Die Lage nahe am Bahnhof ist sehr vorteilhaft. | günstig
+nachteilig | disadvantageous | | Die lange Fahrzeit ist für Pendler nachteilig. | ungünstig
+gemeinschaftlich | communal | | Die Küche wird gemeinschaftlich genutzt. | gemeinsam
+unabhängig | independent | | Mit dem eigenen Gehalt ist sie endlich finanziell unabhängig. | selbstständig
+anspruchsvoll | demanding | | Die Ausbildung ist anspruchsvoll, aber interessant.
+belastend | stressful, burdensome | | Die ständige Wohnungssuche ist sehr belastend.
+zeitaufwendig | time-consuming | | Die Wohnungssuche in Großstädten ist extrem zeitaufwendig. | zeitraubend
+alltagsnah | close to everyday life | | Der Kurs ist sehr alltagsnah und praktisch.
+lebenswert | worth living in | | München gilt als eine der lebenswertesten Städte Deutschlands.
+zweckorientiert | purpose-oriented | | Die Einrichtung im Wohnheim ist eher zweckorientiert als gemütlich.
+eine Wohnung kündigen | to terminate a rental contract | er kündigt eine Wohnung; kündigte eine Wohnung; hat eine Wohnung gekündigt | Er hat seine Wohnung zum Monatsende gekündigt. | | n=die Kündigung, -en
+eine Wohnung vermieten | to rent out an apartment | er vermietet eine Wohnung; vermietete eine Wohnung; hat eine Wohnung vermietet | Sie vermietet ihre Wohnung während des Auslandssemesters. | | n=die Vermietung, -en
+eine Wohnung anmieten | to rent an apartment | er mietet eine Wohnung an; mietete eine Wohnung an; hat eine Wohnung angemietet | Die Firma hat für die Azubis eine Wohnung angemietet. | | n=die Anmietung, -en
+Kosten aufteilen | to divide expenses | er teilt Kosten auf; teilte Kosten auf; hat Kosten aufgeteilt | In der WG teilen wir alle Kosten fair auf. | | n=die Aufteilung, -en
+auf etwas angewiesen sein | to depend on something | er ist auf etw. angewiesen; war auf etw. angewiesen; ist auf etw. angewiesen gewesen | Viele Azubis sind auf die Hilfe ihrer Eltern angewiesen. | abhängen von | px=auf + Akk
+etwas gewährleisten | to ensure something | er gewährleistet etw.; gewährleistete etw.; hat etw. gewährleistet | Der Vermieter muss die Sicherheit der Wohnung gewährleisten. | sicherstellen, dafür sorgen | n=die Gewährleistung, -en
+etwas erschweren | to make something difficult | er erschwert etw.; erschwerte etw.; hat etw. erschwert | Die hohen Mieten erschweren den Start ins Berufsleben. | | n=die Erschwernis, -se
+sich niederlassen | to settle down | er lässt sich nieder; ließ sich nieder; hat sich niedergelassen | Nach der Ausbildung möchte sie sich in Hamburg niederlassen. | | rf=Akk | n=die Niederlassung, -en
+pendeln | to commute | er pendelt; pendelte; ist gependelt | Ich pendle jeden Tag 45 Minuten zur Arbeit. | | n=der Pendler, -
+sich verschulden | to get into debt | er verschuldet sich; verschuldete sich; hat sich verschuldet | Für die Kaution musste er sich bei Freunden verschulden. | | rf=Akk | n=die Verschuldung, -en
+die Zweckentfremdung | misuse for another purpose | Zweckentfremdungen | Die Zweckentfremdung von Wohnungen als Ferienwohnungen ist in Berlin verboten. | | fx=Im Heft: "misuse for another person". Gemeint ist: Nutzung für einen anderen Zweck (z. B. Wohnung als Ferienwohnung).
+die Wohnberechtigung | eligibility for housing | Wohnberechtigungen | Für eine Sozialwohnung braucht man einen Wohnberechtigungsschein.
+die Wohnungsbaupolitik | housing construction policy | - | Die Wohnungsbaupolitik der Regierung wird stark kritisiert.
+die Wohnungsbesichtigung | apartment viewing | Wohnungsbesichtigungen | Zur Wohnungsbesichtigung kamen über fünfzig Interessenten.
+sozialverträglich | socially acceptable | | Die Mieterhöhung muss sozialverträglich sein.
+sanierungsbedürftig | in need of refurbishment | | Viele Altbauten sind sanierungsbedürftig. | renovierungsbedürftig
+unter prekären Wohnverhältnissen leben | to live in precarious housing conditions | er lebt unter prekären Wohnverhältnissen; lebte …; hat … gelebt | Viele Saisonarbeiter leben unter prekären Wohnverhältnissen.
+aus finanziellen Gründen auf etwas verzichten | to give something up for financial reasons | er verzichtet aus finanziellen Gründen auf etw.; verzichtete …; hat … verzichtet | Aus finanziellen Gründen verzichtet sie auf ein eigenes Auto. | | px=auf + Akk
+eine angemessene Unterbringung sicherstellen | to ensure adequate accommodation | er stellt eine angemessene Unterbringung sicher; stellte … sicher; hat … sichergestellt | Der Betrieb will für alle Azubis eine angemessene Unterbringung sicherstellen.
+gegen die Wohnraumknappheit vorgehen | to take action against housing shortage | er geht gegen die Wohnraumknappheit vor; ging … vor; ist … vorgegangen | Die Stadt will mit neuen Bauprojekten gegen die Wohnraumknappheit vorgehen. | | px=gegen + Akk
+auf staatliche Fördermaßnahmen zurückgreifen | to make use of government support measures | er greift auf staatliche Fördermaßnahmen zurück; griff … zurück; hat … zurückgegriffen | Viele Familien müssen auf staatliche Fördermaßnahmen zurückgreifen. | | px=auf + Akk
+in beengten Verhältnissen wohnen | to live in cramped conditions | er wohnt in beengten Verhältnissen; wohnte …; hat … gewohnt | Die Familie wohnt zu fünft in beengten Verhältnissen.
+die Wohnkosten auf ein tragbares Maß reduzieren | to reduce housing costs to a manageable level | er reduziert die Wohnkosten …; reduzierte …; hat … reduziert | Durch eine WG konnte er die Wohnkosten auf ein tragbares Maß reduzieren.
