@@ -52,7 +52,7 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 | antonym, antonym_english | Adjektive tab: opposite | |
 | participle, participle_type, participle_english | Adjektive tab: Partizip I / II | |
 | everyday_word | Green "Alltag" line: the more common everyday word | |
-| group, order, theme | Sorting: `group` (`nb` = notebook order), `order` (position), `theme` (topic for "Sort by Topics") | |
+| group, order, theme | Sorting: `group` (`nb` = notebook order), `order` (position), `theme` (topic for "Sort by Topics"; the toggle appears when every word in a category has one) | |
 | copy | 1 = the same word appears again elsewhere; counted only once | |
 | keep | 1 = always show the noun row, even if a verb already shows that noun | |
 | other columns | Technical (`redemittel_theme`, `origin_category`, `synonym_group`, `class_first`, `added_synonym`, `source`, `hp`, `old_category`, `who`) | |

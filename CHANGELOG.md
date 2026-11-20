@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-20
+- Toggle "My Notebook / Sort by Topics" back in B1 chapters (My Notebook first); also shown in B2 categories where every word has a topic.
 - B1 uses the shared design: chapters in the left sidebar (dropdown on phone), synonym pop-ups for nouns and adjectives. Same words and counts as before.
 - Repo reorganised: all content now in data/ tables, page designs in site/, one build script (build/build.py), checks (build/check.py), rulebook for future sessions (CLAUDE.md), decision log (docs/decisions.md), notebook scans in sources/.
 - Search fix (B1, B2, C1): words without a noun or example no longer match searches like "fine" or "def".

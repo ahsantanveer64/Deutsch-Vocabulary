@@ -687,7 +687,7 @@ function render(){ if(cur==="A") k = "all";
   syncNav(); syncB();
   document.querySelectorAll("#seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k));
   document.querySelectorAll("#ord button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === ord));
-  const NBC = CH.includes(cur);
+  const NBC = CH.includes(cur) && !(cur!=="A" && cur!=="RW" && DATA.some(d => d.c===cur) && DATA.filter(d => d.c===cur).every(d => d.th)); // toggle "My Notebook / Sort by Topics" when every word of the category has a topic
   if(NBC) ord = "t";
   $("#ord").style.display = (G || cur==="S" || cur==="G" || NBC) ? "none" : "";
   $("#seg").style.display = (G || cur==="G" || cur==="P") ? "none" : "";

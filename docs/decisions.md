@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-20: Keep the toggle "My Notebook / Sort by Topics" (notebook order is the default). It appears in every category where all words have a topic (`theme` column).
 - 2026-11-20: One page design for B1, B2 and C1 (site/B2.html). B1 chapters moved into the left sidebar like the B2 and C1 topics. Ahsan will review; undo with git revert if he does not like it.
 - 2026-11-20: Content lives in `data/` tables; pages are built from it. The repo must be enough to rebuild the site without any outside service.
 - 2026-11-20: C1 has two groups: "Mein Themenheft" (topics the teacher gave) and "Lesen" (words from the reading texts). The "Some NVV" page is its own category (Nomen-Verb-Verbindungen); the "Imp Adj" page is "Wichtige Adjektive". Lesen categories are named after the text they come from (the notebook only says "Lesen").
