@@ -13,6 +13,64 @@
   "11",
   "12"
  ],
+ "BERS": [
+  [
+   "KAP",
+   "Kapitel",
+   [
+    "1-2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  ]
+ ],
+ "CAT2B": {
+  "1-2": "KAP",
+  "3": "KAP",
+  "4": "KAP",
+  "5": "KAP",
+  "6": "KAP",
+  "7": "KAP",
+  "8": "KAP",
+  "9": "KAP",
+  "10": "KAP",
+  "11": "KAP",
+  "12": "KAP"
+ },
+ "TNAME": {
+  "1-2": "Kapitel 1 & 2",
+  "3": "Kapitel 3",
+  "4": "Kapitel 4",
+  "5": "Kapitel 5",
+  "6": "Kapitel 6",
+  "7": "Kapitel 7",
+  "8": "Kapitel 8",
+  "9": "Kapitel 9",
+  "10": "Kapitel 10",
+  "11": "Kapitel 11",
+  "12": "Kapitel 12"
+ },
+ "TSHORT": {
+  "1-2": "Kapitel 1 & 2",
+  "3": "Kapitel 3",
+  "4": "Kapitel 4",
+  "5": "Kapitel 5",
+  "6": "Kapitel 6",
+  "7": "Kapitel 7",
+  "8": "Kapitel 8",
+  "9": "Kapitel 9",
+  "10": "Kapitel 10",
+  "11": "Kapitel 11",
+  "12": "Kapitel 12"
+ },
  "SG": [
   {
    "en": "approximately / around",
@@ -622,5 +680,383 @@
    "sec": "v",
    "no": 75
   }
- ]
+ ],
+ "THEMES": {
+  "nb": [
+   "Reihenfolge wie im Heft",
+   "var(--ink-2)"
+  ],
+  "geld": [
+   "Geld, Einkauf & Wirtschaft",
+   "#c48a00"
+  ],
+  "arbeit": [
+   "Arbeit & Beruf",
+   "#1f6fd1"
+  ],
+  "menschen": [
+   "Menschen & Rollen",
+   "#3b8fa8"
+  ],
+  "beziehung": [
+   "Beziehungen & Konflikte",
+   "#d1477a"
+  ],
+  "gefuehl": [
+   "Gefühle & Charakter",
+   "#e0663a"
+  ],
+  "denken": [
+   "Denken, Meinung & Sprechen",
+   "#6a55d8"
+  ],
+  "lernen": [
+   "Bildung & Wissenschaft",
+   "#4a5bd6"
+  ],
+  "gesundheit": [
+   "Körper, Gesundheit & Sport",
+   "#d23f4f"
+  ],
+  "essen": [
+   "Essen & Trinken",
+   "#c06a1e"
+  ],
+  "umwelt": [
+   "Umwelt & Natur",
+   "#2c9a5a"
+  ],
+  "wetter": [
+   "Wetter & Klima",
+   "#2f95c9"
+  ],
+  "tiere": [
+   "Tiere",
+   "#8a6a3a"
+  ],
+  "stadt": [
+   "Stadt, Wohnen & Verkehr",
+   "#0f8c8c"
+  ],
+  "reise": [
+   "Reisen & Freizeit",
+   "#16a3b8"
+  ],
+  "technik": [
+   "Technik & Geräte",
+   "#56657f"
+  ],
+  "alltag": [
+   "Haushalt & Alltag",
+   "#9a6b4a"
+  ],
+  "kultur": [
+   "Kunst, Musik & Medien",
+   "#b0479c"
+  ],
+  "politik": [
+   "Staat, Recht & Gesellschaft",
+   "#2f4a8a"
+  ],
+  "engagement": [
+   "Ehrenamt & Hilfe",
+   "#3aa37a"
+  ],
+  "handeln": [
+   "Handeln & Geschehen",
+   "#7d5bbf"
+  ],
+  "zahlen": [
+   "Zahlen & Mengen",
+   "#b07a1a"
+  ],
+  "zeit": [
+   "Zeit & Abfolge",
+   "#5f7d95"
+  ],
+  "woerter": [
+   "Kleine Wörter & Verbindungen",
+   "#8892a6"
+  ],
+  "bewertung": [
+   "Bewertung & Qualität",
+   "#a0527a"
+  ],
+  "rm1": [
+   "Den Text vorstellen",
+   "#0d5c63"
+  ],
+  "rm2": [
+   "Die eigene Meinung sagen",
+   "#1f4fbf"
+  ],
+  "rm3": [
+   "Argumente nennen",
+   "#a0527a"
+  ],
+  "rm4": [
+   "Auf den Partner reagieren",
+   "#b25400"
+  ],
+  "rm5": [
+   "Beispiele und Erfahrungen",
+   "#2e7d4f"
+  ],
+  "rm6": [
+   "Abschluss",
+   "#6a55d8"
+  ],
+  "rm7": [
+   "Einleitung",
+   "#8a5a00"
+  ],
+  "rm8": [
+   "Problem beschreiben",
+   "#0d5c63"
+  ],
+  "rm9": [
+   "Gefühle ausdrücken",
+   "#1f4fbf"
+  ],
+  "rm10": [
+   "Forderung / Lösung verlangen",
+   "#a0527a"
+  ],
+  "rm11": [
+   "Schluss",
+   "#b25400"
+  ],
+  "rm12": [
+   "Wichtige Sätze für den Beschwerdebrief",
+   "#2e7d4f"
+  ],
+  "rm13": [
+   "Zustimmung ausdrücken",
+   "#6a55d8"
+  ],
+  "rm14": [
+   "Gedanken und Meinung ausdrücken",
+   "#8a5a00"
+  ],
+  "rm15": [
+   "Widersprechen / Ablehnung ausdrücken",
+   "#0d5c63"
+  ],
+  "rm16": [
+   "Nach der Meinung fragen",
+   "#1f4fbf"
+  ],
+  "rm17": [
+   "Einen Vorschlag machen",
+   "#a0527a"
+  ],
+  "rm18": [
+   "Zweifel ausdrücken",
+   "#b25400"
+  ],
+  "rm19": [
+   "Sich einigen",
+   "#2e7d4f"
+  ],
+  "jb1": [
+   "Stellensuche & Bewerbung",
+   "#6a55d8"
+  ],
+  "jb2": [
+   "Lebenslauf & Qualifikationen",
+   "#8a5a00"
+  ],
+  "jb3": [
+   "Nomen-Verb-Verbindungen",
+   "#0d5c63"
+  ],
+  "jb4": [
+   "Im Gespräch",
+   "#1f4fbf"
+  ],
+  "jb5": [
+   "Soft Skills & Eigenschaften",
+   "#a0527a"
+  ],
+  "jb6": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb7": [
+   "Vertrag & Gehalt",
+   "#2e7d4f"
+  ],
+  "jb8": [
+   "Arbeitszeit & Urlaub",
+   "#6a55d8"
+  ],
+  "jb9": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb10": [
+   "Firma & Team",
+   "#0d5c63"
+  ],
+  "jb11": [
+   "Zusammenarbeit",
+   "#1f4fbf"
+  ],
+  "jb12": [
+   "Stress & Arbeitsbelastung",
+   "#a0527a"
+  ],
+  "jb13": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb14": [
+   "Das Meeting",
+   "#2e7d4f"
+  ],
+  "jb15": [
+   "Diskutieren & Entscheiden",
+   "#6a55d8"
+  ],
+  "jb16": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb17": [
+   "Projektarbeit",
+   "#0d5c63"
+  ],
+  "jb18": [
+   "Termine & Deadlines",
+   "#1f4fbf"
+  ],
+  "jb19": [
+   "Markt & Wirtschaft",
+   "#a0527a"
+  ],
+  "jb20": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb21": [
+   "E-Mail & Telefon",
+   "#2e7d4f"
+  ],
+  "jb22": [
+   "Präsentation",
+   "#6a55d8"
+  ],
+  "jb23": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb24": [
+   "Systeme & Zugang",
+   "#0d5c63"
+  ],
+  "jb25": [
+   "Störungen & Support",
+   "#1f4fbf"
+  ],
+  "jb26": [
+   "Nomen-Verb-Verbindungen",
+   "#a0527a"
+  ],
+  "jb27": [
+   "Daten & Datenmodell",
+   "#b25400"
+  ],
+  "jb28": [
+   "Berichte & Dashboards",
+   "#2e7d4f"
+  ],
+  "jb29": [
+   "Power Automate & Automatisierung",
+   "#6a55d8"
+  ],
+  "jb30": [
+   "Sich vorstellen",
+   "#8a5a00"
+  ],
+  "jb31": [
+   "Motivation",
+   "#0d5c63"
+  ],
+  "jb32": [
+   "Stärken & Schwächen",
+   "#1f4fbf"
+  ],
+  "jb33": [
+   "Fragen an den Arbeitgeber",
+   "#a0527a"
+  ],
+  "jb34": [
+   "Gehalt & Abschluss",
+   "#b25400"
+  ],
+  "jb35": [
+   "Meeting eröffnen",
+   "#2e7d4f"
+  ],
+  "jb36": [
+   "Meinung äußern & vorschlagen",
+   "#6a55d8"
+  ],
+  "jb37": [
+   "Zustimmen & widersprechen",
+   "#8a5a00"
+  ],
+  "jb38": [
+   "Unterbrechen & nachfragen",
+   "#0d5c63"
+  ],
+  "jb39": [
+   "Feedback geben",
+   "#1f4fbf"
+  ],
+  "jb40": [
+   "Projektstand (Daily, Status-Meeting)",
+   "#a0527a"
+  ],
+  "jb41": [
+   "Zusammenfassen & abschließen",
+   "#b25400"
+  ],
+  "jb42": [
+   "Online-Meeting",
+   "#2e7d4f"
+  ],
+  "jb43": [
+   "E-Mail",
+   "#6a55d8"
+  ],
+  "jb44": [
+   "Telefon",
+   "#8a5a00"
+  ],
+  "jb45": [
+   "Präsentation",
+   "#0d5c63"
+  ],
+  "jb46": [
+   "Small Talk",
+   "#1f4fbf"
+  ],
+  "jb47": [
+   "Diagramme beschreiben",
+   "#a0527a"
+  ],
+  "jb48": [
+   "Datenquelle & Aktualisierung erklären",
+   "#b25400"
+  ],
+  "jb49": [
+   "Automatisierung erklären",
+   "#2e7d4f"
+  ],
+  "jb50": [
+   "Im Vorstellungsgespräch",
+   "#6a55d8"
+  ]
+ }
 }

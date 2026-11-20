@@ -10,7 +10,7 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 | Folder / file | What it is |
 |---|---|
 | `data/B1`, `data/B2`, `data/C1` | **The content.** One folder per book (see below). Edit here. |
-| `site/` | Page designs: `B1.html`, `B2.html` (C1 uses the B2 design plus the text changes in `C1-overrides.json`), `home.html` for the start page. Contain `{{NAME}}` placeholders that the build fills with data. |
+| `site/` | Page design: `B2.html` is shared by all three books; `B1-overrides.json` and `C1-overrides.json` hold the per-book texts (title, subtitle, grammar heading). `home.html` is the start page. Placeholders `{{NAME}}` are filled with data by the build. |
 | `build/build.py` | Turns `data/` + `site/` into the finished pages. Standard Python 3 only, no packages. |
 | `build/check.py` | Checks to run before every push (em-dashes, missing fields, verb forms, stale pages). |
 | `sources/` | Originals: scans of the handwritten notebooks (`sources/notebooks/`) and the C1 notebook transcription. |

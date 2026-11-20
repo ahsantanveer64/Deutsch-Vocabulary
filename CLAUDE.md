@@ -5,7 +5,7 @@ Read `README.md` for the folder layout and the column meanings, and `docs/decisi
 
 ## Workflow
 
-1. Change content only in `data/<BOOK>/` (mostly `words.csv`). Change design only in `site/`. Never edit `B1/`, `B2/`, `C1/`, `index.html` or `search.json` by hand: they are build output.
+1. Change content only in `data/<BOOK>/` (mostly `words.csv`). Change design only in `site/` (one design, `site/B2.html`, for all books, so a change there affects B1, B2 and C1). Never edit `B1/`, `B2/`, `C1/`, `index.html` or `search.json` by hand: they are build output.
 2. `python3 build/build.py` then `python3 build/check.py` (must show 0 errors; read the warnings).
 3. Look at the result in a browser (desktop and phone width) for anything visual.
 4. Add a line to `CHANGELOG.md`. If Ahsan settled a meaning or rule, add it to `docs/decisions.md`.
@@ -29,7 +29,7 @@ Read `README.md` for the folder layout and the column meanings, and `docs/decisi
 
 - **New words:** add rows in notebook order with the next `order` value (decimals like `12.5` are fine for inserts), `group` = `nb`.
 - **New category:** add the code to `CH`, its name to `TNAME` and `TSHORT`, and to a group in `BERS` (and `CAT2B`) in `book.json`.
-- **New book (e.g. C2):** create `data/C2/` like `data/C1/`, add `"C2": "B2"` (or a new design) to `BOOKS` in `build/build.py`, an overrides file if the texts differ, a card in `site/home.html`, and the level to the search loop in `site/home.html`.
+- **New book (e.g. C2):** create `data/C2/` like `data/C1/`, add `"C2": "B2"` to `BOOKS` in `build/build.py`, a `site/C2-overrides.json` with its texts (copy `C1-overrides.json`), a card in `site/home.html`, and the level to the search loop in `site/home.html`.
 - **Pop-up card for a new word:** add it to `lexicon.json` (verbs: `"word": [Präteritum, Perfekt, reflexive, noun, english]`; other words: `"adj:word": ["", "", "", "", english, example]`).
 
 ## Sources

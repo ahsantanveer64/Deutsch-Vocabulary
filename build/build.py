@@ -5,7 +5,7 @@
     python3 build/build.py --check   rebuild in memory only and fail if the committed pages are out of date
 
 Inputs:  data/<BOOK>/words.csv, book.json, grammar.json, lexicon.json, hyphenation.json
-         site/B1.html, site/B2.html (page designs), site/C1-overrides.json, site/home.html
+         site/B2.html (shared page design), site/<BOOK>-overrides.json, site/home.html
 Outputs: <BOOK>/index.html, index.html, search.json
 Only the Python standard library is needed.
 """
@@ -14,7 +14,7 @@ import csv, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 
-BOOKS = {"B1": "B1", "B2": "B2", "C1": "B2"}  # book -> page design in site/
+BOOKS = {"B1": "B2", "B2": "B2", "C1": "B2"}  # book -> page design in site/ (all three share site/B2.html)
 
 # CSV column header -> key used inside the page code. Order = column order in the tables.
 COLUMNS = [
@@ -98,9 +98,10 @@ def book_page(book):
     vals["GCATS"] = gram.get("categories", [])
     vals["LEX"] = jload("data", book, "lexicon.json")
     vals["HY"] = jload("data", book, "hyphenation.json")
-    if book == "C1":
-        for old, new in jload("site", "C1-overrides.json"):
-            assert old in h, "C1 override not found in design: " + old[:70]
+    ov = P("site", book + "-overrides.json")
+    if os.path.exists(ov):  # per-book text changes to the shared design
+        for old, new in jload("site", book + "-overrides.json"):
+            assert old in h, book + " override not found in design: " + old[:70]
             h = h.replace(old, new, 1)
 
     def fill(m):

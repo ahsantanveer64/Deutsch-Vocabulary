@@ -1,0 +1,66 @@
+[
+ [
+  "<title>Deutsch B2 · Ahsan Tanveer</title>",
+  "<title>Deutsch B1 · Ahsan Tanveer</title>"
+ ],
+ [
+  "Deutsch B2: Wortschatz &amp; Grammatik</h1>",
+  "Deutsch B1: Wortschatz &amp; Grammatik</h1>"
+ ],
+ [
+  "<p class=\"lede\">Nach Themen · mit Beispielsätzen und Aussprache</p>",
+  "<p class=\"lede\">Kapitel 1 bis 12 · nach Themen · mit Beispielsätzen und Aussprache</p>"
+ ],
+ [
+  "Erstellt für den B2-Kurs",
+  "Erstellt für den B1-Kurs"
+ ],
+ [
+  "\"Wörter · 52 Themen\",\"\"]",
+  "\"Wörter · Kapitel 1 bis 12\",\"\"]"
+ ],
+ [
+  "].filter(x => x[0]!==\"G\" || GR.length);",
+  "].filter(x => x[0]===\"W\" || x[2]);"
+ ],
+ [
+  "\"Grammatik B2\";",
+  "\"Grammatik B1\";"
+ ],
+ [
+  "Themen · mit vielen Beispielen für Beruf und Vorstellungsgespräch`",
+  "Themen · nach dem B1-Syllabus · mit Spickzettel`"
+ ],
+ [
+  "BERS[0][2].forEach((c,i)=>num[c]=i+1);",
+  ""
+ ],
+ [
+  "if(d.pt && LEX[key]) return `<span class=\"si\"><button class=\"vlink\" data-v=\"${esc(key)}\" aria-expanded=\"false\">${esc(x)}</button></span>`;",
+  "if(LEX[key] || LEX[\"adj:\"+key]) return `<span class=\"si\"><button class=\"vlink\" data-v=\"${esc(LEX[key] ? key : \"adj:\"+key)}\" aria-expanded=\"false\">${esc(x)}</button></span>`;"
+ ],
+ [
+  "<span class=\"art die\">die</span> ${esc(d.pl)}",
+  "<span class=\"art die\">die</span> ${esc(d.pl.replace(/[A-Za-zÄÖÜäöüß]{9,}/g, w => HY[w] || w))}"
+ ],
+ [
+  "\"wb-b2cat\"",
+  "\"wb-b1cat\""
+ ],
+ [
+  "\"wb-b2cat\"",
+  "\"wb-b1cat\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-b1adj\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-b1adj\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-b1adj\""
+ ]
+]
