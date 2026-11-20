@@ -1,0 +1,80 @@
+# Changelog
+
+One line per change, newest first. Add a line here with every push.
+
+## 2026-11-20
+- Repo reorganised: all content now in data/ tables, page designs in site/, one build script (build/build.py), checks (build/check.py), rulebook for future sessions (CLAUDE.md), decision log (docs/decisions.md), notebook scans in sources/.
+- Search fix (B1, B2, C1): words without a noun or example no longer match searches like "fine" or "def".
+- Add C1 book: notebook topics and Lesen vocabulary
+
+## 2026-11-13
+- B2 Grammatik: indem, ohne, (an)statt (Grundmuster, Modalsätze, ohne, statt)
+
+## 2026-11-12
+- Add German flag favicon and home-screen icon
+
+## 2026-11-10
+- B2: Grammatik tab (Passiv), Beruf section Power BI / Power Automate / Daten with phrases
+
+## 2026-11-08
+- B2 Beruf: Nomen-Verb-Verbindungen with interview/meeting examples; Anforderung synonyms
+- Two-way verb synonyms in B1 and B2; zusagen and beifügen/anhängen/beilegen synonyms
+- Two-way verb synonyms without the 2-synonym limit (B1 + B2)
+- B2 Beruf: Zugang vs Zugriff group (account, credentials, access rights)
+- B2 Beruf: permission words (Erlaubnis, Genehmigung, Zustimmung) next to Berechtigung
+- B2 Beruf: show Genehmigung and Zustimmung in the permission group
+- B2: aufsteigen as verb for Aufstieg nouns; fuller meanings for erreichen
+- B2 Beruf: erreichen no longer limited to telephone
+- B2: review fixes (fuller meanings, natural examples, synonyms)
+- B2: clearer meaning for aufgeregt sein
+- B2: Gehaltserhöhung group (Lohnerhöhung, Gehaltsanpassung, anheben); Rücksprache synonyms
+
+## 2026-11-07
+- Link verbs to matching Nomen-Verb-Verbindungen and adjectives (B1 + B2)
+- B2: verb line for die Lüge (lügen, anlügen) and 100+ more nouns
+
+## 2026-11-03
+- B1: add brauchen; B2: hide empty Nomen column in Nomen-Verb-Verbindungen
+- B2 Nomen-Verb-Verbindungen: 190 entries with teacher's English and IT/job example sentences
+
+## 2026-11-01
+- Bookmark star: dark blue instead of gold
+- Home: total word counter in footer (auto-updated on each deploy)
+
+## 2026-10-31
+- B2 Kindererziehung: add 40 verbs from notebook
+
+## 2026-10-27
+- B2: add Beruf & Meetings tab (job interviews, office, meetings, IT)
+- B2 Beruf tab: add job and office words from B1 and B2 notebooks
+
+## 2026-10-26
+- Review fixes for B1 and B2 (synonyms, cards, meanings, examples); last-updated date on home page
+- Startseite button: relative link so it works on Vercel and GitHub Pages
+- Add Vercel Web Analytics to all pages
+- Show 'site has moved' notice with button to Vercel for github.io visitors
+- Footer: name and last-updated on one row
+- Hard-code author name: guard restores name if edited, print attribution, author meta, byline space
+- Update last-updated timestamp
+- Auto-stamp 'Zuletzt aktualisiert' with deploy time on every Vercel deployment
+- B2: topics exactly as in the category notebook (words and order); B2-Vocabulary-All under Allgemein in 13 categories
+- Table headers wrap cleanly (Präte-ritum, Eng-lisch) in narrow columns
+- B2: Redewendungen as its own tab next to Adjektive; mobile tabs in two rows
+- B2: new Redemittel tab (Nomen-Verb-Verbindungen, Sprechen Teil 2 and 3, Beschwerdebrief) from the Redemittel notebook; home card tile
+- Golden star on every row to bookmark difficult words (saved in the browser), B1 and B2
+- Star after the speaker icon; '★ Markiert' filter shows only starred words
+- B2: rename 'Allgemein' to 'Allgemein + Lesen' in the sidebar
+
+## 2026-10-25
+- Audio (B1, B2): prefer natural/neural German voices, add voice picker
+- Audio: always Google Deutsch when available, remove voice picker
+- B2 Adjektive: Partizip I / II column
+- B2 Adjektive: remove Partizip I / II column
+- Synonyme: show total words (B1 225, B2 230) on tabs and start page
+- Start page: keep all boxes equal height
+- B2: related noun for 274 verbs (e.g. stornieren - die Stornierung)
+- Wortschatz (B1, B2): no separate row for a noun already shown in its verb's Nomen column
+- Wortschatz (B1, B2): hide a noun row whenever a verb already shows that noun
+- B2 Adjektive: topics in alphabetical order
+- Full accuracy audit of B1 and B2; VERB pop-ups on B2 nouns
+- Verb synonyms: max 2 per verb, notebook verbs first, checked against each example sentence (B1 + B2)

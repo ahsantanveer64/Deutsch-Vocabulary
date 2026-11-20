@@ -1,0 +1,1199 @@
+{
+ "topics": [
+  {
+   "no": "1",
+   "id": "vzpassiv",
+   "t": "Passiv: wurde oder war? (Vorgangs- und Zustandspassiv)",
+   "s": "English uses **was** for both, German does not. **werden-Passiv** (Vorgangspassiv) = the **action**: something is done or was done. **sein-Passiv** (Zustandspassiv) = the **result**, the state after the action. Ask yourself: What happened? → **wurde**. How is it / how was it? → **ist / war**.",
+   "tables": [
+    {
+     "cap": "Die zwei Passivformen",
+     "sub": "",
+     "head": [
+      "",
+      "Vorgangspassiv (werden)",
+      "Zustandspassiv (sein)"
+     ],
+     "rows": [
+      [
+       "Frage",
+       "Was passiert? Was ist passiert?",
+       "Wie ist / war der Zustand?"
+      ],
+      [
+       "Fokus",
+       "Handlung, Prozess",
+       "Ergebnis, Zustand danach"
+      ],
+      [
+       "Präsens",
+       "Das Ticket **wird** geschlossen. (is being closed)",
+       "Das Ticket **ist** geschlossen. (is closed)"
+      ],
+      [
+       "Präteritum",
+       "Das Ticket **wurde** geschlossen. (someone closed it)",
+       "Das Ticket **war** (schon) geschlossen. (it was already closed)"
+      ],
+      [
+       "Perfekt",
+       "Das Ticket **ist** geschlossen **worden**.",
+       "Das Ticket **ist** geschlossen **gewesen**. (selten)"
+      ],
+      [
+       "Plusquamperfekt",
+       "Das Ticket **war** geschlossen **worden**.",
+       "(selten)"
+      ],
+      [
+       "mit Modalverb",
+       "Das Ticket **muss** geschlossen **werden**.",
+       "Das Ticket **muss** bis Freitag geschlossen **sein**."
+      ],
+      [
+       "Signalwörter",
+       "gestern, um 10 Uhr, gerade, **von** + Person",
+       "schon, noch, jetzt, immer noch, seit"
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Entscheidungshilfe: 3 Fragen",
+     "sub": "",
+     "head": [
+      "Frage",
+      "Wenn ja",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "1. Macht das Subjekt selbst etwas?",
+       "**Aktiv** (haben / sein + Partizip II)",
+       "Das Hotel **hat** die Buchung **bestätigt**."
+      ],
+      [
+       "2. Erzähle ich, was passiert ist (wann, von wem)?",
+       "**wurde** + Partizip II",
+       "Die Buchung **wurde** gestern **bestätigt**."
+      ],
+      [
+       "3. Beschreibe ich den Zustand (jetzt oder damals)?",
+       "**ist / war** + Partizip II",
+       "Die Buchung **ist** bestätigt. · Als ich ankam, **war** sie schon bestätigt."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Geschrieben oder gesprochen?",
+     "sub": "",
+     "head": [
+      "Situation",
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "E-Mail, App, Bericht",
+       "Präteritum: **wurde**",
+       "Ihr Passwort **wurde** geändert."
+      ],
+      [
+       "Gespräch, Meeting",
+       "Perfekt: **ist … worden**",
+       "Das Update **ist** gestern installiert **worden**."
+      ],
+      [
+       "Statusmeldung",
+       "Zustand: **ist**",
+       "Das Problem **ist** behoben."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Nicht verwechseln",
+     "sub": "",
+     "head": [
+      "Form",
+      "Was ist das?",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**ist** abgelaufen",
+       "Perfekt **Aktiv** (Verb mit sein, kein Passiv)",
+       "Die Milch **ist** abgelaufen. · Die Frist **ist** abgelaufen."
+      ],
+      [
+       "**ist** geschlossen",
+       "Zustandspassiv (jemand hat geschlossen)",
+       "Das Büro **ist** geschlossen."
+      ],
+      [
+       "**ist** geschlossen **worden**",
+       "Vorgangspassiv, Perfekt",
+       "Das Büro **ist** um 18 Uhr geschlossen **worden**."
+      ],
+      [
+       "**ist** Teamleiter **geworden**",
+       "Perfekt von werden (= to become), kein Passiv",
+       "Er **ist** letztes Jahr Teamleiter **geworden**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Typische Fehler",
+     "sub": "",
+     "head": [
+      "Falsch",
+      "Richtig",
+      "Warum"
+     ],
+     "rows": [
+      [
+       "Die Buchung **hat** bestätigt.",
+       "Die Buchung **wurde** bestätigt. / Das Hotel **hat** sie bestätigt.",
+       "Die Buchung kann nichts tun."
+      ],
+      [
+       "Der Vertrag **hat** geschrieben worden.",
+       "Der Vertrag **ist** geschrieben worden.",
+       "Passiv Perfekt immer mit **sein**."
+      ],
+      [
+       "Das Ticket ist geschlossen **geworden**.",
+       "Das Ticket ist geschlossen **worden**.",
+       "Im Passiv: **worden**."
+      ],
+      [
+       "Die Milch **wurde** abgelaufen.",
+       "Die Milch **ist** abgelaufen.",
+       "ablaufen hat kein Objekt, also kein Passiv."
+      ],
+      [
+       "Sie **war** ermordet.",
+       "Sie **wurde** ermordet. / Sie **war** tot.",
+       "Der Zustand danach heißt tot."
+      ],
+      [
+       "Es wurde **von man** gesagt.",
+       "Es wurde gesagt. / **Man** sagte.",
+       "man fällt im Passiv weg."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 5,
+   "pts": [
+    "**worden** (not geworden) in the Passiv Perfekt: Der Vertrag ist unterschrieben **worden**. geworden only means become: Er ist Teamleiter **geworden**.",
+    "The Passiv Perfekt always uses **sein**, never haben: Das Ticket **ist** geschlossen worden.",
+    "The **Zustandspassiv** only works when the result is a real, lasting state: Das Fenster **ist** geöffnet. ✓ For a murder, the state has its own word: Sie **wurde** ermordet. Sie **war** tot.",
+    "Verbs **without an Akkusativ object** (laufen, ablaufen, kommen, ankommen) have no normal Passiv. Die Milch ist abgelaufen is Perfekt **Aktiv**.",
+    "The doer: **von** + Dativ for a person or organisation, **durch** + Akkusativ for a means or cause: Der Fehler wurde **von** der IT behoben. · Der Ausfall wurde **durch** ein Update verursacht.",
+    "**Quick test:** if you can add **schon** and it still describes a situation, use war / ist. If you would add **gestern / um 10 Uhr / von …**, use wurde."
+   ],
+   "ex": [
+    "Die Buchung wurde gestern bestätigt.",
+    "Die Buchung ist bestätigt.",
+    "Als ich ins Büro kam, war der Server schon neu gestartet.",
+    "Der Server wurde um 22 Uhr neu gestartet.",
+    "Der Vertrag ist gestern unterschrieben worden.",
+    "Da keine Stelle ausgeschrieben war, habe ich mich initiativ beworben.",
+    "Die Aufgabe ist erledigt.",
+    "Die Aufgabe ist gestern vom Support erledigt worden.",
+    "Ich dachte, dass ihre Schwester ermordet worden war."
+   ],
+   "ub": [
+    [
+     "Ihr Passwort ___ erfolgreich geändert. (Systemmeldung)",
+     "**wurde** (Vorgang, Systemmeldung)"
+    ],
+    [
+     "Keine Sorge, das Problem ___ schon behoben. (Status jetzt)",
+     "**ist** (Zustand jetzt)"
+    ],
+    [
+     "Der Termin ___ gestern kurzfristig abgesagt.",
+     "**wurde** (gestern = Vorgang)"
+    ],
+    [
+     "Als ich ankam, ___ das Meeting schon vorbei und der Raum ___ abgeschlossen.",
+     "**war** … **war** (Zustand damals)"
+    ],
+    [
+     "Die Rechnung ist noch nicht bezahlt ___. (Perfekt Vorgangspassiv)",
+     "**worden**"
+    ],
+    [
+     "Die Frist ___ leider schon abgelaufen.",
+     "**ist** (Perfekt Aktiv von ablaufen)"
+    ],
+    [
+     "Der Vertrag ___ von beiden Seiten unterschrieben worden.",
+     "**ist** (Passiv Perfekt immer mit sein)"
+    ],
+    [
+     "Das Ticket muss bis Freitag geschlossen ___. (Vorgang)",
+     "**werden**"
+    ]
+   ]
+  },
+  {
+   "no": "2",
+   "id": "passivjob",
+   "t": "Passiv im Berufsalltag: E-Mail, Ticket, Meeting, Interview",
+   "s": "In companies the Passiv is everywhere: system messages, emails, tickets, reports and status meetings. It sounds **neutral and professional**, because the task is in focus, not the person. In an **interview**, describe **your own achievements in the Aktiv** (Ich habe … eingeführt) and use the Passiv for the context (Das Projekt wurde 2024 gestartet).",
+   "tables": [
+    {
+     "cap": "System- und App-Meldungen",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ihre Buchung **wurde** bestätigt.",
+       "Your booking has been confirmed."
+      ],
+      [
+       "Ihr Passwort **wurde** erfolgreich geändert.",
+       "Your password has been changed successfully."
+      ],
+      [
+       "Ihre Anfrage **wird** bearbeitet.",
+       "Your request is being processed."
+      ],
+      [
+       "Die Änderungen **wurden** gespeichert.",
+       "The changes have been saved."
+      ],
+      [
+       "Die Datei **wurde** hochgeladen.",
+       "The file has been uploaded."
+      ],
+      [
+       "Ihr Konto **ist** gesperrt.",
+       "Your account is locked. (state)"
+      ],
+      [
+       "Der Termin **wurde** abgesagt.",
+       "The appointment has been cancelled."
+      ],
+      [
+       "Ihre Sitzung **ist** abgelaufen.",
+       "Your session has expired. (Aktiv!)"
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "E-Mail und Ticket",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Das Ticket **wurde** an den 2nd-Level-Support weitergeleitet.",
+       "The ticket has been forwarded to 2nd-level support."
+      ],
+      [
+       "Der Fehler **wurde** gestern Abend behoben.",
+       "The bug was fixed last night."
+      ],
+      [
+       "Ihre Berechtigungen **wurden** angepasst.",
+       "Your permissions have been adjusted."
+      ],
+      [
+       "Das Problem **ist** behoben, das Ticket **kann** geschlossen **werden**.",
+       "The problem is fixed, the ticket can be closed."
+      ],
+      [
+       "Der Server **wird** heute Nacht neu gestartet.",
+       "The server will be restarted tonight."
+      ],
+      [
+       "Die Wartungsarbeiten **sind** abgeschlossen.",
+       "The maintenance work is completed."
+      ],
+      [
+       "Die Rechnung **ist** noch nicht bezahlt **worden**.",
+       "The invoice has not been paid yet."
+      ],
+      [
+       "Anbei finden Sie den Bericht, der gestern erstellt **wurde**.",
+       "Attached is the report that was created yesterday."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Meeting und Projektstatus",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Das Update **ist** letzte Woche installiert **worden**.",
+       "The update was installed last week."
+      ],
+      [
+       "Der Go-live **wurde** auf März verschoben.",
+       "The go-live has been postponed to March."
+      ],
+      [
+       "Die Anforderungen **müssen** noch geklärt **werden**.",
+       "The requirements still need to be clarified."
+      ],
+      [
+       "Die Daten **werden** jede Nacht gesichert.",
+       "The data is backed up every night."
+      ],
+      [
+       "Die Entscheidung **ist** noch nicht getroffen **worden**.",
+       "The decision has not been made yet."
+      ],
+      [
+       "Alle Tests **sind** abgeschlossen.",
+       "All tests are completed."
+      ],
+      [
+       "Es **wurde** beschlossen, dass wir auf Azure umsteigen.",
+       "It was decided that we will switch to Azure."
+      ],
+      [
+       "Das **wird** gerade geprüft.",
+       "That is being checked right now."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Vorstellungsgespräch",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ich **wurde** nach einem Jahr zum Teamleiter befördert.",
+       "I was promoted to team lead after one year."
+      ],
+      [
+       "Mir **wurde** mehr Verantwortung übertragen.",
+       "I was given more responsibility."
+      ],
+      [
+       "Das Projekt **wurde** 2024 gestartet, und ich **habe** die Migration geleitet.",
+       "The project was started in 2024, and I led the migration."
+      ],
+      [
+       "In meinem Team **wurde** viel Wert auf Dokumentation gelegt.",
+       "My team placed great importance on documentation."
+      ],
+      [
+       "Das Projekt **wurde** erfolgreich und termingerecht abgeschlossen.",
+       "The project was completed successfully and on time."
+      ],
+      [
+       "Die Stelle **wurde** mir von einem ehemaligen Kollegen empfohlen.",
+       "The position was recommended to me by a former colleague."
+      ],
+      [
+       "Wie **wird** die Einarbeitung bei Ihnen organisiert?",
+       "How is onboarding organised at your company?"
+      ],
+      [
+       "Wann **wird** die Entscheidung voraussichtlich getroffen?",
+       "When is the decision expected to be made?"
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 4,
+   "pts": [
+    "**Systemmeldungen** and written emails prefer the Präteritum **wurde**; in conversation you usually hear **ist … worden**.",
+    "For a **status**, use the Zustandspassiv: Das **ist** erledigt. · Der Zugang **ist** freigeschaltet. · Die Daten **sind** gesichert.",
+    "**Interview tip:** your own work in the **Aktiv** (Ich **habe** das Dashboard **entwickelt**), the context in the **Passiv** (Das Dashboard **wird** von 50 Kollegen **genutzt**). Das Dashboard wurde von mir entwickelt is correct but sounds stiff.",
+    "Polite questions often use the Passiv: Wie **wird** das bei Ihnen gehandhabt? · Bis wann **muss** das erledigt **werden**?"
+   ],
+   "ex": [
+    "Ihre Anfrage wird so schnell wie möglich bearbeitet.",
+    "Das Ticket wurde an das Netzwerk-Team weitergeleitet.",
+    "Das Problem ist behoben.",
+    "Der Bericht muss bis Freitag fertiggestellt werden.",
+    "Die neue Version ist gestern Abend ausgerollt worden.",
+    "Mir wurde nach der Probezeit ein unbefristeter Vertrag angeboten.",
+    "Das Dashboard wird inzwischen von der ganzen Abteilung genutzt.",
+    "Es wurde vereinbart, dass wir uns jeden Montag kurz abstimmen."
+   ],
+   "ub": [
+    [
+     "Aktiv → Passiv: Die IT hat das Problem gelöst. (Perfekt)",
+     "Das Problem **ist** (von der IT) gelöst **worden**."
+    ],
+    [
+     "Aktiv → Passiv: Man verschiebt das Meeting auf Donnerstag.",
+     "Das Meeting **wird** auf Donnerstag verschoben."
+    ],
+    [
+     "Aktiv → Passiv: Wir müssen die Daten noch prüfen.",
+     "Die Daten **müssen** noch geprüft **werden**."
+    ],
+    [
+     "Systemmeldung: Ihre Bestellung ___ versandt.",
+     "**wurde**"
+    ],
+    [
+     "Status: Keine Sorge, der Zugang ___ schon freigeschaltet.",
+     "**ist**"
+    ],
+    [
+     "Interview, natürlicher: Das Dashboard wurde von mir entwickelt.",
+     "**Ich habe** das Dashboard **entwickelt**."
+    ]
+   ]
+  },
+  {
+   "no": "3",
+   "id": "passiversatz",
+   "t": "Passiv-Ersatz: man, sich lassen, sein + zu, -bar",
+   "s": "German often avoids the werden-Passiv with shorter forms. They are very common in emails, rules and meetings, and they sound natural and less heavy.",
+   "tables": [
+    {
+     "cap": "Ersatzformen",
+     "sub": "",
+     "head": [
+      "Form",
+      "Bedeutung",
+      "Beispiel",
+      "= Passiv"
+     ],
+     "rows": [
+      [
+       "**man** + Aktiv",
+       "neutral, gesprochen",
+       "**Man** prüft die Daten jeden Tag.",
+       "Die Daten **werden** jeden Tag geprüft."
+      ],
+      [
+       "**sich lassen** + Infinitiv",
+       "möglich (kann)",
+       "Das Problem **lässt sich** leicht **lösen**.",
+       "Das Problem **kann** leicht gelöst **werden**."
+      ],
+      [
+       "**sein + zu** + Infinitiv",
+       "möglich ODER notwendig",
+       "Die Rechnung **ist** bis Freitag **zu bezahlen**.",
+       "Die Rechnung **muss** bis Freitag bezahlt **werden**."
+      ],
+      [
+       "Adjektiv auf **-bar / -lich**",
+       "möglich",
+       "Der Fehler ist **behebbar**. · Das ist **verständlich**.",
+       "Der Fehler **kann** behoben **werden**."
+      ],
+      [
+       "**bekommen** + Partizip II",
+       "jemand bekommt etwas",
+       "Ich **bekomme** die Reisekosten **erstattet**.",
+       "Mir **werden** die Reisekosten erstattet."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Büro",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Das **lässt sich** bis Freitag **erledigen**.",
+       "That can be done by Friday."
+      ],
+      [
+       "Der Antrag **ist** vollständig ausgefüllt **einzureichen**.",
+       "The application must be submitted fully completed."
+      ],
+      [
+       "Die Kosten **sind** vorher mit dem Teamleiter **abzustimmen**.",
+       "Costs must be agreed with the team lead in advance."
+      ],
+      [
+       "Das Ticket **ist** nicht **reproduzierbar**.",
+       "The ticket can't be reproduced."
+      ],
+      [
+       "**Man** muss das Passwort alle 90 Tage ändern.",
+       "You have to change your password every 90 days."
+      ],
+      [
+       "Ich **habe** die Schulung von der Firma **bezahlt bekommen**.",
+       "The company paid for my training."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 2,
+   "pts": [
+    "**sein + zu**: the meaning depends on context. Die Rechnung **ist zu bezahlen** = must be paid. Das **ist** leicht **zu verstehen** = can be understood.",
+    "**sich lassen** always means can be done: Das **lässt sich ändern** = Das **kann** geändert **werden**.",
+    "With **man**, the verb is in the Aktiv: **Man** sagt, … (never von man)."
+   ],
+   "ex": [
+    "Das Problem lässt sich nicht so einfach lösen.",
+    "Die Unterlagen sind bis Ende des Monats einzureichen.",
+    "Der Fehler ist leider nicht reproduzierbar.",
+    "Man hat mir die Stelle schon am Telefon angeboten.",
+    "Ich bekomme die Hotelkosten von der Firma erstattet."
+   ],
+   "ub": [
+    [
+     "Umformen mit sich lassen: Das kann man schnell ändern.",
+     "Das **lässt sich** schnell **ändern**."
+    ],
+    [
+     "Umformen mit sein + zu: Der Bericht muss bis Montag abgegeben werden.",
+     "Der Bericht **ist** bis Montag **abzugeben**."
+    ],
+    [
+     "Umformen mit -bar: Der Fehler kann behoben werden.",
+     "Der Fehler ist **behebbar**."
+    ]
+   ]
+  },
+  {
+   "no": "4",
+   "id": "grundmuster",
+   "t": "indem, ohne, (an)statt: das Grundmuster",
+   "hf": true,
+   "s": "Three topics, **one pattern**. They are the German for English **by / without / instead of + -ing**. Learn the pattern once, then only swap the word. Two questions decide everything: **1. Which English word?** (by / without / instead of) **2. Same person in both parts?** Same → **zu** + Infinitiv. Different → **dass** + Verb am Ende. Only **indem** never takes zu.",
+   "tables": [
+    {
+     "cap": "Englisch → Deutsch",
+     "sub": "",
+     "head": [
+      "English",
+      "Deutsch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**by** doing",
+       "**indem**",
+       "Ich spare Zeit, **indem** ich den Prozess **automatisiere**."
+      ],
+      [
+       "**without** doing",
+       "**ohne … zu** / **ohne dass**",
+       "Er ging, **ohne** sich **zu verabschieden**."
+      ],
+      [
+       "**instead of** doing",
+       "**(an)statt … zu** / **(an)statt dass**",
+       "Ruf ihn an, **statt** zehn E-Mails **zu schreiben**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Das ganze Thema in einer Tabelle",
+     "sub": "",
+     "head": [
+      "",
+      "gleiche Person (Nominativ gleich)",
+      "andere Person (Nominativ ungleich)"
+     ],
+     "rows": [
+      [
+       "**by**",
+       "…, **indem** ich … **Verb**.",
+       "…, **indem** er … **Verb**."
+      ],
+      [
+       "**without**",
+       "…, **ohne** … **zu** Verb.",
+       "…, **ohne dass** er … **Verb**."
+      ],
+      [
+       "**instead of**",
+       "…, **statt** … **zu** Verb.",
+       "…, **statt dass** er … **Verb**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Die 3 Extras",
+     "sub": "",
+     "head": [
+      "Form",
+      "Merkhilfe",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**dadurch, dass**",
+       "= indem, in zwei Teile geteilt",
+       "Ich spare **dadurch** Zeit, **dass** ich automatisiere."
+      ],
+      [
+       "**stattdessen**",
+       "= Punkt + instead: neuer Hauptsatz, Verb direkt danach",
+       "Das Meeting fällt aus. **Stattdessen schreibe** ich eine E-Mail."
+      ],
+      [
+       "**durch / mithilfe / statt / ohne** + Nomen",
+       "kurze Version ohne Verb",
+       "**Durch** Automatisierung spare ich Zeit. · **Statt eines** Meetings schreibe ich eine E-Mail."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Ein Satz, alle Versionen",
+     "sub": "",
+     "head": [
+      "Typ",
+      "Satz"
+     ],
+     "rows": [
+      [
+       "by",
+       "Ich löse Probleme, **indem** ich die Logs **analysiere**."
+      ],
+      [
+       "without (gleiche Person)",
+       "Ich löse Probleme, **ohne** den Chef **zu fragen**."
+      ],
+      [
+       "without (andere Person)",
+       "Ich löse Probleme, **ohne dass** der Kunde es **merkt**."
+      ],
+      [
+       "instead of (gleiche Person)",
+       "Ich löse Probleme, **statt** sie **zu ignorieren**."
+      ],
+      [
+       "stattdessen",
+       "Ich ignoriere Probleme nicht. **Stattdessen löse** ich sie."
+      ],
+      [
+       "Nomen",
+       "**Durch** gute Analyse löse ich Probleme schneller."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 4,
+   "pts": [
+    "**Same person** in both parts → **zu**: Er geht, ohne sich **zu** verabschieden. **Different person** → **dass**: Er geht, ohne **dass** ich es merke.",
+    "With the same person, dass is possible but sounds clumsy. Prefer **zu**.",
+    "Separable verbs: **zu** goes in the middle: ohne nach**zu**denken, statt an**zu**rufen, ohne sich aus**zu**ruhen.",
+    "The subordinate clause can come first. Then the main clause starts with the **verb**: **Ohne** zu fragen, **hat** er das Ticket geschlossen.",
+    "**Practice tip:** take one of your own work sentences and say it in every version out loud."
+   ],
+   "ex": [
+    "Ich spare Zeit, indem ich den Prozess automatisiere.",
+    "Er hat das Update installiert, ohne es vorher zu testen.",
+    "Die Migration lief, ohne dass die Nutzer etwas bemerkt haben.",
+    "Wir sollten den Bericht automatisieren, statt ihn jede Woche manuell zu erstellen.",
+    "Das Meeting fällt aus. Stattdessen schicke ich Ihnen eine kurze Zusammenfassung."
+   ],
+   "ub": [
+    [
+     "I solved the problem by restarting the server.",
+     "Ich habe das Problem gelöst, **indem** ich den Server neu gestartet habe."
+    ],
+    [
+     "He sent the e-mail without reading it again.",
+     "Er hat die E-Mail geschickt, **ohne** sie noch einmal **zu lesen**."
+    ],
+    [
+     "The update was installed without the users noticing.",
+     "Das Update wurde installiert, **ohne dass** die Nutzer es **bemerkten**."
+    ],
+    [
+     "Instead of complaining, we should find a solution.",
+     "**Anstatt** uns **zu beschweren**, sollten wir eine Lösung finden."
+    ],
+    [
+     "The meeting was cancelled. Instead, we talked on the phone.",
+     "Das Meeting wurde abgesagt. **Stattdessen haben** wir telefoniert."
+    ]
+   ]
+  },
+  {
+   "no": "5",
+   "id": "modal",
+   "t": "Modalsätze: indem, dadurch dass, mithilfe, durch",
+   "hf": true,
+   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method or means? English: **by + -ing**. **indem** and **dadurch, dass** start a Nebensatz (verb at the end). **mithilfe** and **durch** are prepositions (followed by a noun).",
+   "tables": [
+    {
+     "cap": "Nebensatz: indem / dadurch, dass",
+     "sub": "",
+     "head": [
+      "Form",
+      "Struktur",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**indem**",
+       "Hauptsatz, **indem** + … + Verb am Ende",
+       "Man kann Benzin sparen, **indem** man langsam **fährt**."
+      ],
+      [
+       "indem vorne",
+       "**Indem** … Verb, **Verb** + Subjekt …",
+       "**Indem** man langsam fährt, **kann** man Benzin sparen."
+      ],
+      [
+       "**dadurch, dass**",
+       "**dadurch** im Hauptsatz, **dass** + … + Verb am Ende",
+       "Man kann **dadurch** Benzin sparen, **dass** man langsam **fährt**."
+      ],
+      [
+       "dadurch, dass vorne",
+       "**Dadurch, dass** … Verb, **Verb** + Subjekt …",
+       "**Dadurch, dass** man langsam fährt, **kann** man Benzin sparen."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Präpositionen (+ Nomen)",
+     "sub": "",
+     "head": [
+      "Präposition",
+      "Kasus",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**durch**",
+       "Akkusativ",
+       "through, by means of",
+       "**Durch die** Automatisierung sparen wir Zeit."
+      ],
+      [
+       "**mithilfe**",
+       "Genitiv",
+       "with the help of",
+       "**Mithilfe moderner** Technologien konnte das Problem gelöst werden."
+      ],
+      [
+       "**mithilfe von**",
+       "Dativ",
+       "with the help of",
+       "**Mithilfe von** Kollegen habe ich das Projekt beendet."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Beruf",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ich habe die Ladezeit verbessert, **indem** ich die Abfragen optimiert habe.",
+       "I improved the loading time by optimising the queries."
+      ],
+      [
+       "Wir haben **dadurch** Zeit gespart, **dass** wir den Prozess automatisiert haben.",
+       "We saved time by automating the process."
+      ],
+      [
+       "Das Unternehmen optimierte seine Effizienz, **indem** es interne Prozesse digitalisierte.",
+       "The company improved its efficiency by digitalising internal processes."
+      ],
+      [
+       "Er konnte seine Position stärken, **indem** er fundierte Argumente präsentierte.",
+       "He was able to strengthen his position by presenting well-founded arguments."
+      ],
+      [
+       "**Mithilfe externer** Berater optimierte das Unternehmen seine Strategie.",
+       "With the help of external consultants the company optimised its strategy."
+      ],
+      [
+       "**Mithilfe von** algorithmischen Modellen lassen sich komplexe Prozesse simulieren.",
+       "With the help of algorithmic models, complex processes can be simulated."
+      ],
+      [
+       "**Mithilfe präziser** Daten ließ sich die Hypothese eindeutig bestätigen.",
+       "With the help of precise data the hypothesis could be clearly confirmed."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 3,
+   "pts": [
+    "**indem ≠ in dem.** indem (one word) = by doing. in dem (two words) = in which: das Büro, **in dem** ich arbeite.",
+    "**dadurch, dass** often also gives a **reason**, like weil: **Dadurch, dass** viele Kollegen krank sind, verzögert sich das Projekt. = **Weil** viele Kollegen krank sind, …",
+    "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** when there is no article: mithilfe **von** Freunden.",
+    "Every indem-sentence can be rewritten with **dadurch, dass**, and often with **durch** + Nomen: indem wir automatisieren = dadurch, dass wir automatisieren = **durch** Automatisierung."
+   ],
+   "ex": [
+    "Man kann Benzin sparen, indem man langsam fährt.",
+    "Man kann dadurch Benzin sparen, dass man langsam fährt.",
+    "Die Regierung versuchte, die Krise zu bewältigen, indem sie umfassende Reformmaßnahmen einleitete.",
+    "Sie löste den Konflikt geschickt, indem sie einen diplomatischen Kompromiss vorschlug.",
+    "Mithilfe von Förderprogrammen konnten Start-ups wachsen."
+   ],
+   "fx": [
+    "**Mithilfe von den Bemühungen** → **Mithilfe der** Bemühungen (with an article, use the Genitiv).",
+    "**Note:** dadurch is in the main clause and the comma comes before **dass**: Man kann **dadurch** Benzin sparen, **dass** …"
+   ],
+   "ub": [
+    [
+     "Wie kann man Stress reduzieren? (Sport machen) → indem",
+     "Man kann Stress reduzieren, **indem** man Sport **macht**."
+    ],
+    [
+     "Gleicher Satz mit dadurch, dass",
+     "Man kann Stress **dadurch** reduzieren, **dass** man Sport **macht**."
+    ],
+    [
+     "Wir haben Kosten gespart. (die Cloud nutzen) → indem",
+     "Wir haben Kosten gespart, **indem** wir die Cloud **genutzt haben**."
+    ],
+    [
+     "Mit Nomen: indem wir die Prozesse automatisieren → durch",
+     "**Durch die Automatisierung** der Prozesse …"
+    ]
+   ]
+  },
+  {
+   "no": "6",
+   "id": "ohne",
+   "t": "ohne … zu / ohne dass",
+   "hf": true,
+   "s": "English **without + -ing**. Used when something should happen but does not, and the person does something else. **Same subject** (Nominativ gleich) → **ohne … zu** + Infinitiv. **Different subject** (Nominativ ungleich) → **ohne dass** + Verb am Ende.",
+   "tables": [
+    {
+     "cap": "Regel",
+     "sub": "",
+     "head": [
+      "",
+      "Struktur",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**gleiche Person**",
+       "Hauptsatz, **ohne** … **zu** + Infinitiv",
+       "Er geht zum Unterricht, **ohne** die Hausaufgaben **zu machen**."
+      ],
+      [
+       "vorne",
+       "**Ohne** … **zu** + Inf., **Verb** + Subjekt …",
+       "**Ohne** die Hausaufgaben **zu machen**, **geht** er zum Unterricht."
+      ],
+      [
+       "**andere Person**",
+       "Hauptsatz, **ohne dass** + … + Verb am Ende",
+       "Er spricht weiter, **ohne dass** ihn jemand **unterbricht**."
+      ],
+      [
+       "vorne",
+       "**Ohne dass** … Verb, **Verb** + Subjekt …",
+       "**Ohne dass** es einen Partner gibt, **spricht** er."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Beispiele aus dem Unterricht",
+     "sub": "",
+     "head": [
+      "English",
+      "Deutsch"
+     ],
+     "rows": [
+      [
+       "He is going to bed without closing the door.",
+       "Er geht ins Bett, **ohne** die Tür **zu schließen**."
+      ],
+      [
+       "The student answered the question without thinking long.",
+       "Der Schüler beantwortete die Frage, **ohne** lange nach**zu**denken."
+      ],
+      [
+       "She continued speaking without reacting to objections.",
+       "Sie sprach weiter, **ohne** auf Einwände **zu reagieren**."
+      ],
+      [
+       "He left the room without saying goodbye.",
+       "Er verließ den Raum, **ohne** sich **zu verabschieden**."
+      ],
+      [
+       "She made a decision without considering the consequences.",
+       "Sie traf eine Entscheidung, **ohne** die Konsequenzen **zu bedenken**."
+      ],
+      [
+       "He invested money without calculating risks.",
+       "Er investierte Geld, **ohne** Risiken **zu kalkulieren**."
+      ],
+      [
+       "The project was completed without any problems occurring.",
+       "Das Projekt wurde abgeschlossen, **ohne dass** Probleme **auftraten**."
+      ],
+      [
+       "He continued speaking without anyone interrupting him.",
+       "Er sprach weiter, **ohne dass** ihn jemand **unterbrach**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Beruf",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Er hat das Update installiert, **ohne** es vorher **zu testen**.",
+       "He installed the update without testing it first."
+      ],
+      [
+       "Die Migration lief, **ohne dass** die Nutzer etwas **bemerkt haben**.",
+       "The migration ran without the users noticing anything."
+      ],
+      [
+       "Bitte schließen Sie kein Ticket, **ohne** den Kunden **zu informieren**.",
+       "Please don't close any ticket without informing the customer."
+      ],
+      [
+       "Er hat gekündigt, **ohne dass** sein Team davon **wusste**.",
+       "He resigned without his team knowing about it."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 3,
+   "pts": [
+    "With the same person, ohne dass is possible but sounds clumsy. Prefer **ohne … zu**.",
+    "Separable verbs: zu in the middle: ohne nach**zu**denken, ohne an**zu**rufen. Reflexive: ohne **sich zu** verabschieden.",
+    "Noun version: **ohne + Akkusativ**: **Ohne einen** Test installiere ich nichts."
+   ],
+   "ex": [
+    "Er geht ins Bett, ohne die Tür zu schließen.",
+    "Ohne die Tür zu schließen, geht er ins Bett.",
+    "Er geht ins Bett, ohne dass er die Tür schließt.",
+    "Er spricht, ohne dass es einen Partner gibt."
+   ],
+   "fx": [
+    "**Die Firma expandierte, ohne dass sie zusätzliche Ressourcen hatte** is correct, but with the same subject, **ohne** zusätzliche Ressourcen **zu haben** is more natural."
+   ],
+   "ub": [
+    [
+     "He signed the contract without reading it.",
+     "Er hat den Vertrag unterschrieben, **ohne** ihn **zu lesen**."
+    ],
+    [
+     "She left without her boss noticing.",
+     "Sie ging, **ohne dass** ihr Chef es **merkte**."
+    ],
+    [
+     "Don't change the configuration without asking me.",
+     "Ändern Sie die Konfiguration nicht, **ohne** mich **zu fragen**."
+    ]
+   ]
+  },
+  {
+   "no": "7",
+   "id": "statt",
+   "t": "(an)statt … zu / (an)statt dass / stattdessen",
+   "hf": true,
+   "s": "English **instead of + -ing**. Used to give **advice, options or alternatives**. Same logic as ohne: **same subject** → **(an)statt … zu**, **different subject** → **(an)statt dass**. **anstatt** and **statt** mean the same. **stattdessen** (instead of that) starts a **new main clause**: the verb comes right after it.",
+   "tables": [
+    {
+     "cap": "Regel",
+     "sub": "",
+     "head": [
+      "Form",
+      "Struktur",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**(an)statt … zu**",
+       "gleiche Person · Verb am Ende mit zu",
+       "Du solltest gesund essen, **statt** nur Pizza **zu essen**."
+      ],
+      [
+       "**(an)statt dass**",
+       "andere Person · Verb am Ende",
+       "Ich mache die Präsentation, **anstatt dass** du sie **machst**."
+      ],
+      [
+       "**stattdessen**",
+       "neuer Hauptsatz · Verb direkt danach",
+       "Du isst nur Pizza. **Stattdessen solltest** du gesund essen."
+      ],
+      [
+       "**(an)statt** + Genitiv",
+       "Präposition + Nomen",
+       "**Statt des** Meetings schicke ich eine E-Mail."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Beispiele aus dem Unterricht",
+     "sub": "",
+     "head": [
+      "English",
+      "Deutsch"
+     ],
+     "rows": [
+      [
+       "One should do relaxation exercises instead of having stress.",
+       "Man soll Entspannungsübungen machen, **anstatt** Stress **zu haben**."
+      ],
+      [
+       "The manager ignored the warnings instead of reacting on time.",
+       "Der Manager ignorierte die Warnungen, **anstatt** rechtzeitig **zu reagieren**."
+      ],
+      [
+       "He wasted time instead of working productively.",
+       "Er verschwendete Zeit, **anstatt** produktiv **zu arbeiten**."
+      ],
+      [
+       "The government hesitated instead of taking immediate measures.",
+       "Die Regierung zögerte, **anstatt** sofort Maßnahmen **zu ergreifen**."
+      ],
+      [
+       "She started arguing instead of accepting the criticism.",
+       "Sie begann zu argumentieren, **anstatt** die Kritik **anzunehmen**."
+      ],
+      [
+       "She criticised him publicly instead of having a clarifying conversation.",
+       "Sie kritisierte ihn öffentlich, **anstatt** ein klärend**es** Gespräch **zu führen**."
+      ],
+      [
+       "He made impulsive decisions instead of carefully analysing the situation.",
+       "Er traf impulsive Entscheidungen, **anstatt** die Situation sorgfältig **zu analysieren**."
+      ],
+      [
+       "He had planned to attend the meeting; instead he decided to revise the project.",
+       "Er hatte vor, an der Besprechung teilzunehmen. **Stattdessen entschied** er sich, das Projekt selbstständig zu überarbeiten."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Beruf",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Wir sollten den Prozess automatisieren, **anstatt** alles manuell **zu machen**.",
+       "We should automate the process instead of doing everything manually."
+      ],
+      [
+       "Ich rufe den Kunden lieber an, **statt** zehn E-Mails **zu schreiben**.",
+       "I'd rather call the customer instead of writing ten e-mails."
+      ],
+      [
+       "Der Chef entscheidet allein, **statt dass** das Team **mitreden darf**.",
+       "The boss decides alone instead of the team having a say."
+      ],
+      [
+       "Das Meeting fällt aus. **Stattdessen schicke** ich Ihnen eine Zusammenfassung.",
+       "The meeting is cancelled. Instead, I'll send you a summary."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 3,
+   "pts": [
+    "**anstatt … zu / anstatt dass** = Nebensatz, verb at the **end**. **stattdessen** = Hauptsatz, verb in **position 2** (right after stattdessen).",
+    "With the same person, anstatt dass sounds clumsy. Prefer **anstatt … zu**.",
+    "**trotz ≠ statt.** trotz + Genitiv = **despite**: **Trotz des** Stresses blieb er ruhig. statt + Genitiv = **instead of**: **Statt des** Meetings gibt es eine E-Mail."
+   ],
+   "ex": [
+    "Du sollst gesund essen, statt nur Pizza zu essen.",
+    "Statt nur Pizza zu essen, sollst du gesund essen.",
+    "Statt dass du nur Pizza isst, sollst du gesund essen.",
+    "Du isst nur Pizza. Stattdessen sollst du gesund essen.",
+    "Anstatt aufzugeben, muss man es noch einmal versuchen."
+   ],
+   "fx": [
+    "**trotz (Genitiv) = instead of** is wrong. trotz = **despite**. For instead of: **(an)statt** + Genitiv. Trotz des Aufgebens muss man … → **Statt aufzugeben**, muss man es noch einmal versuchen.",
+    "**ein klärender Gespräch** → ein **klärendes** Gespräch (das Gespräch).",
+    "**anstatt dass sie ein klärendes Gespräch führte / anstatt dass er die Situation analysierte / anstatt dass er sich ausruhte**: same subject, so better with **zu**: anstatt ein klärendes Gespräch **zu führen**, anstatt die Situation **zu analysieren**, anstatt sich **auszuruhen**.",
+    "**Der Staat investierte in Militär** → investierte **in das** Militär (investieren in + Akkusativ).",
+    "**Die Firma reduzierte Personal** → more natural: Die Firma **baute** Personal **ab**."
+   ],
+   "ub": [
+    [
+     "Instead of waiting, I started on my own.",
+     "**Anstatt zu warten**, habe ich selbst angefangen."
+    ],
+    [
+     "We use Teams instead of the team sending e-mails.",
+     "Wir nutzen Teams, **statt dass** das Team E-Mails **schickt**."
+    ],
+    [
+     "The server is slow. Instead, we use the backup system.",
+     "Der Server ist langsam. **Stattdessen nutzen** wir das Backup-System."
+    ],
+    [
+     "Correct: Trotz des Aufgebens muss man es noch einmal versuchen.",
+     "**Statt aufzugeben**, muss man es noch einmal versuchen."
+    ]
+   ]
+  }
+ ],
+ "categories": [
+  [
+   "Passiv",
+   [
+    "vzpassiv",
+    "passivjob",
+    "passiversatz"
+   ]
+  ],
+  [
+   "indem, ohne, statt",
+   [
+    "grundmuster",
+    "modal",
+    "ohne",
+    "statt"
+   ]
+  ]
+ ]
+}

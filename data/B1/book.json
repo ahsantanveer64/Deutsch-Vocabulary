@@ -1,0 +1,626 @@
+{
+ "LVL": "B1",
+ "CH": [
+  "1-2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "SG": [
+  {
+   "en": "approximately / around",
+   "st": "ok",
+   "note": "All three before numbers. circa is often written ca.",
+   "sec": "a",
+   "no": 1
+  },
+  {
+   "en": "at the end",
+   "st": "ok",
+   "note": "Same meaning; also: am Schluss.",
+   "sec": "a",
+   "no": 2
+  },
+  {
+   "en": "particularly / above all",
+   "st": "ok",
+   "note": "vor allem = above all, mainly. besonders = especially, particularly.",
+   "sec": "a",
+   "no": 3
+  },
+  {
+   "en": "to manage",
+   "st": "diff",
+   "note": "schaffen = get a task done. klarkommen mit = cope with (ugs.). auskommen mit = get by with (money) / get along with (a person).",
+   "sec": "v",
+   "no": 4,
+   "xl": [
+    {
+     "w": "klarkommen",
+     "no": 61,
+     "en": "to cope with"
+    },
+    {
+     "w": "bewältigen",
+     "no": 70,
+     "en": "to cope with"
+    }
+   ]
+  },
+  {
+   "en": "to take part",
+   "st": "ok",
+   "note": "All three take the Dativ. mitmachen is the everyday word.",
+   "sec": "v",
+   "no": 5,
+   "xl": [
+    {
+     "w": "beteiligen",
+     "no": 58,
+     "en": "to involve"
+    }
+   ]
+  },
+  {
+   "en": "to choose / to select",
+   "st": "ok",
+   "note": "wählen also means to vote. aussuchen is the everyday word (sich etwas aussuchen).",
+   "sec": "v",
+   "no": 6
+  },
+  {
+   "en": "to use",
+   "st": "diff",
+   "note": "benutzen / verwenden = use a thing. in Anspruch nehmen = make use of a service, help or time (formal). For buses and trains say nutzen or benutzen.",
+   "sec": "v",
+   "no": 7
+  },
+  {
+   "en": "to change",
+   "st": "diff",
+   "note": "ändern = change something (a plan, a text). verändern = change how something or someone is (sich verändern). wechseln = swap for another one (Job, Geld, Thema).",
+   "sec": "v",
+   "no": 8,
+   "xl": [
+    {
+     "w": "ändern",
+     "no": 72,
+     "en": "to change"
+    },
+    {
+     "w": "verändern",
+     "no": 72,
+     "en": "to change"
+    },
+    {
+     "w": "wechseln",
+     "no": 74,
+     "en": "to change from A to B (job"
+    }
+   ]
+  },
+  {
+   "en": "to agree",
+   "st": "fix",
+   "note": "Correction: zustimmen takes the Dativ without 'mit'. Right: Ich stimme dir zu. Wrong: Ich stimme mit dir zu. With mit: Ich bin mit dir einverstanden.",
+   "sec": "v",
+   "no": 9
+  },
+  {
+   "en": "to cancel",
+   "st": "diff",
+   "note": "absagen = cancel an appointment or event. streichen = cut or cancel (flights, posts, budgets); also: to cross out.",
+   "sec": "v",
+   "no": 10,
+   "xl": [
+    {
+     "w": "stornieren",
+     "no": 40,
+     "en": "cancellation"
+    }
+   ]
+  },
+  {
+   "en": "to eat",
+   "st": "diff",
+   "note": "essen = people. fressen = animals (said about people it is rude).",
+   "sec": "v",
+   "no": 11
+  },
+  {
+   "en": "to hurry",
+   "st": "ok",
+   "note": "sich beeilen = hurry up (the action). es eilig haben = be in a hurry (the state).",
+   "sec": "v",
+   "no": 12
+  },
+  {
+   "en": "various / several",
+   "st": "diff",
+   "note": "verschieden = different, various kinds. mehrere = several (more than two).",
+   "sec": "a",
+   "no": 13
+  },
+  {
+   "en": "to be enough",
+   "st": "ok",
+   "note": "All three mean the same. Subject is the thing that is enough.",
+   "sec": "v",
+   "no": 14
+  },
+  {
+   "en": "use",
+   "st": "ok",
+   "note": "All three mean use. Vor Gebrauch schütteln = shake before use.",
+   "sec": "n",
+   "no": 15
+  },
+  {
+   "en": "own",
+   "st": "ok",
+   "note": "eigen takes adjective endings: mein eigenes Zimmer.",
+   "sec": "a",
+   "no": 15.7
+  },
+  {
+   "en": "some / few",
+   "st": "diff",
+   "note": "einige / manche = some. wenige = few (not many): the meaning is different.",
+   "sec": "a",
+   "no": 16
+  },
+  {
+   "en": "to be interested in",
+   "st": "ok",
+   "note": "Same meaning, different prepositions: sich interessieren für + Akk; interessiert sein an + Dat; Interesse haben an + Dat.",
+   "sec": "v",
+   "no": 17
+  },
+  {
+   "en": "to persuade / to convince",
+   "st": "diff",
+   "note": "überreden = get someone to DO something. überzeugen = make someone BELIEVE something.",
+   "sec": "v",
+   "no": 18
+  },
+  {
+   "en": "necessary",
+   "st": "ok",
+   "note": "nötig = everyday; notwendig = neutral; erforderlich = formal (forms, rules).",
+   "sec": "a",
+   "no": 19
+  },
+  {
+   "en": "necessity",
+   "st": "fix",
+   "note": "Correction: die Nötigkeit is hardly used; say die Notwendigkeit. die Erforderlichkeit is very formal and rare.",
+   "sec": "n",
+   "no": 20
+  },
+  {
+   "en": "mistake",
+   "st": "diff",
+   "note": "der Fehler = any mistake. das Versehen = an oversight, something done by accident (aus Versehen).",
+   "sec": "n",
+   "no": 21
+  },
+  {
+   "en": "free of charge",
+   "st": "diff",
+   "note": "kostenlos / gratis / umsonst = free of charge. umsonst also = in vain. frei = free only in phrases like 'Eintritt frei'.",
+   "sec": "a",
+   "no": 22
+  },
+  {
+   "en": "to teach",
+   "st": "ok",
+   "note": "lehren is formal (university). unterrichten = teach a subject. beibringen = teach someone (Dat) something (Akk).",
+   "sec": "v",
+   "no": 23
+  },
+  {
+   "en": "to remember",
+   "st": "diff",
+   "note": "sich merken (Dativ) = keep something in your head for later. sich erinnern an (Akk) = think of something from the past. die Erinnerung = memory / reminder.",
+   "sec": "v",
+   "no": 24
+  },
+  {
+   "en": "to buy",
+   "st": "diff",
+   "note": "einkaufen = go shopping (food, daily things). sich etwas anschaffen = buy something bigger to keep (a car, a sofa).",
+   "sec": "v",
+   "no": 25
+  },
+  {
+   "en": "to worry about",
+   "st": "fix",
+   "note": "Correction: 'sich Sorgen um' alone is incomplete. Say sich (Dat) Sorgen machen um + Akk: Ich mache mir Sorgen. Short, more formal form: sich sorgen um.",
+   "sec": "v",
+   "no": 26
+  },
+  {
+   "en": "to complete / to finish",
+   "st": "ok",
+   "note": "erledigen = get a task done. beenden = bring to an end. abschließen = complete officially (studies, a contract).",
+   "sec": "v",
+   "no": 27
+  },
+  {
+   "en": "numerous / many",
+   "st": "ok",
+   "note": "zahlreich is more formal than viele.",
+   "sec": "a",
+   "no": 28
+  },
+  {
+   "en": "to take care of / to look after",
+   "st": "diff",
+   "note": "sich kümmern um = take care of (do what is needed). aufpassen auf / achtgeben auf = watch, be careful.",
+   "sec": "v",
+   "no": 29
+  },
+  {
+   "en": "to ban / to prohibit",
+   "st": "ok",
+   "note": "Both: jdm (Dat) etwas (Akk). untersagen is formal (signs, rules).",
+   "sec": "v",
+   "no": 30
+  },
+  {
+   "en": "to decide",
+   "st": "fix",
+   "note": "Correction: beschließen is not reflexive (no 'sich'). sich entscheiden für + Akk; sich entschließen zu + Dat; beschließen = decide officially.",
+   "sec": "v",
+   "no": 31
+  },
+  {
+   "en": "to guess",
+   "st": "ok",
+   "note": "raten = guess; erraten = guess correctly. raten also means to advise (see next group).",
+   "sec": "v",
+   "no": 31.5,
+   "xl": [
+    {
+     "w": "schätzen",
+     "no": 77,
+     "en": "to appreciate"
+    }
+   ]
+  },
+  {
+   "en": "to advise",
+   "st": "diff",
+   "note": "jdm (Dat) raten = give advice. jdn (Akk) beraten = advise, consult (also professionally). verraten is NOT a synonym: it means to reveal.",
+   "sec": "v",
+   "no": 32
+  },
+  {
+   "en": "to publish",
+   "st": "ok",
+   "note": "herausgeben also = to edit (a book) or to hand over.",
+   "sec": "v",
+   "no": 33
+  },
+  {
+   "en": "to fall",
+   "st": "diff",
+   "note": "stürzen = fall hard (people; also prices). umstürzen = fall over / topple (trees, objects).",
+   "sec": "v",
+   "no": 34
+  },
+  {
+   "en": "change",
+   "st": "diff",
+   "note": "die Veränderung = something becomes different. der Wechsel = switch from one to another. der Wandel = slow, long-term change (Klimawandel).",
+   "sec": "n",
+   "no": 35,
+   "xl": [
+    {
+     "w": "die Veränderung",
+     "no": 55,
+     "en": "turnaround"
+    },
+    {
+     "w": "der Wandel",
+     "no": 55,
+     "en": "turnaround"
+    }
+   ]
+  },
+  {
+   "en": "to be located",
+   "st": "fix",
+   "note": "Correction: liegen = to lie / be located, NOT 'to lay' (that is legen). sich befinden = be located (formal).",
+   "sec": "v",
+   "no": 36
+  },
+  {
+   "en": "to behave",
+   "st": "ok",
+   "note": "sich verhalten = act in a situation. sich benehmen = have (good or bad) manners.",
+   "sec": "v",
+   "no": 37
+  },
+  {
+   "en": "behaviour",
+   "st": "ok",
+   "note": "das Verhalten = how someone acts (neutral). das Benehmen = manners.",
+   "sec": "n",
+   "no": 38
+  },
+  {
+   "en": "to suffer from",
+   "st": "diff",
+   "note": "an + Dat = a sickness. unter + Dat = a problem in your life. Trick: sickness = an, problem = unter.",
+   "sec": "v",
+   "no": 39
+  },
+  {
+   "en": "to feed",
+   "st": "fix",
+   "note": "Correction: erziehen does not mean to feed; it means to raise or educate children. füttern = feed animals or babies. To feed / support people: ernähren.",
+   "sec": "v",
+   "no": 40,
+   "xl": [
+    {
+     "w": "erziehen",
+     "no": 43,
+     "en": "to bring up"
+    }
+   ]
+  },
+  {
+   "en": "true / genuine",
+   "st": "diff",
+   "note": "wahr = true (a statement, a story). echt = genuine, real (not fake); ugs. also 'really'.",
+   "sec": "a",
+   "no": 41
+  },
+  {
+   "en": "chargeable / punishable",
+   "st": "fix",
+   "note": "Correction: not synonyms. kostenpflichtig = you must pay. strafbar = against the law. Both appear on signs.",
+   "sec": "a",
+   "no": 42
+  },
+  {
+   "en": "embarrassment",
+   "st": "ok",
+   "note": "die Verlegenheit = feeling shy or awkward. die Peinlichkeit = an embarrassing thing or moment.",
+   "sec": "n",
+   "no": 43
+  },
+  {
+   "en": "custom / tradition",
+   "st": "ok",
+   "note": "Andere Länder, andere Sitten = different countries, different customs.",
+   "sec": "n",
+   "no": 44
+  },
+  {
+   "en": "to be able to",
+   "st": "ok",
+   "note": "in der Lage sein + zu + Infinitiv is more formal than können.",
+   "sec": "v",
+   "no": 45
+  },
+  {
+   "en": "only / single",
+   "st": "fix",
+   "note": "Correction: 'einzel' is not used alone (only in words like Einzelzimmer). einzig = only; einzeln = individual, one by one.",
+   "sec": "a",
+   "no": 46
+  },
+  {
+   "en": "to turn pages",
+   "st": "diff",
+   "note": "blättern (in) = leaf through. umblättern = turn one page.",
+   "sec": "v",
+   "no": 47
+  },
+  {
+   "en": "to confuse",
+   "st": "diff",
+   "note": "verwirren = puzzle someone. verwechseln = mix up two things.",
+   "sec": "v",
+   "no": 48,
+   "xl": [
+    {
+     "w": "durcheinanderbringen",
+     "no": 100,
+     "en": "to mix up"
+    }
+   ]
+  },
+  {
+   "en": "currently / recently",
+   "st": "fix",
+   "note": "Correction: not synonyms. zurzeit = at the moment (like momentan, derzeit). neuerdings = recently, lately (something new).",
+   "sec": "a",
+   "no": 49
+  },
+  {
+   "en": "excited",
+   "st": "fix",
+   "note": "Correction: not the same. begeistert = thrilled (always positive). aufgeregt = nervous or worked up. Happily excited about a party: ich freue mich darauf.",
+   "sec": "a",
+   "no": 50
+  },
+  {
+   "en": "to accept",
+   "st": "fix",
+   "note": "Correction: in Empfang nehmen = receive (a parcel, guests), not accept an invitation. Right: Ich kann deine Einladung leider nicht annehmen.",
+   "sec": "v",
+   "no": 52
+  },
+  {
+   "en": "to let someone know",
+   "st": "ok",
+   "note": "jdm (Dat) Bescheid geben / sagen; jdn (Akk) informieren.",
+   "sec": "v",
+   "no": 53
+  },
+  {
+   "en": "to apologise",
+   "st": "ok",
+   "note": "für + the reason (Akk); bei + the person (Dat).",
+   "sec": "v",
+   "no": 54
+  },
+  {
+   "en": "to discuss",
+   "st": "ok",
+   "note": "über + the topic (Akk); mit + the person (Dat).",
+   "sec": "v",
+   "no": 55
+  },
+  {
+   "en": "to talk / to chat",
+   "st": "ok",
+   "note": "mit + the person (Dat); über + the topic (Akk). sich unterhalten = a relaxed conversation.",
+   "sec": "v",
+   "no": 56
+  },
+  {
+   "en": "to be happy about / to look forward to",
+   "st": "diff",
+   "note": "sich freuen auf = something in the future. sich freuen über = something now or in the past.",
+   "sec": "v",
+   "no": 58
+  },
+  {
+   "en": "to write",
+   "st": "ok",
+   "note": "an + the person (Akk); über + the topic (Akk).",
+   "sec": "v",
+   "no": 59
+  },
+  {
+   "en": "to come back",
+   "st": "ok",
+   "note": "zurückkommen = everyday, often after a short time. zurückkehren = more formal, often after a long time.",
+   "sec": "v",
+   "no": 60
+  },
+  {
+   "en": "funny",
+   "st": "diff",
+   "note": "lustig = fun, makes you laugh. witzig = witty, cleverly funny.",
+   "sec": "a",
+   "no": 61
+  },
+  {
+   "en": "to show / to display",
+   "st": "diff",
+   "note": "ausstellen = exhibit (in a museum, a shop window); also: to issue a document. zeigen = show (general).",
+   "sec": "v",
+   "no": 62
+  },
+  {
+   "en": "to decrease / to reduce",
+   "st": "diff",
+   "note": "abnehmen, sinken = become less (no object). reduzieren, verringern = make something less (+ Akk).",
+   "sec": "v",
+   "no": 63,
+   "xl": [
+    {
+     "w": "abnehmen",
+     "no": 29,
+     "en": "to decrease"
+    }
+   ]
+  },
+  {
+   "en": "to increase",
+   "st": "diff",
+   "note": "zunehmen, steigen = become more (no object). erhöhen = make something higher (+ Akk).",
+   "sec": "v",
+   "no": 64
+  },
+  {
+   "en": "probably / maybe",
+   "st": "fix",
+   "note": "Correction: not the same. wahrscheinlich = probably (quite sure). vielleicht = maybe (not sure).",
+   "sec": "a",
+   "no": 65
+  },
+  {
+   "en": "to allow / to permit",
+   "st": "ok",
+   "note": "Both: jdm (Dat) etwas (Akk). gestatten is formal.",
+   "sec": "v",
+   "no": 66
+  },
+  {
+   "en": "suddenly",
+   "st": "ok",
+   "note": "Also: auf einmal.",
+   "sec": "a",
+   "no": 67
+  },
+  {
+   "en": "that's why / therefore",
+   "st": "ok",
+   "note": "All four start a sentence and the verb comes next: Deshalb bleibe ich zu Hause.",
+   "sec": "a",
+   "no": 68
+  },
+  {
+   "en": "to look (at)",
+   "st": "ok",
+   "note": "schauen = look. sich etwas anschauen = look at / watch something.",
+   "sec": "v",
+   "no": 69
+  },
+  {
+   "en": "noise",
+   "st": "diff",
+   "note": "der Lärm / der Krach = loud, annoying noise. das Geräusch = any sound, neutral (ein leises Geräusch).",
+   "sec": "n",
+   "no": 71,
+   "xl": [
+    {
+     "w": "das Geräusch",
+     "no": 65,
+     "en": "noise"
+    }
+   ]
+  },
+  {
+   "en": "to clean / to tidy",
+   "st": "fix",
+   "note": "Correction: aufräumen = tidy up (put things in their place), not clean. putzen / sauber machen = clean.",
+   "sec": "v",
+   "no": 72
+  },
+  {
+   "en": "to relax / to rest",
+   "st": "ok",
+   "note": "sich erholen = recover, get your energy back. sich ausruhen = take a short rest. sich entspannen = relax.",
+   "sec": "v",
+   "no": 73
+  },
+  {
+   "en": "to collect / to compile",
+   "st": "diff",
+   "note": "sammeln = collect (stamps, money, data). zusammenstellen = put together (a list, a team, a menu).",
+   "sec": "v",
+   "no": 74
+  },
+  {
+   "en": "to perform",
+   "st": "diff",
+   "note": "aufführen + Akk = perform a play or piece. auftreten = appear on stage (no object).",
+   "sec": "v",
+   "no": 75
+  }
+ ]
+}

@@ -1,0 +1,1488 @@
+{
+ "LVL": "B2",
+ "CH": [
+  "GE",
+  "UM",
+  "TE",
+  "WO",
+  "KR",
+  "PE",
+  "SE",
+  "GD",
+  "GS",
+  "ST",
+  "WI",
+  "BE",
+  "BI",
+  "OS",
+  "MT",
+  "SS",
+  "AL",
+  "JS",
+  "PO",
+  "KE",
+  "GA",
+  "ZA",
+  "AB",
+  "BL",
+  "GC",
+  "GK",
+  "RE",
+  "UT",
+  "WG",
+  "GI",
+  "MF",
+  "VB",
+  "UV",
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "J1",
+  "J2",
+  "J3",
+  "J4",
+  "J5",
+  "J6",
+  "J7",
+  "J8",
+  "J9",
+  "J10",
+  "J11",
+  "J12",
+  "J13",
+  "A",
+  "RW"
+ ],
+ "BERS": [
+  [
+   "NB",
+   "Mein Themenheft",
+   [
+    "GE",
+    "UM",
+    "TE",
+    "WO",
+    "KR",
+    "PE",
+    "SE",
+    "GD",
+    "GS",
+    "ST",
+    "WI",
+    "BE",
+    "BI",
+    "OS",
+    "MT",
+    "SS",
+    "AL",
+    "JS",
+    "PO",
+    "KE",
+    "GA"
+   ]
+  ],
+  [
+   "ALG",
+   "Allgemein + Lesen",
+   [
+    "ZA",
+    "AB",
+    "BL",
+    "GC",
+    "GK",
+    "RE",
+    "UT",
+    "WG",
+    "GI",
+    "MF",
+    "VB",
+    "UV"
+   ]
+  ],
+  [
+   "RMG",
+   "Redemittel",
+   [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ]
+  ],
+  [
+   "BRG",
+   "Beruf & Meetings",
+   [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10",
+    "J11",
+    "J12",
+    "J13"
+   ]
+  ]
+ ],
+ "CAT2B": {
+  "GE": "NB",
+  "UM": "NB",
+  "TE": "NB",
+  "WO": "NB",
+  "KR": "NB",
+  "PE": "NB",
+  "SE": "NB",
+  "GD": "NB",
+  "GS": "NB",
+  "ST": "NB",
+  "WI": "NB",
+  "BE": "NB",
+  "BI": "NB",
+  "OS": "NB",
+  "MT": "NB",
+  "SS": "NB",
+  "AL": "NB",
+  "JS": "NB",
+  "PO": "NB",
+  "KE": "NB",
+  "GA": "NB",
+  "ZA": "ALG",
+  "AB": "ALG",
+  "BL": "ALG",
+  "GC": "ALG",
+  "GK": "ALG",
+  "RE": "ALG",
+  "UT": "ALG",
+  "WG": "ALG",
+  "GI": "ALG",
+  "MF": "ALG",
+  "VB": "ALG",
+  "UV": "ALG",
+  "R1": "RMG",
+  "R2": "RMG",
+  "R3": "RMG",
+  "R4": "RMG",
+  "J1": "BRG",
+  "J2": "BRG",
+  "J3": "BRG",
+  "J4": "BRG",
+  "J5": "BRG",
+  "J6": "BRG",
+  "J7": "BRG",
+  "J8": "BRG",
+  "J9": "BRG",
+  "J10": "BRG",
+  "J11": "BRG",
+  "J12": "BRG",
+  "J13": "BRG",
+  "A": "ADJ",
+  "RW": "RWT"
+ },
+ "TNAME": {
+  "GE": "Diät und Ernährung",
+  "UM": "Umwelt",
+  "TE": "Technologie",
+  "WO": "Wohnen",
+  "KR": "Kriminalität",
+  "PE": "Persönlichkeit",
+  "SE": "Sportereignis",
+  "GD": "Geld",
+  "GS": "Gesundheit",
+  "ST": "Stress und Alltag",
+  "WI": "Wirtschaft",
+  "BE": "Beschwerde",
+  "BI": "Bildung",
+  "OS": "Online-Shopping vs. Geschäft",
+  "MT": "Mülltrennung",
+  "SS": "Schulsystem & Schularten",
+  "AL": "Arbeitslosigkeit",
+  "JS": "Online-Job-Suchen",
+  "PO": "Planung und Organisation",
+  "KE": "Kindererziehung",
+  "GA": "Gesundheitsfördernde Maßnahmen am Arbeitsplatz",
+  "ZA": "Zeit & Alltag",
+  "AB": "Arbeit & Beruf",
+  "BL": "Bildung & Lernen",
+  "GC": "Gefühle & Charakter",
+  "GK": "Gesundheit & Körper",
+  "RE": "Kriminalität & Recht",
+  "UT": "Umwelt, Technik & Forschung",
+  "WG": "Wirtschaft & Geld",
+  "GI": "Gesellschaft & Integration",
+  "MF": "Medien, Film & Literatur",
+  "VB": "Wichtige Verben & Nomen",
+  "UV": "Unregelmäßige Verben",
+  "R1": "Nomen-Verb-Verbindungen",
+  "R2": "Sprechen Teil 2",
+  "R3": "Schreiben: Beschwerdebrief",
+  "R4": "Sprechen Teil 3",
+  "J1": "Bewerbung & Lebenslauf",
+  "J2": "Vorstellungsgespräch",
+  "J3": "Vertrag, Gehalt & Arbeitszeit",
+  "J4": "Arbeitsalltag & Team",
+  "J5": "Meetings & Besprechungen",
+  "J6": "Projekte, Termine & Deadlines",
+  "J7": "E-Mail, Telefon & Präsentation",
+  "J8": "IT & Cloud im Büro",
+  "J9": "Power BI, Power Automate & Daten",
+  "J10": "Redemittel: Vorstellungsgespräch",
+  "J11": "Redemittel: Meetings",
+  "J12": "Redemittel: E-Mail, Telefon & Präsentation",
+  "J13": "Redemittel: Daten & Berichte präsentieren",
+  "A": "Adjektive & Adverbien",
+  "RW": "Redewendungen"
+ },
+ "TSHORT": {
+  "GE": "Diät und Ernährung",
+  "UM": "Umwelt",
+  "TE": "Technologie",
+  "WO": "Wohnen",
+  "KR": "Kriminalität",
+  "PE": "Persönlichkeit",
+  "SE": "Sportereignis",
+  "GD": "Geld",
+  "GS": "Gesundheit",
+  "ST": "Stress und Alltag",
+  "WI": "Wirtschaft",
+  "BE": "Beschwerde",
+  "BI": "Bildung",
+  "OS": "Online-Shopping vs. Geschäft",
+  "MT": "Mülltrennung",
+  "SS": "Schulsystem & Schularten",
+  "AL": "Arbeitslosigkeit",
+  "JS": "Online-Job-Suchen",
+  "PO": "Planung und Organisation",
+  "KE": "Kindererziehung",
+  "GA": "Gesundheitsfördernde Maßnahmen am Arbeitsplatz",
+  "ZA": "Zeit & Alltag",
+  "AB": "Arbeit & Beruf",
+  "BL": "Bildung & Lernen",
+  "GC": "Gefühle & Charakter",
+  "GK": "Gesundheit & Körper",
+  "RE": "Kriminalität & Recht",
+  "UT": "Umwelt, Technik & Forschung",
+  "WG": "Wirtschaft & Geld",
+  "GI": "Gesellschaft & Integration",
+  "MF": "Medien, Film & Literatur",
+  "VB": "Wichtige Verben & Nomen",
+  "UV": "Unregelmäßige Verben",
+  "R1": "Nomen-Verb-Verbindungen",
+  "R2": "Sprechen Teil 2",
+  "R3": "Schreiben: Beschwerdebrief",
+  "R4": "Sprechen Teil 3",
+  "J1": "Bewerbung & Lebenslauf",
+  "J2": "Vorstellungsgespräch",
+  "J3": "Vertrag, Gehalt & Arbeitszeit",
+  "J4": "Arbeitsalltag & Team",
+  "J5": "Meetings & Besprechungen",
+  "J6": "Projekte, Termine & Deadlines",
+  "J7": "E-Mail, Telefon & Präsentation",
+  "J8": "IT & Cloud im Büro",
+  "J9": "Power BI, Power Automate & Daten",
+  "J10": "Redemittel: Vorstellungsgespräch",
+  "J11": "Redemittel: Meetings",
+  "J12": "Redemittel: E-Mail, Telefon & Präsentation",
+  "J13": "Redemittel: Daten & Berichte präsentieren",
+  "A": "Adjektive",
+  "RW": "Redewendungen"
+ },
+ "SG": [
+  {
+   "en": "information security",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 1
+  },
+  {
+   "en": "storage",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 2
+  },
+  {
+   "en": "rent: warm vs cold",
+   "st": "fix",
+   "note": "Correction: not synonyms. Warmmiete = rent including heating and utilities. Kaltmiete = basic rent without them. Warmmiete = Kaltmiete + Nebenkosten.",
+   "sec": "n",
+   "no": 3
+  },
+  {
+   "en": "housing shortage",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 4
+  },
+  {
+   "en": "illegal / legal",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. legal = allowed by law. illegal = against the law.",
+   "sec": "a",
+   "no": 5
+  },
+  {
+   "en": "guilty / innocent",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. schuldig = guilty. unschuldig = innocent.",
+   "sec": "a",
+   "no": 6
+  },
+  {
+   "en": "reliability",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 7
+  },
+  {
+   "en": "competition",
+   "st": "diff",
+   "note": "der Wettkampf = sports contest. der Wettbewerb = contest, also market competition. die Konkurrenz = competition between rivals, or the rivals themselves.",
+   "sec": "n",
+   "no": 8
+  },
+  {
+   "en": "score",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 9
+  },
+  {
+   "en": "gross / net salary",
+   "st": "fix",
+   "note": "Correction: not synonyms. Bruttogehalt = salary before tax and social insurance. Nettogehalt = what you actually receive.",
+   "sec": "n",
+   "no": 10
+  },
+  {
+   "en": "investment (asset)",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 11
+  },
+  {
+   "en": "side effect",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 12
+  },
+  {
+   "en": "chronic / acute",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. chronisch = long-lasting. akut = sudden, short and often urgent.",
+   "sec": "a",
+   "no": 13
+  },
+  {
+   "en": "upswing / downturn",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. der Aufschwung = the economy grows. der Abschwung = the economy shrinks.",
+   "sec": "n",
+   "no": 14
+  },
+  {
+   "en": "complaint (about a product)",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 15
+  },
+  {
+   "en": "unacceptable",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 16
+  },
+  {
+   "en": "customer service",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 17
+  },
+  {
+   "en": "cancellation",
+   "st": "diff",
+   "note": "Noun and verb of the same word: die Stornierung = the cancellation. stornieren = to cancel (a booking, an order).",
+   "sec": "n",
+   "no": 18
+  },
+  {
+   "en": "immediately",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 19
+  },
+  {
+   "en": "inclusion / exclusion",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. Inklusion = everyone takes part. Exklusion = some people are shut out.",
+   "sec": "n",
+   "no": 20
+  },
+  {
+   "en": "rubbish",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 21
+  },
+  {
+   "en": "to recycle / to reuse",
+   "st": "fix",
+   "note": "Correction: not the same. recyceln = turn waste into new material. wiederverwenden = use the same thing again (e.g. a glass jar).",
+   "sec": "v",
+   "no": 22
+  },
+  {
+   "en": "to decrease",
+   "st": "diff",
+   "note": "abnehmen = become less (no object; also: lose weight). senken = make something lower (+ Akk): die Preise senken.",
+   "sec": "v",
+   "no": 23
+  },
+  {
+   "en": "fixed-term / permanent contract",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. befristet = ends on a fixed date. unbefristet = no end date (permanent).",
+   "sec": "n",
+   "no": 24
+  },
+  {
+   "en": "job cuts",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 25
+  },
+  {
+   "en": "job placement (service)",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 26
+  },
+  {
+   "en": "parenting styles",
+   "st": "fix",
+   "note": "Correction: opposites, not synonyms. autoritär = strict, demands obedience. permissiv = very lenient, few rules.",
+   "sec": "a",
+   "no": 27
+  },
+  {
+   "en": "cyberbullying",
+   "st": "diff",
+   "note": "das Cybermobbing = bullying online, one form of Mobbing.",
+   "sec": "n",
+   "no": 28
+  },
+  {
+   "en": "prevention",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 29,
+   "xl": [
+    {
+     "w": "abnehmen",
+     "no": 63,
+     "en": "to decrease / to reduce"
+    }
+   ]
+  },
+  {
+   "en": "to spend time on",
+   "st": "diff",
+   "note": "Zeit verwenden auf / für = use time for a task. Zeit verbringen = spend time somewhere or with someone.",
+   "sec": "v",
+   "no": 30
+  },
+  {
+   "en": "to waste time",
+   "st": "diff",
+   "note": "Zeit verlieren = lose time, often not your fault (e.g. in a traffic jam). Zeit vertun / verschwenden / vergeuden / verplempern / verbraten / vertrödeln / verbummeln = waste time through your own fault.",
+   "sec": "v",
+   "no": 31
+  },
+  {
+   "en": "to kill time",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 32
+  },
+  {
+   "en": "to keep oneself up to date",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 33
+  },
+  {
+   "en": "occasionally",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 34
+  },
+  {
+   "en": "at the beginning",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 35
+  },
+  {
+   "en": "further training",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 36
+  },
+  {
+   "en": "employee (salaried)",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 37
+  },
+  {
+   "en": "to implement",
+   "st": "diff",
+   "note": "initiieren = start something. implementieren = put a plan or system into practice. etablieren = establish something permanently.",
+   "sec": "v",
+   "no": 38
+  },
+  {
+   "en": "to evaluate",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 39
+  },
+  {
+   "en": "highly gifted",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 40,
+   "xl": [
+    {
+     "w": "stornieren",
+     "no": 10,
+     "en": "to cancel"
+    }
+   ]
+  },
+  {
+   "en": "to bring up",
+   "st": "diff",
+   "note": "erziehen = bring up children (parents, school). sozialisieren = shape a person into a member of society (term from sociology).",
+   "sec": "v",
+   "no": 41
+  },
+  {
+   "en": "mockery",
+   "st": "diff",
+   "note": "das Gespött = laughing stock (a person everyone laughs at). der Spott / der Hohn = mockery, scorn. die Verspottung = the act of mocking.",
+   "sec": "n",
+   "no": 42
+  },
+  {
+   "en": "empathy",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 43,
+   "xl": [
+    {
+     "w": "erziehen",
+     "no": 40,
+     "en": "to feed"
+    }
+   ]
+  },
+  {
+   "en": "burden",
+   "st": "diff",
+   "note": "die Last = load, burden. der Ballast = dead weight, a burden you do not need.",
+   "sec": "n",
+   "no": 44
+  },
+  {
+   "en": "relaxed",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 45
+  },
+  {
+   "en": "to strengthen",
+   "st": "diff",
+   "note": "stärken = make stronger (Muskeln, das Immunsystem, ein Team). jdn bestärken = encourage sb, confirm sb in a belief or decision.",
+   "sec": "v",
+   "no": 46
+  },
+  {
+   "en": "(medical) procedure",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 47
+  },
+  {
+   "en": "medicine",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 48
+  },
+  {
+   "en": "rest",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 49
+  },
+  {
+   "en": "to enact a law",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 50
+  },
+  {
+   "en": "to arrest",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 51
+  },
+  {
+   "en": "perpetrator",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 52
+  },
+  {
+   "en": "prisoner",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 53
+  },
+  {
+   "en": "low-emission",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 54
+  },
+  {
+   "en": "turnaround",
+   "st": "ok",
+   "note": "",
+   "sec": "n",
+   "no": 55,
+   "xl": [
+    {
+     "w": "der Wandel",
+     "no": 35,
+     "en": "change"
+    },
+    {
+     "w": "die Veränderung",
+     "no": 35,
+     "en": "change"
+    }
+   ]
+  },
+  {
+   "en": "diverse",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 56
+  },
+  {
+   "en": "to exclude",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 57
+  },
+  {
+   "en": "to involve",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 58,
+   "xl": [
+    {
+     "w": "sich beteiligen (an)",
+     "no": 5,
+     "en": "to take part"
+    }
+   ]
+  },
+  {
+   "en": "to award",
+   "st": "diff",
+   "note": "jdm (Dat) einen Preis verleihen = award a prize to sb. jdn (Akk) auszeichnen = honour sb. verleihen also means to lend.",
+   "sec": "v",
+   "no": 59
+  },
+  {
+   "en": "to avoid",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 60
+  },
+  {
+   "en": "to cope with",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 61,
+   "xl": [
+    {
+     "w": "klarkommen (mit)",
+     "no": 4,
+     "en": "to manage"
+    }
+   ]
+  },
+  {
+   "en": "to waste",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 62
+  },
+  {
+   "en": "to make an effort",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 63
+  },
+  {
+   "en": "to let oneself be distracted by",
+   "st": "diff",
+   "note": "ablenken = distract sb (+ Akk) or take your mind off things. sich ablenken lassen = let yourself be distracted.",
+   "sec": "v",
+   "no": 64
+  },
+  {
+   "en": "noise",
+   "st": "diff",
+   "note": "das Geräusch = any sound (neutral). der Klang = pleasant, musical sound (an instrument, a voice). der Ton = a single tone; also the sound of a film.",
+   "sec": "n",
+   "no": 65,
+   "xl": [
+    {
+     "w": "das Geräusch",
+     "no": 71,
+     "en": "noise"
+    }
+   ]
+  },
+  {
+   "en": "to have (at one's disposal)",
+   "st": "diff",
+   "note": "verfügen über + Akk = have at your disposal (formal). besitzen = own.",
+   "sec": "v",
+   "no": 66
+  },
+  {
+   "en": "to happen",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 67
+  },
+  {
+   "en": "to counteract",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 68
+  },
+  {
+   "en": "to encourage (to)",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 69
+  },
+  {
+   "en": "to cope with",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 70,
+   "xl": [
+    {
+     "w": "bewältigen",
+     "no": 4,
+     "en": "to manage"
+    }
+   ]
+  },
+  {
+   "en": "to adjust to",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 71
+  },
+  {
+   "en": "to change",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 72,
+   "xl": [
+    {
+     "w": "ändern",
+     "no": 8,
+     "en": "to change"
+    },
+    {
+     "w": "verändern",
+     "no": 8,
+     "en": "to change"
+    }
+   ]
+  },
+  {
+   "en": "to change (oneself)",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 73,
+   "xl": [
+    {
+     "w": "ändern",
+     "no": 8,
+     "en": "to change"
+    },
+    {
+     "w": "verändern",
+     "no": 8,
+     "en": "to change"
+    }
+   ]
+  },
+  {
+   "en": "to change from A to B (job",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 74,
+   "xl": [
+    {
+     "w": "wechseln",
+     "no": 8,
+     "en": "to change"
+    }
+   ]
+  },
+  {
+   "en": "to replace (sth with sth new)",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 75
+  },
+  {
+   "en": "to support",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 76
+  },
+  {
+   "en": "to appreciate",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 77,
+   "xl": [
+    {
+     "w": "schätzen",
+     "no": 31.5,
+     "en": "to guess"
+    }
+   ]
+  },
+  {
+   "en": "to try out",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 78
+  },
+  {
+   "en": "to prevent",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 79
+  },
+  {
+   "en": "to raise",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 80
+  },
+  {
+   "en": "to cause",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 81
+  },
+  {
+   "en": "to influence",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 82
+  },
+  {
+   "en": "to check",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 83
+  },
+  {
+   "en": "to give in",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 84
+  },
+  {
+   "en": "to point out",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 85
+  },
+  {
+   "en": "to protect (from)",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 86
+  },
+  {
+   "en": "comprehensive",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 87
+  },
+  {
+   "en": "secretly",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 88
+  },
+  {
+   "en": "astonishing",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 89
+  },
+  {
+   "en": "varied",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 90
+  },
+  {
+   "en": "consequently",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 91
+  },
+  {
+   "en": "unavoidable",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 92
+  },
+  {
+   "en": "decisive",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 93
+  },
+  {
+   "en": "crazy",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 94
+  },
+  {
+   "en": "questionable",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 95
+  },
+  {
+   "en": "understandable",
+   "st": "ok",
+   "note": "",
+   "sec": "a",
+   "no": 96
+  },
+  {
+   "en": "to get sth off one's chest",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 97
+  },
+  {
+   "en": "to realise a dream",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 98
+  },
+  {
+   "en": "to be well received",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 99
+  },
+  {
+   "en": "to mix up",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 100,
+   "xl": [
+    {
+     "w": "durcheinanderbringen",
+     "no": 48,
+     "en": "to confuse"
+    }
+   ]
+  },
+  {
+   "en": "to make sb doubt",
+   "st": "ok",
+   "note": "",
+   "sec": "v",
+   "no": 101
+  }
+ ],
+ "THEMES": {
+  "nb": [
+   "Reihenfolge wie im Heft",
+   "var(--ink-2)"
+  ],
+  "geld": [
+   "Geld, Einkauf & Wirtschaft",
+   "#c48a00"
+  ],
+  "arbeit": [
+   "Arbeit & Beruf",
+   "#1f6fd1"
+  ],
+  "menschen": [
+   "Menschen & Rollen",
+   "#3b8fa8"
+  ],
+  "beziehung": [
+   "Beziehungen & Konflikte",
+   "#d1477a"
+  ],
+  "gefuehl": [
+   "Gefühle & Charakter",
+   "#e0663a"
+  ],
+  "denken": [
+   "Denken, Meinung & Sprechen",
+   "#6a55d8"
+  ],
+  "lernen": [
+   "Bildung & Wissenschaft",
+   "#4a5bd6"
+  ],
+  "gesundheit": [
+   "Körper, Gesundheit & Sport",
+   "#d23f4f"
+  ],
+  "essen": [
+   "Essen & Trinken",
+   "#c06a1e"
+  ],
+  "umwelt": [
+   "Umwelt & Natur",
+   "#2c9a5a"
+  ],
+  "wetter": [
+   "Wetter & Klima",
+   "#2f95c9"
+  ],
+  "tiere": [
+   "Tiere",
+   "#8a6a3a"
+  ],
+  "stadt": [
+   "Stadt, Wohnen & Verkehr",
+   "#0f8c8c"
+  ],
+  "reise": [
+   "Reisen & Freizeit",
+   "#16a3b8"
+  ],
+  "technik": [
+   "Technik & Geräte",
+   "#56657f"
+  ],
+  "alltag": [
+   "Haushalt & Alltag",
+   "#9a6b4a"
+  ],
+  "kultur": [
+   "Kunst, Musik & Medien",
+   "#b0479c"
+  ],
+  "politik": [
+   "Staat, Recht & Gesellschaft",
+   "#2f4a8a"
+  ],
+  "engagement": [
+   "Ehrenamt & Hilfe",
+   "#3aa37a"
+  ],
+  "handeln": [
+   "Handeln & Geschehen",
+   "#7d5bbf"
+  ],
+  "zahlen": [
+   "Zahlen & Mengen",
+   "#b07a1a"
+  ],
+  "zeit": [
+   "Zeit & Abfolge",
+   "#5f7d95"
+  ],
+  "woerter": [
+   "Kleine Wörter & Verbindungen",
+   "#8892a6"
+  ],
+  "bewertung": [
+   "Bewertung & Qualität",
+   "#a0527a"
+  ],
+  "rm1": [
+   "Den Text vorstellen",
+   "#0d5c63"
+  ],
+  "rm2": [
+   "Die eigene Meinung sagen",
+   "#1f4fbf"
+  ],
+  "rm3": [
+   "Argumente nennen",
+   "#a0527a"
+  ],
+  "rm4": [
+   "Auf den Partner reagieren",
+   "#b25400"
+  ],
+  "rm5": [
+   "Beispiele und Erfahrungen",
+   "#2e7d4f"
+  ],
+  "rm6": [
+   "Abschluss",
+   "#6a55d8"
+  ],
+  "rm7": [
+   "Einleitung",
+   "#8a5a00"
+  ],
+  "rm8": [
+   "Problem beschreiben",
+   "#0d5c63"
+  ],
+  "rm9": [
+   "Gefühle ausdrücken",
+   "#1f4fbf"
+  ],
+  "rm10": [
+   "Forderung / Lösung verlangen",
+   "#a0527a"
+  ],
+  "rm11": [
+   "Schluss",
+   "#b25400"
+  ],
+  "rm12": [
+   "Wichtige Sätze für den Beschwerdebrief",
+   "#2e7d4f"
+  ],
+  "rm13": [
+   "Zustimmung ausdrücken",
+   "#6a55d8"
+  ],
+  "rm14": [
+   "Gedanken und Meinung ausdrücken",
+   "#8a5a00"
+  ],
+  "rm15": [
+   "Widersprechen / Ablehnung ausdrücken",
+   "#0d5c63"
+  ],
+  "rm16": [
+   "Nach der Meinung fragen",
+   "#1f4fbf"
+  ],
+  "rm17": [
+   "Einen Vorschlag machen",
+   "#a0527a"
+  ],
+  "rm18": [
+   "Zweifel ausdrücken",
+   "#b25400"
+  ],
+  "rm19": [
+   "Sich einigen",
+   "#2e7d4f"
+  ],
+  "jb1": [
+   "Stellensuche & Bewerbung",
+   "#6a55d8"
+  ],
+  "jb2": [
+   "Lebenslauf & Qualifikationen",
+   "#8a5a00"
+  ],
+  "jb3": [
+   "Nomen-Verb-Verbindungen",
+   "#0d5c63"
+  ],
+  "jb4": [
+   "Im Gespräch",
+   "#1f4fbf"
+  ],
+  "jb5": [
+   "Soft Skills & Eigenschaften",
+   "#a0527a"
+  ],
+  "jb6": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb7": [
+   "Vertrag & Gehalt",
+   "#2e7d4f"
+  ],
+  "jb8": [
+   "Arbeitszeit & Urlaub",
+   "#6a55d8"
+  ],
+  "jb9": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb10": [
+   "Firma & Team",
+   "#0d5c63"
+  ],
+  "jb11": [
+   "Zusammenarbeit",
+   "#1f4fbf"
+  ],
+  "jb12": [
+   "Stress & Arbeitsbelastung",
+   "#a0527a"
+  ],
+  "jb13": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb14": [
+   "Das Meeting",
+   "#2e7d4f"
+  ],
+  "jb15": [
+   "Diskutieren & Entscheiden",
+   "#6a55d8"
+  ],
+  "jb16": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb17": [
+   "Projektarbeit",
+   "#0d5c63"
+  ],
+  "jb18": [
+   "Termine & Deadlines",
+   "#1f4fbf"
+  ],
+  "jb19": [
+   "Markt & Wirtschaft",
+   "#a0527a"
+  ],
+  "jb20": [
+   "Nomen-Verb-Verbindungen",
+   "#b25400"
+  ],
+  "jb21": [
+   "E-Mail & Telefon",
+   "#2e7d4f"
+  ],
+  "jb22": [
+   "Präsentation",
+   "#6a55d8"
+  ],
+  "jb23": [
+   "Nomen-Verb-Verbindungen",
+   "#8a5a00"
+  ],
+  "jb24": [
+   "Systeme & Zugang",
+   "#0d5c63"
+  ],
+  "jb25": [
+   "Störungen & Support",
+   "#1f4fbf"
+  ],
+  "jb26": [
+   "Nomen-Verb-Verbindungen",
+   "#a0527a"
+  ],
+  "jb27": [
+   "Daten & Datenmodell",
+   "#b25400"
+  ],
+  "jb28": [
+   "Berichte & Dashboards",
+   "#2e7d4f"
+  ],
+  "jb29": [
+   "Power Automate & Automatisierung",
+   "#6a55d8"
+  ],
+  "jb30": [
+   "Sich vorstellen",
+   "#8a5a00"
+  ],
+  "jb31": [
+   "Motivation",
+   "#0d5c63"
+  ],
+  "jb32": [
+   "Stärken & Schwächen",
+   "#1f4fbf"
+  ],
+  "jb33": [
+   "Fragen an den Arbeitgeber",
+   "#a0527a"
+  ],
+  "jb34": [
+   "Gehalt & Abschluss",
+   "#b25400"
+  ],
+  "jb35": [
+   "Meeting eröffnen",
+   "#2e7d4f"
+  ],
+  "jb36": [
+   "Meinung äußern & vorschlagen",
+   "#6a55d8"
+  ],
+  "jb37": [
+   "Zustimmen & widersprechen",
+   "#8a5a00"
+  ],
+  "jb38": [
+   "Unterbrechen & nachfragen",
+   "#0d5c63"
+  ],
+  "jb39": [
+   "Feedback geben",
+   "#1f4fbf"
+  ],
+  "jb40": [
+   "Projektstand (Daily, Status-Meeting)",
+   "#a0527a"
+  ],
+  "jb41": [
+   "Zusammenfassen & abschließen",
+   "#b25400"
+  ],
+  "jb42": [
+   "Online-Meeting",
+   "#2e7d4f"
+  ],
+  "jb43": [
+   "E-Mail",
+   "#6a55d8"
+  ],
+  "jb44": [
+   "Telefon",
+   "#8a5a00"
+  ],
+  "jb45": [
+   "Präsentation",
+   "#0d5c63"
+  ],
+  "jb46": [
+   "Small Talk",
+   "#1f4fbf"
+  ],
+  "jb47": [
+   "Diagramme beschreiben",
+   "#a0527a"
+  ],
+  "jb48": [
+   "Datenquelle & Aktualisierung erklären",
+   "#b25400"
+  ],
+  "jb49": [
+   "Automatisierung erklären",
+   "#2e7d4f"
+  ],
+  "jb50": [
+   "Im Vorstellungsgespräch",
+   "#6a55d8"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+[
+ [
+  "<title>Deutsch B2 · Ahsan Tanveer</title>",
+  "<title>Deutsch C1 · Ahsan Tanveer</title>"
+ ],
+ [
+  "Deutsch B2: Wortschatz &amp; Grammatik</h1>",
+  "Deutsch C1: Wortschatz</h1>"
+ ],
+ [
+  "<p class=\"lede\">Nach Themen · mit Beispielsätzen und Aussprache</p>",
+  "<p class=\"lede\">Themen aus meinem Heft und Wörter aus den Lesetexten · mit Beispielsätzen und Aussprache</p>"
+ ],
+ [
+  "Erstellt für den B2-Kurs",
+  "Erstellt für den C1-Kurs"
+ ],
+ [
+  "\"Wörter · 52 Themen\",\"\"]",
+  "\"Wörter · 15 Kategorien\",\"\"]"
+ ],
+ [
+  "].filter(x => x[0]!==\"G\" || GR.length);",
+  "].filter(x => x[0]===\"W\" || x[2]);"
+ ],
+ [
+  "Grammatik B2",
+  "Grammatik C1"
+ ],
+ [
+  "if(d.pt && LEX[key]) return `<span class=\"si\"><button class=\"vlink\" data-v=\"${esc(key)}\" aria-expanded=\"false\">${esc(x)}</button></span>`;",
+  "if(LEX[key] || LEX[\"adj:\"+key]) return `<span class=\"si\"><button class=\"vlink\" data-v=\"${esc(LEX[key] ? key : \"adj:\"+key)}\" aria-expanded=\"false\">${esc(x)}</button></span>`;"
+ ],
+ [
+  "<span class=\"art die\">die</span> ${esc(d.pl)}",
+  "<span class=\"art die\">die</span> ${esc(d.pl.replace(/[A-Za-zÄÖÜäöüß]{9,}/g, w => HY[w] || w))}"
+ ],
+ [
+  "\"wb-b2cat\"",
+  "\"wb-c1cat\""
+ ],
+ [
+  "\"wb-b2cat\"",
+  "\"wb-c1cat\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-c1adj\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-c1adj\""
+ ],
+ [
+  "\"wb-b2adj\"",
+  "\"wb-c1adj\""
+ ]
+]

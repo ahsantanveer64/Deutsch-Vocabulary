@@ -1,0 +1,37 @@
+# Working on this repo (read first)
+
+Ahsan Tanveer's German learning site (B1, B2, C1). Live: https://ahsantanveer.vercel.app/
+Read `README.md` for the folder layout and the column meanings, and `docs/decisions.md` before changing any meaning, form or synonym.
+
+## Workflow
+
+1. Change content only in `data/<BOOK>/` (mostly `words.csv`). Change design only in `site/`. Never edit `B1/`, `B2/`, `C1/`, `index.html` or `search.json` by hand: they are build output.
+2. `python3 build/build.py` then `python3 build/check.py` (must show 0 errors; read the warnings).
+3. Look at the result in a browser (desktop and phone width) for anything visual.
+4. Add a line to `CHANGELOG.md`. If Ahsan settled a meaning or rule, add it to `docs/decisions.md`.
+5. Commit, but **push only when Ahsan says "push"**. After pushing, check the Vercel status:
+   `gh api repos/ahsantanveer64/Deutsch-Vocabulary/commits/<sha>/statuses --jq '.[0].state'` until `success`.
+
+## Ahsan's rules
+
+- **No em-dashes anywhere** (content, examples, notes, design, commit messages, replies). Use commas, colons or "to".
+- **Light backgrounds** only.
+- **Never remove anything that comes from his notebook.** Keep the notebook's order and structure. If a notebook entry is wrong, keep it and fix it with a `correction` note (red "korrigiert"), showing what the notebook said.
+- **English meanings:** follow the teacher's English (written in blue in the notebook). Meanings must be correct in context; do not narrow a meaning to one situation (for example, erreichen is not only "to reach by phone").
+- **Examples:** always own sentences, never copied from Klett, Netzwerk or any book. Where natural, set them in IT / corporate / job-interview contexts.
+- **Synonyms:** two-way. If A lists B and B is a row in the same book, B must list A. More than two synonyms is fine when they exist in the data. Synonyms that are only similar get a note on the difference.
+- **Nouns** with article and plural; **verbs** with Präsens (er-form), Präteritum, Perfekt with hat/ist; reflexive and fixed prepositions marked.
+- Accuracy first: "there should be no mistake". When unsure about a form or meaning, check and say so.
+- Bookmark stars are dark blue and stored per book (`wb-stars-B1`, `-B2`, `-C1`).
+- Home page: the footer "Total" counts every word once across all books (no Synonyme/Präpositionen copies). The build computes it.
+
+## Adding things
+
+- **New words:** add rows in notebook order with the next `order` value (decimals like `12.5` are fine for inserts), `group` = `nb`.
+- **New category:** add the code to `CH`, its name to `TNAME` and `TSHORT`, and to a group in `BERS` (and `CAT2B`) in `book.json`.
+- **New book (e.g. C2):** create `data/C2/` like `data/C1/`, add `"C2": "B2"` (or a new design) to `BOOKS` in `build/build.py`, an overrides file if the texts differ, a card in `site/home.html`, and the level to the search loop in `site/home.html`.
+- **Pop-up card for a new word:** add it to `lexicon.json` (verbs: `"word": [Präteritum, Perfekt, reflexive, noun, english]`; other words: `"adj:word": ["", "", "", "", english, example]`).
+
+## Sources
+
+Notebook scans are in `sources/notebooks/`. The C1 notebook transcription is in `sources/C1/transcription/` (one file per page range, `#` lines mark topic and Lesen headings).

@@ -1,0 +1,40 @@
+# Decisions and corrections
+
+Settled choices, so they are not undone later. Newest at the top of each section.
+
+## Site and workflow
+
+- 2026-11-20: Content lives in `data/` tables; pages are built from it. The repo must be enough to rebuild the site without any outside service.
+- 2026-11-20: C1 has two groups: "Mein Themenheft" (topics the teacher gave) and "Lesen" (words from the reading texts). The "Some NVV" page is its own category (Nomen-Verb-Verbindungen); the "Imp Adj" page is "Wichtige Adjektive". Lesen categories are named after the text they come from (the notebook only says "Lesen").
+- 2026-11-12: Favicon is the German flag without a letter.
+- 2026-11-01: Bookmark star dark blue (was gold). Total counter in the middle of the footer row, next to the copyright.
+- 2026-11-03: B2 Nomen-Verb-Verbindungen: no Nomen column (it was empty).
+- 2026-11-07: Under each verb, small lines link the matching Nomen-Verb-Verbindungen and adjectives that exist in the data.
+- 2026-11-08: Synonyms are linked in both directions, no limit of two.
+
+## Meanings and forms (B1, B2)
+
+- aufgeregt sein = to be nervous, to be keyed up (with children: excited). For positive excitement German usually says begeistert sein.
+- erreichen = to reach (a person, a place, a goal), not only by telephone.
+- aufsteigen is the verb for der Aufstieg (career: to be promoted, to move up). It is not a synonym of die Gehaltserhöhung.
+- das Erfordernis is neuter.
+- Anforderung synonyms: Voraussetzung, Erfordernis, Forderung, Bedarf, Bedingung (Bedarf included on Ahsan's request).
+- zusagen ~ akzeptieren, annehmen. beifügen, beilegen, anhängen are linked as synonyms (attach / enclose).
+- einen Blick werfen = to take a quick look.
+- Zugang vs Zugriff kept together in B2 Beruf: Zugang = access (to a system, room; account, credentials); Zugriff = access to data (read / write rights).
+- Erlaubnis, Genehmigung, Zustimmung kept next to Berechtigung in B2 Beruf.
+- die Rücksprache ~ die Beratung (consultation before deciding).
+- brauchen = to need / to take (time), in B1 Kapitel 1 & 2.
+- die Lüge has the verb line lügen, anlügen.
+
+## C1 notebook corrections (shown on the site as "korrigiert")
+
+- das Schönheitsbewusstsein: notebook wrote "die"; correct article is das.
+- die Zweckentfremdung: notebook "misuse for another person"; means use for another purpose (for example a flat used as a holiday rental).
+- einspeisen / eingespeist: notebook "einspeichern / to dissolve"; correct is einspeisen = to feed in (electricity into the grid).
+- entlasten: notebook had no meaning; added "to relieve, to ease the burden".
+- die Förderung: notebook "to promote" (that is the verb fördern); the noun = promotion, funding.
+- die Aufmerksamkeit: notebook "ability to learn"; means attention.
+- die Reaktionsfähigkeit herabsetzen: notebook "reduce performance"; more exact: to reduce the ability to react.
+- der Medienwandel was written twice in a row (no. 43 and 44); kept once with a note.
+- Words that appear in several topics (die Kostenübernahme, gewährleisten, anspruchsvoll, unterhaltsam, ermöglichen and others) stay in every topic and are counted once.

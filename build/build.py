@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Build the website from the data tables.
+
+    python3 build/build.py           rebuild B1/, B2/, C1/, index.html and search.json
+    python3 build/build.py --check   rebuild in memory only and fail if the committed pages are out of date
+
+Inputs:  data/<BOOK>/words.csv, book.json, grammar.json, lexicon.json, hyphenation.json
+         site/B1.html, site/B2.html (page designs), site/C1-overrides.json, site/home.html
+Outputs: <BOOK>/index.html, index.html, search.json
+Only the Python standard library is needed.
+"""
+import csv, json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+P = lambda *a: os.path.join(ROOT, *a)
+
+BOOKS = {"B1": "B1", "B2": "B2", "C1": "B2"}  # book -> page design in site/
+
+# CSV column header -> key used inside the page code. Order = column order in the tables.
+COLUMNS = [
+    ("category", "c"), ("german", "g"), ("english", "en"),
+    ("praesens", "pr"), ("praeteritum", "pt"), ("perfekt", "pp"),
+    ("noun", "n"), ("plural", "pl"), ("example", "ex"), ("example_2", "ex2"),
+    ("synonyms", "sy"), ("verb_link", "nv"), ("nvv_link", "nvl"), ("adj_link", "adl"),
+    ("preposition", "px"), ("reflexive", "rf"), ("case", "cs"), ("case_note", "cn"),
+    ("note", "ds"), ("correction", "fx"), ("question_pronoun", "q"), ("prep_no", "no"),
+    ("antonym", "an"), ("antonym_english", "ae"),
+    ("participle", "pz"), ("participle_type", "pzt"), ("participle_english", "pze"),
+    ("everyday_word", "al"), ("who", "who"),
+    ("group", "t"), ("order", "o"), ("theme", "th"), ("redemittel_theme", "rt"),
+    ("origin_category", "oc"), ("synonym_group", "sg"),
+    ("copy", "cp"), ("keep", "kp"), ("class_first", "cf"), ("added_synonym", "xt"),
+    ("source", "src"), ("hp", "hp"), ("old_category", "old_c"),
+]
+H2K = dict(COLUMNS)
+K2H = {k: h for h, k in COLUMNS}
+INT_KEYS = {"sg", "no", "hp", "kp", "cf", "cp"}
+NUM_KEYS = {"o"}
+BOOL_KEYS = {"xt"}
+
+
+# ---------- reading and writing the tables ----------
+def read_words(book):
+    rows = []
+    with open(P("data", book, "words.csv"), encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            d = {}
+            for h, v in r.items():
+                if v is None or v == "":
+                    continue
+                k = H2K.get(h, h)
+                if k in INT_KEYS:
+                    v = int(v)
+                elif k in NUM_KEYS:
+                    v = int(v) if re.fullmatch(r"-?\d+", v) else float(v)
+                elif k in BOOL_KEYS:
+                    v = v.strip().lower() in ("1", "true", "yes", "ja")
+                d[k] = v
+            rows.append(d)
+    return rows
+
+
+def write_words(book, rows):
+    keys = [k for _, k in COLUMNS]
+    extra = sorted({k for d in rows for k in d} - set(keys))
+    used = [k for k in keys + extra if any(k in d for d in rows) or k in ("c", "g", "en", "ex")]
+    with open(P("data", book, "words.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow([K2H.get(k, k) for k in used])
+        for d in rows:
+            out = []
+            for k in used:
+                v = d.get(k, "")
+                if isinstance(v, bool):
+                    v = 1 if v else ""
+                out.append(v)
+            w.writerow(out)
+
+
+def jload(*a):
+    with open(P(*a), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def J(x):
+    return json.dumps(x, ensure_ascii=False)
+
+
+# ---------- building one book ----------
+def book_page(book):
+    design = BOOKS[book]
+    h = open(P("site", design + ".html"), encoding="utf-8").read()
+    cfg = jload("data", book, "book.json")
+    gram = jload("data", book, "grammar.json")
+    vals = dict(cfg)
+    vals["DATA"] = read_words(book)
+    vals["GR"] = gram.get("topics", [])
+    vals["GCATS"] = gram.get("categories", [])
+    vals["LEX"] = jload("data", book, "lexicon.json")
+    vals["HY"] = jload("data", book, "hyphenation.json")
+    if book == "C1":
+        for old, new in jload("site", "C1-overrides.json"):
+            assert old in h, "C1 override not found in design: " + old[:70]
+            h = h.replace(old, new, 1)
+
+    def fill(m):
+        name = m.group(1)
+        if name not in vals:
+            sys.exit("%s: no value for {{%s}}" % (book, name))
+        return J(vals[name])
+    return re.sub(r"\{\{([A-Z0-9_]+)\}\}", fill, h), vals
+
+
+# ---------- home page, search and total ----------
+def label(book, c, tname):
+    if c == "S":
+        return "Synonyme"
+    if c == "P":
+        return "Präpositionen"
+    if book == "B1":
+        return "Kapitel 1 & 2" if c == "1-2" else "Kapitel " + c
+    return tname.get(c, c)
+
+
+def site_files(vals):
+    search, words = [], set()
+    for book in BOOKS:
+        v = vals[book]
+        for d in v["DATA"]:
+            search.append([book, d["g"].replace("​", ""), d["en"], label(book, d["c"], v.get("TNAME", {})), d.get("px", "")])
+            if d["c"] not in ("S", "P", "AX") and not d.get("cp"):
+                words.add(d["g"].replace("​", "").strip().lower())
+        for g in v["GR"]:
+            search.append([book, g["t"], "Grammatik-Thema", "Grammatik", ""])
+    total = f"{len(words):,}".replace(",", ".")
+
+    c1 = vals["C1"]
+    uniq = [d for d in c1["DATA"] if not d.get("cp")]
+    grp = {b: cs for b, _, cs in c1["BERS"]}
+    tok = {
+        "TOTAL": total,
+        "C1_THEMENHEFT": sum(1 for d in uniq if d["c"] in grp["NB"] and d["c"] != "NV"),
+        "C1_THEMEN": len([c for c in grp["NB"] if c != "NV"]),
+        "C1_LESEN": sum(1 for d in uniq if d["c"] in grp["LES"]),
+        "C1_LESETEXTE": len([c for c in grp["LES"] if c != "IA"]),
+        "C1_NVV": sum(1 for d in uniq if d["c"] == "NV"),
+    }
+    home = open(P("site", "home.html"), encoding="utf-8").read()
+    home = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: str(tok[m.group(1)]), home)
+    # keep the deploy time that stamp.js wrote last, so a rebuild does not show a fake time
+    try:
+        old = open(P("index.html"), encoding="utf-8").read()
+        m = re.search(r"Zuletzt aktualisiert: [^<]*? Uhr", old)
+        if m:
+            home = re.sub(r"Zuletzt aktualisiert: [^<]*? Uhr", m.group(0), home)
+    except FileNotFoundError:
+        pass
+    return home, json.dumps(search, ensure_ascii=False, separators=(",", ":")), tok
+
+
+def build_all():
+    out, vals = {}, {}
+    for book in BOOKS:
+        out[book + "/index.html"], vals[book] = book_page(book)
+    home, search, tok = site_files(vals)
+    out["index.html"], out["search.json"] = home, search
+    return out, tok
+
+
+def main():
+    out, tok = build_all()
+    if "--check" in sys.argv:
+        stale = [f for f, s in out.items() if not os.path.exists(P(f)) or
+                 (f != "index.html" and open(P(f), encoding="utf-8").read() != s)]
+        if stale:
+            sys.exit("Out of date, run python3 build/build.py: " + ", ".join(stale))
+        print("Pages are up to date.")
+        return
+    for f, s in out.items():
+        os.makedirs(os.path.dirname(P(f)) or ROOT, exist_ok=True)
+        with open(P(f), "w", encoding="utf-8") as fh:
+            fh.write(s)
+    print("Built B1, B2, C1, index.html, search.json | Total", tok["TOTAL"])
+
+
+if __name__ == "__main__":
+    main()
