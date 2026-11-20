@@ -267,7 +267,12 @@ def families(books):
                                 if k:
                                     hits.append(item(ob, rows[ob][k]))
                             it += hits or [["", w, "", query(w)]]
-                        oth.append([m, dedup(it, 6)])
+                        seen_w, one = set(), []  # each synonym once (first book that has it), at most 3
+                        for x in it:
+                            if norm(x[1]) not in seen_w:
+                                seen_w.add(norm(x[1]))
+                                one.append(x)
+                        oth.append([m, one[:3]])
             for k, v in (("xb", fam), ("xo", oth)):
                 if v:
                     d[k] = v

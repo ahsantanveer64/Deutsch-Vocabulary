@@ -79,7 +79,7 @@ The build adds a "Familie" line under a word when the same word or one of its sy
 
 ## Words with several meanings
 
-`data/meanings.csv` lists words that have more than one meaning, one line per meaning with its synonyms (for example vermitteln: to convey / to mediate / to arrange). Every row of such a word, in any book, then shows the meanings it does not cover in its "Auch" line. Add a line there whenever a word has another meaning that should be visible when revising.
+`data/meanings.csv` lists words that have more than one meaning, one line per meaning with its synonyms (for example vermitteln: to convey / to mediate / to arrange). Every row of such a word, in any book, then shows the meanings it does not cover in its "Auch" line. Add a line there whenever a word has another meaning that should be visible when revising. Keep at most 3 synonyms per meaning, the most common ones, taken from the three books first and otherwise from Duden.
 
 ## Numbers on the home page
 
