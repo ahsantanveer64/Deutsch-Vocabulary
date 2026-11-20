@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-20
+- B1 sidebar: heading "Kapitel" with the chapter numbers only (1 & 2, 3 … 12). The sidebar uses TSHORT (short names) from book.json.
 - Sidebar fits its text (max 270 px); long category names break with a hyphen instead of overlapping the count.
 - Toggle "My Notebook / Sort by Topics" back in B1 chapters (My Notebook first); also shown in B2 categories where every word has a topic.
 - B1 uses the shared design: chapters in the left sidebar (dropdown on phone), synonym pop-ups for nouns and adjectives. Same words and counts as before.
