@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- data/meanings.csv: words with several meanings (vermitteln, annehmen, raten, aufheben, umgehen, abstimmen, einstellen, schätzen) list each meaning with its synonyms; every row of such a word shows the other meanings in its "Auch" line (C1 vermitteln = to convey: Auch to mediate: schlichten; to arrange: beschaffen, besorgen). B2 umgehen (to deal with) and B1 zurückgehen (to go down) no longer carry synonyms of their other meaning.
 - GitHub Action: edits to data/, site/ or build/ (also made on GitHub in the browser) are rebuilt, checked and published automatically.
 - C1 second accuracy pass: two example sentences rewritten (mediale Darstellung, Wohnberechtigung), Prävention and Bevölkerung without plural, two more notebook corrections marked "korrigiert" (Energieeffizienz, sich einen Vorteil verschaffen).
 - Same word with the same meaning twice in one category is kept once (B1 Kapitel 7 geheim; C1 Fernsehen macht dumm: anspruchsvoll, unterhaltsam); the second example is kept as example 2. check.py now stops on this.

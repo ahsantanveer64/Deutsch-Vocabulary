@@ -169,6 +169,13 @@ def families(books):
             for o in G:
                 if o is not d and norm(o["g"]) != norm(d["g"]):
                     edges.setdefault(norm(d["g"]), {}).setdefault(norm(o["g"]), []).append(d)
+    senses = {}  # data/meanings.csv: word -> [(meaning, [synonyms])]
+    mf = P("data", "meanings.csv")
+    if os.path.exists(mf):
+        with open(mf, encoding="utf-8-sig", newline="") as fh:
+            for r in list(_csv.reader(fh))[1:]:
+                if len(r) >= 3 and r[0].strip():
+                    senses.setdefault(norm(r[0]), []).append((r[1].strip(), [x.strip() for x in r[2].split(",") if x.strip()]))
     order = list(books)
 
     def item(ob, o):
@@ -244,6 +251,23 @@ def families(books):
                 return res[:n]
             fam = dedup(fam, 10)
             oth = [[l, dedup(xs, 6)] for l, xs in other.items() if l and xs][:4]
+            if a in senses:  # word with several meanings listed in data/meanings.csv: use that list
+                own_s = [m for m, syn in senses[a] if en_words(m) & mine or ({norm(x) for x in syn} & (gmine | own))]
+                if own_s:
+                    others = [(m, syn) for m, syn in senses[a] if m not in own_s]
+                    bad = {norm(x) for _, syn in others for x in syn}
+                    fam = [x for x in fam if norm(x[1]) not in bad]
+                    oth = []
+                    for m, syn in others:
+                        it = []
+                        for w in syn:
+                            hits = []
+                            for ob in order:  # "ausgehen von" also finds the row "ausgehen (von + Dativ)"
+                                k = norm(w) if norm(w) in rows[ob] else next((r for r in rows[ob] if norm(w).startswith(r + " ") and len(r) > 3), None)
+                                if k:
+                                    hits.append(item(ob, rows[ob][k]))
+                            it += hits or [["", w, "", query(w)]]
+                        oth.append([m, dedup(it, 6)])
             for k, v in (("xb", fam), ("xo", oth)):
                 if v:
                     d[k] = v

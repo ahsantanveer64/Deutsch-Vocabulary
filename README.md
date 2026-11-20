@@ -77,6 +77,10 @@ Editing directly on GitHub is enough: the GitHub Action in `.github/workflows/bu
 
 The build adds a "Familie" line under a word when the same word or one of its synonyms is also in another book (for example C1 die Datensicherheit: B2 die Datensicherheit, B2 die Informationssicherheit). Clicking opens that book with the word searched. It is calculated from the synonym columns of all three books, so nothing extra has to be typed. A synonym from another book appears in "Familie" when that book uses the word in the same meaning (shared English word). Synonyms that belong to another meaning of the word appear in a second line, "Auch", grouped by that meaning (for example annehmen = to accept: Auch, to assume: ausgehen von). Both lines are built automatically.
 
+## Words with several meanings
+
+`data/meanings.csv` lists words that have more than one meaning, one line per meaning with its synonyms (for example vermitteln: to convey / to mediate / to arrange). Every row of such a word, in any book, then shows the meanings it does not cover in its "Auch" line. Add a line there whenever a word has another meaning that should be visible when revising.
+
 ## Numbers on the home page
 
 All tile numbers and the Total are calculated by the build from the data, with the same rules the book pages use for their tab counts. Never type them by hand.
