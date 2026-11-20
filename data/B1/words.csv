@@ -904,7 +904,7 @@ S,einverstanden sein (mit),to agree with / to be OK with,er ist einverstanden,wa
 S,einer Meinung sein (mit),to be of the same opinion,er ist einer Meinung,war einer Meinung,ist einer Meinung gewesen,,,Ich bin mit dir einer Meinung.,,,,,mit + Dat,,,,,,,,,,,,,8,1
 S,absagen,to cancel / to call off,er sagt ab,sagte ab,hat abgesagt,die Absage,,Ich muss den Termin leider absagen.,stornieren,,,,,,A,,,,,,,,,,,9,
 S,streichen,to cancel / to cut / to cross out,er streicht,strich,hat gestrichen,,,Der Flug nach Rom wurde gestrichen.,schmieren,,,,,,A,,,,,,,,,,,9,
-S,stornieren,"to cancel (a booking, an order)",er storniert,stornierte,hat storniert,die Stornierung,,Ich möchte meine Hotelbuchung stornieren.,absagen,,,,,,A,,,,,,,,,,,9,1
+S,stornieren,"to cancel (a booking, an order)",er storniert,stornierte,hat storniert,die Stornierung,,Ich möchte meine Hotelbuchung stornieren.,absagen,,,,,,A,,"Nicht verwechseln mit stören / die Störung (= fault, disruption, z. B. ""Störungen am Aufzug?"").",,,,,,,,,9,1
 S,essen,to eat (people),er isst,aß,hat gegessen,das Essen,,Wir essen um sieben Uhr zu Abend.,sich ernähren,,,essbar,,,A,,,,,,,,,,,10,
 S,fressen,to eat (animals),er frisst,fraß,hat gefressen,das Fressen,,Die Katze frisst gerade.,,,,,,,A,,,,,,,,,,,10,
 S,sich beeilen,to hurry,er beeilt sich,beeilte sich,hat sich beeilt,die Eile,,"Beeil dich, der Bus kommt!",schnell machen,,,,,Akk,,,,,,,,,,,,11,

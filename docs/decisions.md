@@ -25,6 +25,8 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Meanings and forms (B1, B2)
 
+- stornieren = to cancel (a booking, an order). Different word from stören / die Störung (fault, disruption): the lift sticker "Störungen am Aufzug?" means "Problems with the lift?", not cancelling.
+
 - aufgeregt sein = to be nervous, to be keyed up (with children: excited). For positive excitement German usually says begeistert sein.
 - erreichen = to reach (a person, a place, a goal), not only by telephone.
 - aufsteigen is the verb for der Aufstieg (career: to be promoted, to move up). It is not a synonym of die Gehaltserhöhung.

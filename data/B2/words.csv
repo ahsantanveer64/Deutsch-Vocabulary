@@ -713,7 +713,7 @@ BE,die Enttäuschung,disappointment,,,,"die Enttäuschung, -en",Enttäuschungen,
 BE,entschädigen,to compensate (for),er entschädigt,entschädigte,hat entschädigt,"die Entschädigung, -en",,Die Airline hat uns für die Verspätung entschädigt.,,,,,,für + Akk,,,,,,,,,,,nb,883,,,,,,,,U,130,BE
 BE,die Entschädigung,compensation,,,,"die Entschädigung, -en",Entschädigungen,Wir fordern eine Entschädigung für den Flugausfall.,,,,,,,,,,,,,,,,,nb,884,,,,,,,,U,130,BE
 BE,die Stornierung,cancellation,,,,"die Stornierung, -en",Stornierungen,Eine Stornierung ist bis 24 Stunden vorher kostenlos.,,,,,,,,,,,,,,,,,nb,885,,,,,,,,U,130,BE
-BE,stornieren,to cancel (a booking),er storniert,stornierte,hat storniert,"die Stornierung, -en",,Ich musste die Reise leider stornieren.,,"absagen, annullieren",,,,,,,,,,,,,,,nb,886,,,,,,,,U,130,BE
+BE,stornieren,"to cancel (a booking, an order)",er storniert,stornierte,hat storniert,"die Stornierung, -en",,Ich musste die Reise leider stornieren.,,"absagen, annullieren",,,,,,,"Nicht verwechseln mit stören / die Störung (= fault, disruption, z. B. ""Störungen am Aufzug?"").",,,,,,,,nb,886,,,,,,,,U,130,BE
 BE,inakzeptables Verhalten,unacceptable behaviour,,,,das Verhalten,,Inakzeptables Verhalten wird nicht toleriert.,,,,,,,,,,,,,,,,,nb,887,,,,,,,,U,130,BE
 BE,enttäuschend,disappointing,,,,,,Das Essen im Hotel war enttäuschend.,,,,,,,,,,,,,,,,,nb,888,,,,,,,,U,130,BE
 BE,die Nachlässigkeit,"negligence, carelessness",,,,"die Nachlässigkeit, -en",Nachlässigkeiten,Der Unfall passierte aus Nachlässigkeit.,,,,,,,,,,,,,,,,,nb,889,,,,,,,,U,131,BE
@@ -4718,7 +4718,7 @@ S,inakzeptabel,unacceptable,,,,,,Ihr Verhalten ist völlig inakzeptabel.,,unakze
 S,der Kundenservice,customer service,,,,der Kundenservice,,Der Kundenservice ist rund um die Uhr erreichbar.,,der Kundendienst,,,,,,,,,,,,,,,,,,,EK,16,,,,U,129,BE
 S,der Kundendienst,"customer service, after-sales service",,,,der Kundendienst,,Der Kundendienst kommt morgen und repariert die Waschmaschine.,,der Kundenservice,,,,,,,,,,,,,,,,,,,EK,16,,,,U,129,BE
 S,die Stornierung,cancellation,,,,"die Stornierung, -en",Stornierungen,Eine Stornierung ist bis 24 Stunden vorher kostenlos.,,,,,,,,,,,,,,,,,,,,,EK,17,,,,U,130,BE
-S,stornieren,to cancel (a booking),er storniert,stornierte,hat storniert,"die Stornierung, -en",,Ich musste die Reise leider stornieren.,,absagen,,,,,,,,,,,,,,,,,,,EK,17,,,,U,130,BE
+S,stornieren,"to cancel (a booking, an order)",er storniert,stornierte,hat storniert,"die Stornierung, -en",,Ich musste die Reise leider stornieren.,,absagen,,,,,,,"Nicht verwechseln mit stören / die Störung (= fault, disruption, z. B. ""Störungen am Aufzug?"").",,,,,,,,,,,,EK,17,,,,U,130,BE
 S,unverzüglich,"immediately, without delay",,,,,,Bitte informieren Sie uns unverzüglich.,,"sofort, umgehend",,,,,,,,,,,,,,,,,,,EK,18,,,,U,131,BE
 S,sofort,immediately,,,,,,Bitte kommen Sie sofort!,,"unverzüglich, umgehend",,,,,,,,,,,,,,,,,,,EK,18,,,,U,131,BE
 S,die Inklusion,inclusion,,,,die Inklusion,,"Inklusion bedeutet, dass alle Kinder gemeinsam lernen.",,,,,,,,,,,,,,,,,,,,,BL,19,,,,U,134,BI

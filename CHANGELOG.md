@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- stornieren (B1, B2): note added, not to be confused with stören / die Störung (fault). Ahsan saw "Störungen am Aufzug?" on a lift sticker.
 - meanings.csv: at most 3 of the most common synonyms per meaning, taken from the three books first, otherwise from Duden; each synonym shown once. vermitteln now has 4 meanings: to convey (weitergeben, zum Ausdruck bringen, kommunizieren), to impart / to teach (beibringen, lehren, jmdm etw nahebringen), to mediate (schlichten, versöhnen, klären), to arrange / to find (verschaffen, beschaffen, besorgen).
 - data/meanings.csv: words with several meanings (vermitteln, annehmen, raten, aufheben, umgehen, abstimmen, einstellen, schätzen) list each meaning with its synonyms; every row of such a word shows the other meanings in its "Auch" line (C1 vermitteln = to convey: Auch to mediate: schlichten; to arrange: beschaffen, besorgen). B2 umgehen (to deal with) and B1 zurückgehen (to go down) no longer carry synonyms of their other meaning.
 - GitHub Action: edits to data/, site/ or build/ (also made on GitHub in the browser) are rebuilt, checked and published automatically.
