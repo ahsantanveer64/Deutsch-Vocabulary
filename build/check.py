@@ -75,7 +75,16 @@ for b, R in allrows.items():
             if s and N2(s) != N2(d["g"]):
                 pairs.setdefault((N2(d["g"]), N2(s)), b)
 for b, R in allrows.items():
-    have = {N2(d["g"]): {N2(x) for x in (d.get("sy") or "").split(", ")} for d in R}
+    have = {}
+    for d in R:
+        have.setdefault(N2(d["g"]), set()).update(N2(x) for x in (d.get("sy") or "").split(", "))
+    sgm = {}
+    for d in R:
+        if d.get("c") == "S" and "sg" in d and "NOT" not in d.get("en", ""):
+            sgm.setdefault(d["sg"], set()).add(N2(d["g"]))
+    for m in sgm.values():
+        for x in m:
+            have[x] |= m
     skip = set()
     for fn in ("one_way_synonyms.csv", "not_linked.csv"):
         f = B.P("data", b, fn)

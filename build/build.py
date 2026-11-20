@@ -155,6 +155,20 @@ def families(books):
                 edges.setdefault(a, {}).setdefault(s, []).append(d)
                 if s in rows[b]:  # reverse direction; context = the row that made the link
                     edges.setdefault(s, {}).setdefault(a, []).append(d if (a, s) in oneway else rows[b][s])
+    groups = {}  # (book, group no) -> rows of one Synonyme group (same meaning)
+    for b, R in books.items():
+        sg = jload("data", b, "book.json").get("SG", [])
+        for d in R:
+            if d.get("c") == "S" and "sg" in d:
+                st = sg[d["sg"]]["st"] if d["sg"] < len(sg) else "ok"
+                # "fix" groups are corrections (opposites, not synonyms); rows marked NOT are not synonyms either
+                if st != "fix" and "NOT" not in d.get("en", ""):
+                    groups.setdefault((b, d["sg"]), []).append(d)
+    for (b, _), G in groups.items():
+        for d in G:
+            for o in G:
+                if o is not d and norm(o["g"]) != norm(d["g"]):
+                    edges.setdefault(norm(d["g"]), {}).setdefault(norm(o["g"]), []).append(d)
     order = list(books)
 
     def item(ob, o):
@@ -168,6 +182,10 @@ def families(books):
         for d in R:
             a, mine = norm(d["g"]), en_words(d["en"])
             own = {norm(x) for x in (d.get("sy") or "").split(", ")}
+            mates = groups.get((b, d.get("sg")), []) if d.get("c") == "S" else []
+            for o in mates:  # a Synonyme group fixes the meaning: raten (to advise) + empfehlen (to recommend)
+                mine |= en_words(o["en"])
+                own.add(norm(o["g"]))
             fam, other = [], {}
             for ob in order:  # the same word in the other books
                 if ob != b and a in rows[ob]:
@@ -178,9 +196,7 @@ def families(books):
                         other.setdefault(label(o["en"]), []).append(item(ob, o))
             for s, ctx in sorted(edges.get(a, {}).items(), key=lambda kv: kv[0]):
                 same = [x for x in ctx if en_words(x["en"]) & mine]
-                if same:
-                    if s in rows[b]:
-                        continue  # same book: already in the Syn line
+                if same:  # same meaning: show it from the other books (the own book has it in Syn / its group)
                     fam += [item(ob, rows[ob][s]) for ob in order if ob != b and s in rows[ob]]
                 elif s not in own:  # synonym for another meaning of this word
                     lab = label(ctx[0]["en"])

@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- Families also use the Synonyme groups (same meaning, without correction groups and words marked NOT). B1 raten (to advise) now shows beraten, empfehlen; raten (to guess) shows the advise family under "Auch", and the other way round.
 - New "Auch" line: synonyms for a word's other meanings, grouped by meaning, from all three books (for example B1 annehmen = to accept shows "to assume: ausgehen von"). B1 50, B2 101, C1 13 words.
 
 ## 2026-11-20
