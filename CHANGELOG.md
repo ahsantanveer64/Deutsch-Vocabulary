@@ -4,7 +4,7 @@ One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-20
 - Home page: every tile number (B1, B2, C1) is now calculated from the data with the same rules the book pages use (B2 Wortschatz corrected from 2667 to 2666).
-- Synonyms two-way: 204 one-way pairs reviewed (B1 68, B2 205 links before). Genuine synonyms now link back (334 rows updated); 71 pairs stay one-way on purpose, listed with the reason in data/B1 and data/B2 one_way_synonyms.csv. The check now stops on any new one-way link.
+- Synonyms two-way: 273 one-way links reviewed one by one (B1 68, B2 205). 204 genuine pairs now link back (334 rows updated, including copies in other tabs); 68 stay one-way on purpose, listed with the reason in data/B1 and data/B2 one_way_synonyms.csv. The check now stops on any new one-way link.
 - Left pane width adjustable in B1, B2 and C1: drag the line next to it, double-click to reset; remembered per book in the browser.
 - B1 sidebar: heading "Kapitel" with the chapter numbers only (1 & 2, 3 … 12). The sidebar uses TSHORT (short names) from book.json.
 - Sidebar fits its text (max 270 px); long category names break with a hyphen instead of overlapping the count.
