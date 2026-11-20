@@ -4,6 +4,9 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-21: Same word with the same meaning twice in one chapter or category: keep it once (Ahsan).
+- 2026-11-21: Families compare German words (synonyms, Synonyme group, word family) to decide the meaning; English is only a fallback (Ahsan).
+- 2026-11-21: C1 corrections checked: das Schönheitsbewusstsein (das Bewusstsein is neuter), Zweckentfremdung = use of housing for another purpose, einspeisen = feed electricity into the grid, die Förderung = promotion / funding, die Aufmerksamkeit = attention; added: Energieeffizienz (noun: energy efficiency), sich einen Vorteil verschaffen (to gain an advantage).
 - 2026-11-21: A word with several meanings shows the synonyms of all its meanings: same meaning in Syn and Familie, other meanings in the "Auch" line, labelled with the meaning (Ahsan wants to see both when revising).
 - 2026-11-20: Synonyms form one family across all three books: a pair linked in one book is linked in every book that has both words, and each word shows its family from the other books ("Familie" line).
 - 2026-11-20: Home page numbers are always calculated from the data, never typed.

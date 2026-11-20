@@ -42,8 +42,8 @@ for book in B.BOOKS:
         if d.get("pl") and not re.match(r"^(der|die|das)( / (der|die|das))? ", d["g"].replace("​", "")):
             warns.append(f"{where}: plural given but no article")
         key = (d.get("c"), d.get("g"), d.get("en"))
-        if key in seen and not d.get("cp"):
-            warns.append(f"{where}: same word twice in one category (line {seen[key]})")
+        if key in seen:
+            errors.append(f"{where}: same word with the same meaning twice in one category (line {seen[key]}); keep it once")
         seen.setdefault(key, i)
         byg.setdefault(d.get("g", "").replace("​", ""), d)
     # 3. synonyms must go both ways, except pairs listed in one_way_synonyms.csv (with the reason)

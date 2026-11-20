@@ -71,7 +71,7 @@ Empty cell = not set. A few B2 rows start with an invisible zero-width space in 
    ```
 3. Commit everything (data and built pages) and push. Vercel publishes within about a minute.
 
-If you edit on GitHub without running the build, the data is saved but the website only changes after the next build.
+Editing directly on GitHub is enough: the GitHub Action in `.github/workflows/build.yml` rebuilds the pages, runs the checks and commits the result, then Vercel publishes it (about 2 minutes in total). If the check finds an error, the Action stops (red cross under the repo's "Actions" tab) and the website keeps the last good version until the data is fixed.
 
 ## Word families across books
 

@@ -3,6 +3,10 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- GitHub Action: edits to data/, site/ or build/ (also made on GitHub in the browser) are rebuilt, checked and published automatically.
+- C1 second accuracy pass: two example sentences rewritten (mediale Darstellung, Wohnberechtigung), Prävention and Bevölkerung without plural, two more notebook corrections marked "korrigiert" (Energieeffizienz, sich einen Vorteil verschaffen).
+- Same word with the same meaning twice in one category is kept once (B1 Kapitel 7 geheim; C1 Fernsehen macht dumm: anspruchsvoll, unterhaltsam); the second example is kept as example 2. check.py now stops on this.
+- Families decide the meaning by German words first (synonyms, Synonyme group, noun / verb of the word); English only when a row has no German words to compare.
 - Families also use the Synonyme groups (same meaning, without correction groups and words marked NOT). B1 raten (to advise) now shows beraten, empfehlen; raten (to guess) shows the advise family under "Auch", and the other way round.
 - New "Auch" line: synonyms for a word's other meanings, grouped by meaning, from all three books (for example B1 annehmen = to accept shows "to assume: ausgehen von"). B1 50, B2 101, C1 13 words.
 

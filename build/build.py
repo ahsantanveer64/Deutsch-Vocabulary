@@ -174,9 +174,29 @@ def families(books):
     def item(ob, o):
         return [ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])]
 
-    def label(en):
+    def label(en, mine=None):
         en = re.sub(r"\s*\([^)]*\)", "", en or "").strip()
+        if mine and ";" in en:  # several meanings: name the one that differs from this row
+            parts = [p for p in en.split(";") if not (en_words(p) & mine)]
+            if parts:
+                en = parts[0]
         return ", ".join(p.strip() for p in re.split(r"[,;/]", en)[:2] if p.strip())
+
+    def german(row, book):
+        """German words that pin down this row's meaning: its synonyms, its Synonyme group, its noun / verb (word family)."""
+        G = {norm(x) for x in (row.get("sy") or "").split(", ") if x}
+        G |= {norm(x) for x in (row.get("nv") or "").split(", ") if x}
+        if row.get("n"):
+            G.add(norm(row["n"].split(",")[0]))
+        if row.get("c") == "S":
+            G |= {norm(o["g"]) for o in groups.get((book, row.get("sg")), [])}
+        G.discard(norm(row["g"]))
+        return G
+
+    ctx_book = {}
+    for b, R in books.items():
+        for d in R:
+            ctx_book[id(d)] = b
 
     for b, R in books.items():
         for d in R:
@@ -186,20 +206,32 @@ def families(books):
             for o in mates:  # a Synonyme group fixes the meaning: raten (to advise) + empfehlen (to recommend)
                 mine |= en_words(o["en"])
                 own.add(norm(o["g"]))
+            gmine = german(d, b)
+
+            def same_meaning(x, s):
+                """German first: same meaning if the word, or the words around it, are shared.
+                English only as a fallback, because many rows have no German synonyms to compare."""
+                gx0 = german(x, ctx_book.get(id(x), b))
+                gx = gx0 | {norm(x["g"])}
+                if s in gmine or (gmine & (gx - {a, s})):
+                    return True
+                if gmine and (gx0 - {a, s}):
+                    return False  # both rows have German words and none is shared: another meaning
+                return bool(en_words(x["en"]) & mine)
             fam, other = [], {}
             for ob in order:  # the same word in the other books
                 if ob != b and a in rows[ob]:
                     o = rows[ob][a]
-                    if en_words(o["en"]) & mine or not mine:
+                    if (german(o, ob) & gmine) or en_words(o["en"]) & mine or not mine:
                         fam.append(item(ob, o))
                     else:
                         other.setdefault(label(o["en"]), []).append(item(ob, o))
             for s, ctx in sorted(edges.get(a, {}).items(), key=lambda kv: kv[0]):
-                same = [x for x in ctx if en_words(x["en"]) & mine]
+                same = [x for x in ctx if same_meaning(x, s)]
                 if same:  # same meaning: show it from the other books (the own book has it in Syn / its group)
                     fam += [item(ob, rows[ob][s]) for ob in order if ob != b and s in rows[ob]]
                 elif s not in own:  # synonym for another meaning of this word
-                    lab = label(ctx[0]["en"])
+                    lab = label(ctx[0]["en"], mine)
                     other.setdefault(lab, []).extend(item(ob, rows[ob][s]) for ob in order if s in rows[ob])
 
             def dedup(xs, n):

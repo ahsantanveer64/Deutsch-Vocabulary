@@ -1,0 +1,44 @@
+# Rebuilds the website whenever the data or the design changes (also for edits made directly on GitHub).
+# 1. runs build/build.py, 2. runs build/check.py (stops on errors), 3. commits the rebuilt pages.
+# Vercel then publishes the new commit as usual.
+name: Build site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "site/**"
+      - "build/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build pages
+        run: python3 build/build.py
+      - name: Check
+        run: python3 build/check.py
+      - name: Commit rebuilt pages
+        run: |
+          if git diff --quiet -- B1 B2 C1 index.html search.json; then
+            echo "Pages already up to date."
+            exit 0
+          fi
+          git config user.name "site-build"
+          git config user.email "site-build@users.noreply.github.com"
+          git add B1 B2 C1 index.html search.json
+          git commit -m "Rebuild pages from data"
+          git push

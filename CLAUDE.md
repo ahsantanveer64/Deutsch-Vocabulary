@@ -12,6 +12,8 @@ Read `README.md` for the folder layout and the column meanings, and `docs/decisi
 5. Commit, but **push only when Ahsan says "push"**. After pushing, check the Vercel status:
    `gh api repos/ahsantanveer64/Deutsch-Vocabulary/commits/<sha>/statuses --jq '.[0].state'` until `success`.
 
+A GitHub Action (`.github/workflows/build.yml`) also rebuilds and checks on every push that touches `data/`, `site/` or `build/`, so edits Ahsan makes on GitHub go live by themselves. Still build and check locally before committing.
+
 ## Ahsan's rules
 
 - **No em-dashes anywhere** (content, examples, notes, design, commit messages, replies). Use commas, colons or "to".
