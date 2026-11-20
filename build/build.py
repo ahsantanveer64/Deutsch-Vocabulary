@@ -87,13 +87,13 @@ def J(x):
 
 
 # ---------- building one book ----------
-def book_page(book):
+def book_page(book, rows=None):
     design = BOOKS[book]
     h = open(P("site", design + ".html"), encoding="utf-8").read()
     cfg = jload("data", book, "book.json")
     gram = jload("data", book, "grammar.json")
     vals = dict(cfg)
-    vals["DATA"] = read_words(book)
+    vals["DATA"] = rows if rows is not None else read_words(book)
     vals["GR"] = gram.get("topics", [])
     vals["GCATS"] = gram.get("categories", [])
     vals["LEX"] = jload("data", book, "lexicon.json")
@@ -110,6 +110,76 @@ def book_page(book):
             sys.exit("%s: no value for {{%s}}" % (book, name))
         return J(vals[name])
     return re.sub(r"\{\{([A-Z0-9_]+)\}\}", fill, h), vals
+
+
+# ---------- word families across books ----------
+STOP = set("to the a an and or of in on for with by at as be sth sb someone something oneself one's ugs formal from about up out off into over".split())
+
+
+def norm(x):
+    return re.sub(r"\s+", " ", re.sub(r"\s*\([^)]*\)", "", x.replace("\u200b", ""))).strip().lower()
+
+
+def en_words(en):
+    return {w for w in re.findall(r"[a-z]{3,}", (en or "").lower()) if w not in STOP}
+
+
+def query(g):
+    g = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", g.replace("\u200b", ""))
+    return re.sub(r"^(der|die|das|sich) ", "", g).split(" / ")[0].strip()
+
+
+def families(books):
+    """For every word: the same word and its synonyms in the OTHER books ("Familie" line on the page).
+    A synonym from another book is shown only if that book's row has the same meaning (shared English word),
+    so a link made for another sense (annehmen = to assume vs to accept) does not leak in."""
+    import csv as _csv
+    rows = {b: {} for b in books}
+    for b, R in books.items():
+        for d in R:
+            rows[b].setdefault(norm(d["g"]), d)
+    oneway = set()
+    for b in books:
+        f = P("data", b, "one_way_synonyms.csv")
+        if os.path.exists(f):
+            with open(f, encoding="utf-8-sig", newline="") as fh:
+                oneway |= {(norm(r[0]), norm(r[1])) for r in list(_csv.reader(fh))[1:] if len(r) >= 2}
+    edges = {}  # a -> {s: [source rows of a]}
+    for b, R in books.items():
+        for d in R:
+            a = norm(d["g"])
+            for s in (d.get("sy") or "").split(", "):
+                s = norm(s)
+                if not s or s == a:
+                    continue
+                edges.setdefault(a, {}).setdefault(s, []).append(d)
+                if (a, s) not in oneway and s in rows[b]:
+                    edges.setdefault(s, {}).setdefault(a, []).append(rows[b][s])
+    order = list(books)
+    for b, R in books.items():
+        for d in R:
+            a, mine = norm(d["g"]), en_words(d["en"])
+            out = []
+            for ob in order:
+                if ob != b and a in rows[ob]:
+                    o = rows[ob][a]
+                    out.append([ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])])
+            for s, srcs in sorted(edges.get(a, {}).items(), key=lambda kv: kv[0]):
+                if s in rows[b] or not any(en_words(x["en"]) & mine for x in srcs):
+                    continue
+                for ob in order:
+                    if ob != b and s in rows[ob]:
+                        o = rows[ob][s]
+                        out.append([ob, o["g"].replace("\u200b", ""), o["en"], query(o["g"])])
+            seen, res = set(), []
+            for x in out:
+                if (x[0], norm(x[1])) not in seen:
+                    seen.add((x[0], norm(x[1])))
+                    res.append(x)
+            if res:
+                d["xb"] = res[:10]
+            elif "xb" in d:
+                del d["xb"]
 
 
 # ---------- home page, search and total ----------
@@ -187,8 +257,10 @@ def site_files(vals):
 
 def build_all():
     out, vals = {}, {}
+    books = {b: read_words(b) for b in BOOKS}
+    families(books)
     for book in BOOKS:
-        out[book + "/index.html"], vals[book] = book_page(book)
+        out[book + "/index.html"], vals[book] = book_page(book, books[book])
     home, search, tok = site_files(vals)
     out["index.html"], out["search.json"] = home, search
     return out, tok

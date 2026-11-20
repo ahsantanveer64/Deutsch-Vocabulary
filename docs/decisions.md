@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-20: Synonyms form one family across all three books: a pair linked in one book is linked in every book that has both words, and each word shows its family from the other books ("Familie" line).
 - 2026-11-20: Home page numbers are always calculated from the data, never typed.
 - 2026-11-20: Synonyms two-way everywhere. Exceptions only when the target row has a different meaning or the words are related but not equal; they are listed in one_way_synonyms.csv. Example: scheinbar lists anscheinend, but not the other way (standard German: scheinbar = only seemingly).
 - 2026-11-20: Keep the toggle "My Notebook / Sort by Topics" (notebook order is the default). It appears in every category where all words have a topic (`theme` column).

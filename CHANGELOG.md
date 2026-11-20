@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-20
+- Word families across B1, B2 and C1: new "Familie" line under a word shows the same word and its synonyms in the other books, with a link (B1 438, B2 795, C1 196 words). Synonym pairs known in one book are now also linked inside the other books that have both words (384 rows; 15 pairs not linked because the meaning differs, see not_linked.csv).
 - B1 sidebar: back to "Kapitel 1 & 2", "Kapitel 3" … on every line.
 - Home page: every tile number (B1, B2, C1) is now calculated from the data with the same rules the book pages use (B2 Wortschatz corrected from 2667 to 2666).
 - Synonyms two-way: 273 one-way links reviewed one by one (B1 68, B2 205). 203 genuine pairs now link back (333 rows updated, including copies in other tabs); 70 stay one-way on purpose, listed with the reason in data/B1 and data/B2 one_way_synonyms.csv. The check now stops on any new one-way link.

@@ -64,7 +64,31 @@ for book in B.BOOKS:
             if o is not None and ns != k and (k, ns) not in ok and k not in {N(x) for x in (o.get("sy") or "").split(", ")}:
                 errors.append(f"{book}: synonym only one way: {d['g']} lists {s}, but {s} does not list it (add it back, or add the pair to one_way_synonyms.csv with a reason)")
 
-# 4. committed pages match the data
+# 4. a pair linked in one book should also be linked in every other book that has both words
+import csv as _csv
+N2 = lambda x: re.sub(r"\s+", " ", re.sub(r"\s*\([^)]*\)", "", x.replace("\u200b", ""))).strip().lower()
+allrows = {b: B.read_words(b) for b in B.BOOKS}
+pairs = {}
+for b, R in allrows.items():
+    for d in R:
+        for s in (d.get("sy") or "").split(", "):
+            if s and N2(s) != N2(d["g"]):
+                pairs.setdefault((N2(d["g"]), N2(s)), b)
+for b, R in allrows.items():
+    have = {N2(d["g"]): {N2(x) for x in (d.get("sy") or "").split(", ")} for d in R}
+    skip = set()
+    for fn in ("one_way_synonyms.csv", "not_linked.csv"):
+        f = B.P("data", b, fn)
+        if os.path.exists(f):
+            with open(f, encoding="utf-8-sig", newline="") as fh:
+                for r in list(_csv.reader(fh))[1:]:
+                    if len(r) >= 2:
+                        skip |= {(N2(r[0]), N2(r[1])), (N2(r[1]), N2(r[0]))} if fn == "not_linked.csv" else {(N2(r[1]), N2(r[0]))}
+    for (a, s), src in pairs.items():
+        if src != b and a in have and s in have and s not in have[a] and (a, s) not in skip:
+            warns.append(f"{b}: {a} and {s} are synonyms in {src} but not linked here (link them, or list them in data/{b}/not_linked.csv with a reason)")
+
+# 5. committed pages match the data
 r = subprocess.run([sys.executable, B.P("build", "build.py"), "--check"], capture_output=True, text=True)
 if r.returncode:
     errors.append((r.stdout + r.stderr).strip())

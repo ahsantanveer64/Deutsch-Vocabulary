@@ -29,6 +29,7 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 | `grammar.json` | Grammar topics (rule, tables, examples, exercises). Empty for C1 so far. |
 | `lexicon.json` | Lookup for the pop-up cards (verb forms, meaning, example) when a linked word is clicked. |
 | `hyphenation.json` | Where long words may break on small screens. |
+| `not_linked.csv` | Pairs that another book links as synonyms but that stay unlinked in this book because this book's row has a different meaning, with the reason. |
 | `one_way_synonyms.csv` | Synonym links that stay one-way on purpose (related but not equal, or the other row means something else), each with the reason. Every other link must go both ways. |
 
 ### Columns in words.csv
@@ -71,6 +72,10 @@ Empty cell = not set. A few B2 rows start with an invisible zero-width space in 
 3. Commit everything (data and built pages) and push. Vercel publishes within about a minute.
 
 If you edit on GitHub without running the build, the data is saved but the website only changes after the next build.
+
+## Word families across books
+
+The build adds a "Familie" line under a word when the same word or one of its synonyms is also in another book (for example C1 die Datensicherheit: B2 die Datensicherheit, B2 die Informationssicherheit). Clicking opens that book with the word searched. It is calculated from the synonym columns of all three books, so nothing extra has to be typed. A synonym from another book is shown only when that book uses the word in the same meaning (shared English word).
 
 ## Numbers on the home page
 
