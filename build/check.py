@@ -46,15 +46,23 @@ for book in B.BOOKS:
             warns.append(f"{where}: same word twice in one category (line {seen[key]})")
         seen.setdefault(key, i)
         byg.setdefault(d.get("g", "").replace("​", ""), d)
-    # 3. one-way synonym links inside the book (informational)
-    oneway = 0
-    for g, d in byg.items():
+    # 3. synonyms must go both ways, except pairs listed in one_way_synonyms.csv (with the reason)
+    N = lambda x: re.sub(r"\s+", " ", re.sub(r"\s*\([^)]*\)", "", x.replace("\u200b", ""))).strip().lower()
+    ok = set()
+    ow = B.P("data", book, "one_way_synonyms.csv")
+    if os.path.exists(ow):
+        import csv
+        with open(ow, encoding="utf-8-sig", newline="") as f:
+            ok = {(N(r[0]), N(r[1])) for r in list(csv.reader(f))[1:] if len(r) >= 2}
+    byn = {}
+    for d in rows:
+        byn.setdefault(N(d.get("g", "")), d)
+    for k, d in byn.items():
         for s in (d.get("sy") or "").split(", "):
-            o = byg.get(s)
-            if o and g not in (o.get("sy") or "").split(", "):
-                oneway += 1
-    if oneway:
-        warns.append(f"{book}: {oneway} synonym links only go one way (add the word back in the other row if they should be linked)")
+            ns = N(s)
+            o = byn.get(ns)
+            if o is not None and ns != k and (k, ns) not in ok and k not in {N(x) for x in (o.get("sy") or "").split(", ")}:
+                errors.append(f"{book}: synonym only one way: {d['g']} lists {s}, but {s} does not list it (add it back, or add the pair to one_way_synonyms.csv with a reason)")
 
 # 4. committed pages match the data
 r = subprocess.run([sys.executable, B.P("build", "build.py"), "--check"], capture_output=True, text=True)

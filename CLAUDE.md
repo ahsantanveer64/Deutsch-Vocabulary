@@ -19,7 +19,7 @@ Read `README.md` for the folder layout and the column meanings, and `docs/decisi
 - **Never remove anything that comes from his notebook.** Keep the notebook's order and structure. If a notebook entry is wrong, keep it and fix it with a `correction` note (red "korrigiert"), showing what the notebook said.
 - **English meanings:** follow the teacher's English (written in blue in the notebook). Meanings must be correct in context; do not narrow a meaning to one situation (for example, erreichen is not only "to reach by phone").
 - **Examples:** always own sentences, never copied from Klett, Netzwerk or any book. Where natural, set them in IT / corporate / job-interview contexts.
-- **Synonyms:** two-way. If A lists B and B is a row in the same book, B must list A. More than two synonyms is fine when they exist in the data. Synonyms that are only similar get a note on the difference.
+- **Synonyms:** two-way. If A lists B and B is a row in the same book, B must list A. More than two synonyms is fine when they exist in the data. A link may stay one-way only if the pair is listed in `data/<BOOK>/one_way_synonyms.csv` with the reason (for example: the other row means something else); `check.py` fails on any other one-way link. Synonyms that are only similar get a note on the difference.
 - **Nouns** with article and plural; **verbs** with Präsens (er-form), Präteritum, Perfekt with hat/ist; reflexive and fixed prepositions marked.
 - Accuracy first: "there should be no mistake". When unsure about a form or meaning, check and say so.
 - Bookmark stars are dark blue and stored per book (`wb-stars-B1`, `-B2`, `-C1`).

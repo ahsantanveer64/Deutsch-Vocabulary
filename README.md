@@ -29,6 +29,7 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 | `grammar.json` | Grammar topics (rule, tables, examples, exercises). Empty for C1 so far. |
 | `lexicon.json` | Lookup for the pop-up cards (verb forms, meaning, example) when a linked word is clicked. |
 | `hyphenation.json` | Where long words may break on small screens. |
+| `one_way_synonyms.csv` | Synonym links that stay one-way on purpose (related but not equal, or the other row means something else), each with the reason. Every other link must go both ways. |
 
 ### Columns in words.csv
 
@@ -70,6 +71,10 @@ Empty cell = not set. A few B2 rows start with an invisible zero-width space in 
 3. Commit everything (data and built pages) and push. Vercel publishes within about a minute.
 
 If you edit on GitHub without running the build, the data is saved but the website only changes after the next build.
+
+## Numbers on the home page
+
+All tile numbers and the Total are calculated by the build from the data, with the same rules the book pages use for their tab counts. Never type them by hand.
 
 ## Rebuild anywhere
 

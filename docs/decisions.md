@@ -4,6 +4,8 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-20: Home page numbers are always calculated from the data, never typed.
+- 2026-11-20: Synonyms two-way everywhere. Exceptions only when the target row has a different meaning or the words are related but not equal; they are listed in one_way_synonyms.csv. Example: scheinbar lists anscheinend, but not the other way (standard German: scheinbar = only seemingly).
 - 2026-11-20: Keep the toggle "My Notebook / Sort by Topics" (notebook order is the default). It appears in every category where all words have a topic (`theme` column).
 - 2026-11-20: One page design for B1, B2 and C1 (site/B2.html). B1 chapters moved into the left sidebar like the B2 and C1 topics. Ahsan will review; undo with git revert if he does not like it.
 - 2026-11-20: Content lives in `data/` tables; pages are built from it. The repo must be enough to rebuild the site without any outside service.

@@ -123,6 +123,28 @@ def label(book, c, tname):
     return tname.get(c, c)
 
 
+def page_counts(v):
+    """The same numbers the book page shows on its tabs (same rules as the page code in site/B2.html)."""
+    D = [dict(d) for d in v["DATA"]]
+    vb = {d["n"].split(",")[0].strip() for d in D if d.get("pt") and d.get("n") and d["c"] not in ("S", "P", "A")}
+    for d in D:  # a noun already shown in a verb's Nomen column gets no row of its own
+        if d["c"] not in ("S", "P", "A") and not d.get("pt") and not d.get("kp") and re.match(r"^(der|die|das) ", d["g"]) \
+                and re.sub(r"\s*\(.*?\)", "", d["g"]).strip() in vb:
+            d["c"] = "_" + d["c"]
+    base = [d for d in D if d["c"] not in ("S", "P") and not d["c"].startswith("_")]
+    rj = lambda c: re.fullmatch(r"[RJ]\d+", c)
+    return {
+        "W": sum(1 for d in base if not d.get("cp") and not rj(d["c"])),
+        "S": sum(1 for d in D if d["c"] == "S"),
+        "P": sum(1 for d in D if d["c"] == "P"),
+        "RM": sum(1 for d in base if re.fullmatch(r"R\d", d["c"])),
+        "BJ": sum(1 for d in base if re.fullmatch(r"J\d+", d["c"])),
+        "G": sum(1 for g in v["GR"] if not g.get("cs")),
+        "SG": len(v.get("SG", [])),
+        "base": base,
+    }
+
+
 def site_files(vals):
     search, words = [], set()
     for book in BOOKS:
@@ -135,17 +157,21 @@ def site_files(vals):
             search.append([book, g["t"], "Grammatik-Thema", "Grammatik", ""])
     total = f"{len(words):,}".replace(",", ".")
 
-    c1 = vals["C1"]
-    uniq = [d for d in c1["DATA"] if not d.get("cp")]
-    grp = {b: cs for b, _, cs in c1["BERS"]}
-    tok = {
-        "TOTAL": total,
-        "C1_THEMENHEFT": sum(1 for d in uniq if d["c"] in grp["NB"] and d["c"] != "NV"),
-        "C1_THEMEN": len([c for c in grp["NB"] if c != "NV"]),
-        "C1_LESEN": sum(1 for d in uniq if d["c"] in grp["LES"]),
-        "C1_LESETEXTE": len([c for c in grp["LES"] if c != "IA"]),
-        "C1_NVV": sum(1 for d in uniq if d["c"] == "NV"),
-    }
+    tok = {"TOTAL": total}
+    for book in BOOKS:
+        pc = page_counts(vals[book])
+        for k in ("W", "S", "P", "RM", "BJ", "G", "SG"):
+            tok[f"{book}_{k}"] = pc[k]
+        grp = {b: cs for b, _, cs in vals[book].get("BERS", [])}
+        for b, cs in grp.items():
+            tok[f"{book}_N_{b}"] = len(cs)
+        if book == "C1":
+            uniq = [d for d in pc["base"] if not d.get("cp")]
+            tok["C1_THEMENHEFT"] = sum(1 for d in uniq if d["c"] in grp["NB"] and d["c"] != "NV")
+            tok["C1_THEMEN"] = len([c for c in grp["NB"] if c != "NV"])
+            tok["C1_LESEN"] = sum(1 for d in uniq if d["c"] in grp["LES"])
+            tok["C1_LESETEXTE"] = len([c for c in grp["LES"] if c != "IA"])
+            tok["C1_NVV"] = sum(1 for d in uniq if d["c"] == "NV")
     home = open(P("site", "home.html"), encoding="utf-8").read()
     home = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: str(tok[m.group(1)]), home)
     # keep the deploy time that stamp.js wrote last, so a rebuild does not show a fake time
