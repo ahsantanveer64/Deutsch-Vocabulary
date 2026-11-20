@@ -4,6 +4,8 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-21: Words that look similar but mean something else (stornieren / stören) get their own row directly below the notebook word, with a "Verwechslungsgefahr" note. The notebook order is not changed (Ahsan).
+
 - 2026-11-21: Each meaning in meanings.csv shows at most the 3 most common synonyms; first from the three books, otherwise checked online (Duden). beibringen = to teach (Ahsan), so it belongs to vermitteln "to impart knowledge, to teach", not to "to convey".
 - 2026-11-21: vermitteln also means to mediate (Ahsan). Multi-meaning words are listed in data/meanings.csv so every row shows the other meanings.
 - 2026-11-21: Same word with the same meaning twice in one chapter or category: keep it once (Ahsan).

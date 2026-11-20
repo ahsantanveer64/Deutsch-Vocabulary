@@ -667,7 +667,7 @@ BE,fehlerhaft,"faulty, defective",,,,,,"Das Gerät war fehlerhaft, deshalb habe 
 BE,der Schaden,damage,,,,"der Schaden, ¨",Schäden,Der Sturm hat großen Schaden angerichtet.,,,schaden,,,,,,,,,,,,,,nb,827,,,,,,,,U,129,BE
 BE,beschädigt,damaged,,,,,,Das Paket kam beschädigt an.,,,,,,,,,,,,,,,,,nb,828,,,,,,,,U,129,BE
 BE,unbrauchbar,unusable,,,,,,Nach dem Sturz war das Handy unbrauchbar.,,,,,,,,,,,,,,,,,nb,829,,,,,,,,U,129,BE
-BE,die Störung,"disruption, malfunction",,,,"die Störung, -en",Störungen,Wegen einer technischen Störung fällt der Zug aus.,,,stören,,,,,,,,,,,,,,nb,830,,,,,,,,U,129,BE
+BE,die Störung,"disruption, malfunction",,,,"die Störung, -en",Störungen,Wegen einer technischen Störung fällt der Zug aus.,,,stören,,,,,,,,,,,,,,nb,830,,,,,,1,,U,129,BE
 BE,die Verspätung,delay,,,,"die Verspätung, -en",Verspätungen,Der Flug hatte drei Stunden Verspätung.,,,sich verspäten,,,,,,,,,,,,,,nb,831,,,,,,,,U,129,BE
 BE,verspätet,"delayed, late",,,,,,Die Lieferung kam verspätet.,,,,,,,,,,,,,,,,,nb,832,,,,,,,,U,129,BE
 BE,die Lieferverzögerung,delivery delay,,,,"die Lieferverzögerung, -en",Lieferverzögerungen,Wir entschuldigen uns für die Lieferverzögerung.,,,verzögern,,,,,,,,,,,,,,nb,833,,,,,,,,U,129,BE
@@ -714,6 +714,7 @@ BE,entschädigen,to compensate (for),er entschädigt,entschädigte,hat entschäd
 BE,die Entschädigung,compensation,,,,"die Entschädigung, -en",Entschädigungen,Wir fordern eine Entschädigung für den Flugausfall.,,,,,,,,,,,,,,,,,nb,884,,,,,,,,U,130,BE
 BE,die Stornierung,cancellation,,,,"die Stornierung, -en",Stornierungen,Eine Stornierung ist bis 24 Stunden vorher kostenlos.,,,,,,,,,,,,,,,,,nb,885,,,,,,,,U,130,BE
 BE,stornieren,"to cancel (a booking, an order)",er storniert,stornierte,hat storniert,"die Stornierung, -en",,Ich musste die Reise leider stornieren.,,"absagen, annullieren",,,,,,,"Nicht verwechseln mit stören / die Störung (= fault, disruption, z. B. ""Störungen am Aufzug?"").",,,,,,,,nb,886,,,,,,,,U,130,BE
+BE,stören,"to disturb, to bother; to interfere with (a device, a process)",er stört,störte,hat gestört,"die Störung, -en",,"Bitte nicht stören, ich bin gerade in einem Kundentermin.",Störungen am Aufzug? Bitte wenden Sie sich direkt an die Hausverwaltung.,"belästigen, unterbrechen, jmdm auf die Nerven gehen, beeinträchtigen, missfallen",,,,,,A,"Verwechslungsgefahr: sieht ähnlich aus wie stornieren (to cancel). Nomen: die Störung = fault, disruption.",,,,,,,,nb,886.5,,,,,,1,,U,130,BE
 BE,inakzeptables Verhalten,unacceptable behaviour,,,,das Verhalten,,Inakzeptables Verhalten wird nicht toleriert.,,,,,,,,,,,,,,,,,nb,887,,,,,,,,U,130,BE
 BE,enttäuschend,disappointing,,,,,,Das Essen im Hotel war enttäuschend.,,,,,,,,,,,,,,,,,nb,888,,,,,,,,U,130,BE
 BE,die Nachlässigkeit,"negligence, carelessness",,,,"die Nachlässigkeit, -en",Nachlässigkeiten,Der Unfall passierte aus Nachlässigkeit.,,,,,,,,,,,,,,,,,nb,889,,,,,,,,U,131,BE
@@ -3542,7 +3543,7 @@ J8,die Informationssicherheit,information security,,,,die Informationssicherheit
 J8,die Datensicherheit,data security,,,,die Datensicherheit,,Regelmäßige Updates erhöhen die Datensicherheit.,,"die Informationssicherheit, der Datenschutz",,,,,,,,,,,,,,,jb24,3814,,jb24,,,,,,U,0,J8
 J8,die Computersicherheit,computer security,,,,die Computersicherheit,,Der Chaos Computer Club setzt sich für Computersicherheit ein.,,,,,,,,,,,,,,,,,jb24,3815,,jb24,,,,,,U,0,J8
 J8,die Netzwerkverbindung,network connection,,,,"die Netzwerkverbindung, -en",Netzwerkverbindungen,Bitte prüfen Sie Ihre Netzwerkverbindung.,,,verbinden,,,,,,,,,,,,,,jb24,3816,,jb24,,,,,,U,0,J8
-J8,die Störung,"fault, outage",,,,"die Störung, -en",Störungen,Wegen einer Störung ist das E-Mail-System nicht erreichbar.,,,stören,,,,,,,,,,,,,,jb25,3817,,jb25,,,,,,U,0,J8
+J8,die Störung,"fault, outage",,,,"die Störung, -en",Störungen,Wegen einer Störung ist das E-Mail-System nicht erreichbar.,,,stören,,,,,,,,,,,,,,jb25,3817,,jb25,,,,1,,U,0,J8
 J8,der Ausfall,"failure, outage",,,,"der Ausfall, ¨-e",Ausfälle,Der Ausfall des Servers hat zwei Stunden gedauert.,,,,,,,,,,,,,,,,,jb25,3818,,jb25,,,,,,U,0,J8
 J8,der Fehler,"error, bug",,,,"der Fehler, -",Fehler,Beim Test ist ein Fehler aufgetreten.,,,,,,,,,,,,,,,,,jb25,3819,,jb25,,,,,,U,0,J8
 J8,die Fehlermeldung,error message,,,,"die Fehlermeldung, -en",Fehlermeldungen,Beim Start erscheint immer dieselbe Fehlermeldung.,,,melden,,,,,,,,,,,,,,jb25,3820,,jb25,,,,,,U,0,J8
