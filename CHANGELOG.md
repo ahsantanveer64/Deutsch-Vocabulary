@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- scheinen (B2 Unregelmäßige Verben, C1 Streit schlichten): Wortfamilie with erscheinen and bescheinigen (in B2 erscheinen is already in the list, so it is named under the button); Adj line scheinbar, anscheinend; C1 row got the noun der Schein.
 - Home page: on screens 1300 px and wider the three books stand side by side (B1, B2, C1 in one row); smaller screens unchanged.
 - The "Verb" badge after the er/sie/es line is gone (the conjugation already shows it is a verb).
 - Wortfamilie looks like a tree: when open, a line runs from the root verb down to each family verb (├ / └), the family rows have a light tint of the colour theme and are indented, and the prefix is coloured (**an**binden, **ein**binden) so the root verb stands out. On the phone the family cards are indented under the root verb.
