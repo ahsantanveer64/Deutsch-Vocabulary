@@ -429,7 +429,7 @@ thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:botto
 #asel{display:none;width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;color:var(--text);margin-bottom:12px}
 @media (max-width:820px){#asel{display:block}}
 #sheet.adjv tr > :nth-child(2),#sheet.adjv tr > :nth-child(3),#sheet.adjv tr > :nth-child(5){display:none!important}.adjen,.adjds{display:none}#sheet.adjv .adjen{display:block;margin-top:4px;font-size:13px;color:var(--sub)}#sheet.adjv .adjds{display:block;margin-top:4px}.antw{font-size:16px;font-weight:600;letter-spacing:-.005em;color:rgb(20,26,38);margin-right:6px}.ante{display:block;margin-top:4px;font-size:13px;color:var(--sub)}
-body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
+#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
 .rmp th.f1,.rmp th.f2,.rmp th.nn,.rmp th.ex,.rmp td.form,.rmp td.noun,.rmp td.sent{display:none!important}
 .rmp th.w{width:58%!important}.rmp th.en{width:42%!important}
 @media (min-width:641px) and (max-width:1560px){.stab{padding:6px 7px;font-size:13.5px;gap:5px}.search{width:min(240px,18vw)}}
@@ -821,6 +821,7 @@ $("#q").addEventListener("input", e => { q = e.target.value; render(); });
 let colW = null;
 try { colW = JSON.parse(localStorage.getItem("wb-cols")); } catch(e) {}
 function applyCols(){
+  { const sh = $("#sheet"), f = sh.querySelectorAll("td.form"); sh.classList.toggle("nof", f.length > 0 && !sh.querySelector("td.form:not(.empty-cell)")); } // no verb forms in this view: hide Präteritum and Partizip II
   const ths = document.querySelectorAll("#sheet thead th");
   ths.forEach((th,i) => {
     if(colW && colW[i]) th.style.width = colW[i] + "%";
