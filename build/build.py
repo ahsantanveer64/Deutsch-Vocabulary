@@ -30,7 +30,7 @@ COLUMNS = [
     ("group", "t"), ("order", "o"), ("theme", "th"), ("redemittel_theme", "rt"),
     ("origin_category", "oc"), ("synonym_group", "sg"),
     ("copy", "cp"), ("keep", "kp"), ("class_first", "cf"), ("added_synonym", "xt"),
-    ("source", "src"), ("hp", "hp"), ("old_category", "old_c"),
+    ("source", "src"), ("hp", "hp"), ("old_category", "old_c"), ("family_of", "fo"),
 ]
 H2K = dict(COLUMNS)
 K2H = {k: h for h, k in COLUMNS}

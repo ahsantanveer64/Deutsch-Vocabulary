@@ -429,7 +429,7 @@ thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:botto
 #asel{display:none;width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;color:var(--text);margin-bottom:12px}
 @media (max-width:820px){#asel{display:block}}
 #sheet.adjv tr > :nth-child(2),#sheet.adjv tr > :nth-child(3),#sheet.adjv tr > :nth-child(5){display:none!important}.adjen,.adjds{display:none}#sheet.adjv .adjen{display:block;margin-top:4px;font-size:13px;color:var(--sub)}#sheet.adjv .adjds{display:block;margin-top:4px}.antw{font-size:16px;font-weight:600;letter-spacing:-.005em;color:rgb(20,26,38);margin-right:6px}.ante{display:block;margin-top:4px;font-size:13px;color:var(--sub)}
-#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
+#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}.famt{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 6px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;color:var(--ink-2);font:600 12.5px var(--sans,system-ui);cursor:pointer}.famt:hover{background:var(--tint)}.famar{display:inline-block;transition:transform .15s}.famt[aria-expanded="true"] .famar{transform:rotate(90deg)}tr.famr > td:first-child{padding-left:34px;background-image:linear-gradient(var(--line-strong),var(--line-strong));background-size:2px 100%;background-repeat:no-repeat;background-position:18px 0}tr.famr[hidden]{display:none}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
 .rmp th.f1,.rmp th.f2,.rmp th.nn,.rmp th.ex,.rmp td.form,.rmp td.noun,.rmp td.sent{display:none!important}
 .rmp th.w{width:58%!important}.rmp th.en{width:42%!important}
 @media (min-width:641px) and (max-width:1560px){.stab{padding:6px 7px;font-size:13.5px;gap:5px}.search{width:min(240px,18vw)}}
@@ -664,7 +664,27 @@ function nounCol0(d, kd){
   }
   return nounCell(d.n);
 }
+// Wortfamilie: rows with "family_of" (fo) fold under their notebook verb; the triangle opens them
+const FAMOPEN = new Set();
+const famKids = d => DATA.filter(x => x.fo === d.g && x.c === d.c).sort((a,b) => a.o - b.o);
+const famFold = () => !q.trim() && k === "all";
 function rowHTML(d){
+  if(d.fo && famFold() && DATA.some(x => x.g === d.fo && x.c === d.c)) return "";
+  let h = rowHTML0(d);
+  const kids = famFold() ? famKids(d) : [];
+  if(!kids.length) return h;
+  const key = d.c + "|" + d.g, open = FAMOPEN.has(key);
+  h = h.replace("</td>", `<button class="famt" data-fam="${esc(key)}" aria-expanded="${open}"><span class="famar">&#9656;</span>Wortfamilie: ${kids.length} ${kids.length === 1 ? "Verb" : "Verben"}</button></td>`);
+  return h + kids.map(x => rowHTML0(x).replace('<tr class="row', `<tr data-fo="${esc(key)}"${open ? "" : " hidden"} class="row famr`)).join("");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".famt"); if(!b) return;
+  const key = b.dataset.fam, open = !FAMOPEN.has(key);
+  open ? FAMOPEN.add(key) : FAMOPEN.delete(key);
+  b.setAttribute("aria-expanded", open);
+  document.querySelectorAll("#sheet tr[data-fo]").forEach(r => { if(r.dataset.fo === key) r.hidden = !open; });
+});
+function rowHTML0(d){
   const kd = kind(d);
   const g = kd==="v" ? "v" : (d.g.match(/^(der|die|das) /)||[])[1] || "";
   return `<tr class="row${g?" g-"+g:""}${d.cf && cur==="A" ? " clf" : ""}" id="r${d.i}">
