@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- Wortfamilie looks like a tree: when open, a line runs from the root verb down to each family verb (├ / └), the family rows have a light tint of the colour theme and are indented, and the prefix is coloured (**an**binden, **ein**binden) so the root verb stands out. On the phone the family cards are indented under the root verb.
 - Book pages use more of a big monitor: maximum width 1880 px (was 1480 px); smaller screens unchanged.
 - Column resizing fixed: a column now follows the mouse exactly (also with a larger font size, which used to make it jump), widening takes the space from all columns to the right instead of getting stuck at the next column, and tables without verbs (hidden Präteritum / Partizip II) keep their own widths. "Breiten zurücksetzen" resets both. Old saved widths (which could squeeze the Vokabel column after the verb columns were hidden) are dropped once, and saved widths that would make a column narrower than 50 px are ignored.
 - B2 Wichtige Verben & Nomen: new row machen (to make, to do; marked "new", synonym tun) with its Wortfamilie folded under it: anmachen, ausmachen, aufmachen, zumachen, mitmachen, nachmachen, abmachen, vormachen, weismachen.

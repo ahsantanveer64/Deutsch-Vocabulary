@@ -429,7 +429,7 @@ thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:botto
 #asel{display:none;width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;color:var(--text);margin-bottom:12px}
 @media (max-width:820px){#asel{display:block}}
 #sheet.adjv tr > :nth-child(2),#sheet.adjv tr > :nth-child(3),#sheet.adjv tr > :nth-child(5){display:none!important}.adjen,.adjds{display:none}#sheet.adjv .adjen{display:block;margin-top:4px;font-size:13px;color:var(--sub)}#sheet.adjv .adjds{display:block;margin-top:4px}.antw{font-size:16px;font-weight:600;letter-spacing:-.005em;color:rgb(20,26,38);margin-right:6px}.ante{display:block;margin-top:4px;font-size:13px;color:var(--sub)}
-#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}.famt{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 6px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;color:var(--ink-2);font:600 12.5px var(--sans,system-ui);cursor:pointer}.famt:hover{background:var(--tint)}.famar{display:inline-block;transition:transform .15s}.famt[aria-expanded="true"] .famar{transform:rotate(90deg)}tr.famr > td:first-child{padding-left:34px;background-image:linear-gradient(var(--line-strong),var(--line-strong));background-size:2px 100%;background-repeat:no-repeat;background-position:18px 0}tr.famr[hidden]{display:none}.famalso{display:block;margin-top:6px;font-size:12.5px;color:var(--muted)}.famalso a{color:var(--ink-2);text-decoration:none;border-bottom:1px dotted currentColor}.famt[aria-expanded="false"] + .famalso{display:none}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
+#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}.famt{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 6px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;color:var(--ink-2);font:600 12.5px var(--sans,system-ui);cursor:pointer}.famt:hover{background:var(--tint)}.famar{display:inline-block;transition:transform .15s}.famt[aria-expanded="true"] .famar{transform:rotate(90deg)}tr.famr > td{background:color-mix(in srgb,var(--ink-2) 4%,#fff)}tr.famr > td:nth-child(2),tr.famr > td:nth-child(3){background:color-mix(in srgb,var(--ink-2) 7%,#fff)}tr.famr > td:first-child{position:relative;padding-left:60px}tr.famr > td:first-child::before{content:"";position:absolute;left:28px;top:0;bottom:0;border-left:2px solid color-mix(in srgb,var(--ink-2) 40%,transparent)}tr.famr.famlast > td:first-child::before{bottom:auto;height:30px}tr.famr > td:first-child::after{content:"";position:absolute;left:28px;top:29px;width:22px;border-top:2px solid color-mix(in srgb,var(--ink-2) 40%,transparent)}tr.famopen > td{border-bottom-color:transparent}tr.famopen > td:first-child{position:relative}tr.famopen > td:first-child::after{content:"";position:absolute;left:28px;bottom:0;height:14px;border-left:2px solid color-mix(in srgb,var(--ink-2) 40%,transparent)}.fpre{color:var(--ink-2);font-weight:700}tr.famr .word{font-weight:500}tr.famr.famlast > td{border-bottom:2px solid color-mix(in srgb,var(--ink-2) 25%,transparent)}@media (max-width:820px){tr.famopen > td:first-child::after{display:none}tr.famr{margin-left:22px!important}tr.famr > td:first-child{padding-left:52px}tr.famr.famlast > td{border-bottom:0}}tr.famr[hidden]{display:none}.famalso{display:block;margin-top:6px;font-size:12.5px;color:var(--muted)}.famalso a{color:var(--ink-2);text-decoration:none;border-bottom:1px dotted currentColor}.famt[aria-expanded="false"] + .famalso{display:none}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
 .rmp th.f1,.rmp th.f2,.rmp th.nn,.rmp th.ex,.rmp td.form,.rmp td.noun,.rmp td.sent{display:none!important}
 .rmp th.w{width:58%!important}.rmp th.en{width:42%!important}
 @media (min-width:641px) and (max-width:1560px){.stab{padding:6px 7px;font-size:13.5px;gap:5px}.search{width:min(240px,18vw)}}
@@ -668,6 +668,7 @@ function nounCol0(d, kd){
 const FAMOPEN = new Set();
 const famKids = d => DATA.filter(x => x.fo === d.g && x.c === d.c).sort((a,b) => a.o - b.o);
 const famFold = () => !q.trim() && k === "all";
+const fcore = g => g.replace(/\s*\(.*?\)/g, "").replace(/^sich (etwas )?/, "").trim();
 function rowHTML(d){
   if(d.fo && famFold() && DATA.some(x => x.g === d.fo && x.c === d.c)) return "";
   let h = rowHTML0(d);
@@ -675,13 +676,20 @@ function rowHTML(d){
   if(!kids.length) return h;
   const key = d.c + "|" + d.g, open = FAMOPEN.has(key);
   h = h.replace("</td>", `<button class="famt" data-fam="${esc(key)}" aria-expanded="${open}"><span class="famar">&#9656;</span>Wortfamilie: ${kids.length} ${kids.length === 1 ? "Verb" : "Verben"}</button>${d.fa ? `<span class="famalso">Auch in dieser Liste: ${d.fa.split(", ").map(v => `<a href="#q=${encodeURIComponent(v)}">${esc(v)}</a>`).join(", ")}</span>` : ""}</td>`);
-  return h + kids.map(x => rowHTML0(x).replace('<tr class="row', `<tr data-fo="${esc(key)}"${open ? "" : " hidden"} class="row famr`)).join("");
+  if(open) h = h.replace('<tr class="row', '<tr class="row famopen');
+  const rc = fcore(d.g);
+  return h + kids.map((x, n) => {
+    let r = rowHTML0(x).replace('<tr class="row', `<tr data-fo="${esc(key)}"${open ? "" : " hidden"} class="row famr${n === kids.length - 1 ? " famlast" : ""}`);
+    const kc = fcore(x.g), pre = kc.endsWith(rc) ? kc.slice(0, kc.length - rc.length) : "";
+    if(pre && /^[a-zäöü]+$/.test(pre)) r = r.replace(new RegExp('(<span class="word">[^<]*?)' + kc), `$1<span class="fpre">${pre}</span><span class="froot">${rc}</span>`); // prefix in colour, root verb plain
+    return r;
+  }).join("");
 }
 document.addEventListener("click", e => {
   const b = e.target.closest(".famt"); if(!b) return;
   const key = b.dataset.fam, open = !FAMOPEN.has(key);
   open ? FAMOPEN.add(key) : FAMOPEN.delete(key);
-  b.setAttribute("aria-expanded", open);
+  b.setAttribute("aria-expanded", open); b.closest("tr").classList.toggle("famopen", open);
   document.querySelectorAll("#sheet tr[data-fo]").forEach(r => { if(r.dataset.fo === key) r.hidden = !open; });
 });
 function rowHTML0(d){
