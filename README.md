@@ -26,7 +26,7 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 |---|---|
 | `words.csv` | Every word, one row each, in notebook order. Opens in Excel, Google Sheets, or directly on GitHub. |
 | `book.json` | Categories (codes, names, groups such as "Mein Themenheft" and "Lesen"), theme colours, synonym groups. |
-| `grammar.json` | Grammar topics (rule, tables, examples, exercises). Empty for C1 so far. |
+| `grammar.json` | Grammar topics (rule, tables, examples, exercises). Empty for C1 so far. Optional visual layout per topic: `viz` (two-box picture), `flow` (yes/no path), `ubc` (choices for a clickable Übung), `exn` (examples shown before the fold); in texts `{a:wurde}` marks a Hilfsverb and `{p:geschlossen}` a Partizip II as coloured blocks. |
 | `lexicon.json` | Lookup for the pop-up cards (verb forms, meaning, example) when a linked word is clicked. |
 | `hyphenation.json` | Where long words may break on small screens. |
 | `not_linked.csv` | Pairs that another book links as synonyms but that stay unlinked in this book because this book's row has a different meaning, with the reason. |

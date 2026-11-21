@@ -59,33 +59,6 @@
      "sm": false
     },
     {
-     "cap": "Entscheidungshilfe: 3 Fragen",
-     "sub": "",
-     "head": [
-      "Frage",
-      "Wenn ja",
-      "Beispiel"
-     ],
-     "rows": [
-      [
-       "1. Macht das Subjekt selbst etwas?",
-       "**Aktiv** (haben / sein + Partizip II)",
-       "Das Hotel **hat** die Buchung **bestätigt**."
-      ],
-      [
-       "2. Erzähle ich, was passiert ist (wann, von wem)?",
-       "**wurde** + Partizip II",
-       "Die Buchung **wurde** gestern **bestätigt**."
-      ],
-      [
-       "3. Beschreibe ich den Zustand (jetzt oder damals)?",
-       "**ist / war** + Partizip II",
-       "Die Buchung **ist** bestätigt. · Als ich ankam, **war** sie schon bestätigt."
-      ]
-     ],
-     "sm": false
-    },
-    {
      "cap": "Geschrieben oder gesprochen?",
      "sub": "",
      "head": [
@@ -187,7 +160,7 @@
      "sm": false
     }
    ],
-   "nm": 5,
+   "nm": 1,
    "pts": [
     "**worden** (not geworden) in the Passiv Perfekt: Der Vertrag ist unterschrieben **worden**. geworden only means become: Er ist Teamleiter **geworden**.",
     "The Passiv Perfekt always uses **sein**, never haben: Das Ticket **ist** geschlossen worden.",
@@ -197,15 +170,15 @@
     "**Quick test:** if you can add **schon** and it still describes a situation, use war / ist. If you would add **gestern / um 10 Uhr / von …**, use wurde."
    ],
    "ex": [
-    "Die Buchung wurde gestern bestätigt.",
-    "Die Buchung ist bestätigt.",
-    "Als ich ins Büro kam, war der Server schon neu gestartet.",
-    "Der Server wurde um 22 Uhr neu gestartet.",
-    "Der Vertrag ist gestern unterschrieben worden.",
-    "Da keine Stelle ausgeschrieben war, habe ich mich initiativ beworben.",
-    "Die Aufgabe ist erledigt.",
-    "Die Aufgabe ist gestern vom Support erledigt worden.",
-    "Ich dachte, dass ihre Schwester ermordet worden war."
+    "Die Buchung {a:wurde} gestern {p:bestätigt}.",
+    "Die Buchung {a:ist} {p:bestätigt}.",
+    "Als ich ins Büro kam, {a:war} der Server schon neu {p:gestartet}.",
+    "Der Server {a:wurde} um 22 Uhr neu {p:gestartet}.",
+    "Der Vertrag {a:ist} gestern {p:unterschrieben} {a:worden}.",
+    "Da keine Stelle {p:ausgeschrieben} {a:war}, habe ich mich initiativ beworben.",
+    "Die Aufgabe {a:ist} {p:erledigt}.",
+    "Die Aufgabe {a:ist} gestern vom Support {p:erledigt} {a:worden}.",
+    "Ich dachte, dass ihre Schwester {p:ermordet} {a:worden} {a:war}."
    ],
    "ub": [
     [
@@ -240,6 +213,55 @@
      "Das Ticket muss bis Freitag geschlossen ___. (Vorgang)",
      "**werden**"
     ]
+   ],
+   "viz": {
+    "left": {
+     "icon": "▶",
+     "name": "Vorgang",
+     "sub": "die Handlung",
+     "form": "wurde + Partizip II",
+     "q": "Was ist passiert? Wann? Von wem?",
+     "ex": "Das Ticket {a:wurde} gestern {p:geschlossen}.",
+     "sig": "gestern · um 10 Uhr · gerade · von + Person"
+    },
+    "right": {
+     "icon": "✓",
+     "name": "Zustand",
+     "sub": "das Ergebnis danach",
+     "form": "ist / war + Partizip II",
+     "q": "Wie ist es jetzt? Wie war es damals?",
+     "ex": "Das Ticket {a:ist} schon {p:geschlossen}.",
+     "sig": "schon · noch · jetzt · immer noch · seit"
+    },
+    "arrow": "danach"
+   },
+   "flow": [
+    {
+     "q": "Macht das Subjekt selbst etwas?",
+     "a": "Aktiv",
+     "f": "haben / sein + Partizip II",
+     "ex": "Das Hotel {a:hat} die Buchung {p:bestätigt}."
+    },
+    {
+     "q": "Erzähle ich, was passiert ist (wann? von wem?)",
+     "a": "Vorgangspassiv",
+     "f": "wurde + Partizip II",
+     "ex": "Die Buchung {a:wurde} gestern {p:bestätigt}."
+    },
+    {
+     "q": "Beschreibe ich den Zustand (jetzt oder damals)?",
+     "a": "Zustandspassiv",
+     "f": "ist / war + Partizip II",
+     "ex": "Die Buchung {a:ist} {p:bestätigt}. · Als ich ankam, {a:war} sie schon {p:bestätigt}."
+    }
+   ],
+   "exn": 3,
+   "ubc": [
+    "wurde",
+    "ist",
+    "war",
+    "worden",
+    "werden"
    ]
   },
   {
