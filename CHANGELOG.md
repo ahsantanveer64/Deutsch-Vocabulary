@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- Home page: on screens 1300 px and wider the three books stand side by side (B1, B2, C1 in one row); smaller screens unchanged.
 - The "Verb" badge after the er/sie/es line is gone (the conjugation already shows it is a verb).
 - Wortfamilie looks like a tree: when open, a line runs from the root verb down to each family verb (├ / └), the family rows have a light tint of the colour theme and are indented, and the prefix is coloured (**an**binden, **ein**binden) so the root verb stands out. On the phone the family cards are indented under the root verb.
 - Book pages use more of a big monitor: maximum width 1880 px (was 1480 px); smaller screens unchanged.
