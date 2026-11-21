@@ -286,7 +286,7 @@ def word_parts(books):
     if not os.path.exists(f):
         return
     with open(f, encoding="utf-8-sig", newline="") as fh:
-        parts = {r["german"].strip(): r["parts"].strip() for r in _csv.DictReader(fh) if r.get("parts")}
+        parts = {r["german"].strip(): r["parts"].strip() for r in _csv.DictReader(fh) if r.get("parts", "").strip() not in ("", "-")}  # "-" = no parts on purpose
     for R in books.values():
         for d in R:
             m = re.match(r"^(der|die|das) (\S+?)(,.*)?(\s*\(.*\))?$", d["g"].strip())

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Checks to run before every push:  python3 build/check.py
+"""Checks to run before every push (em-dashes, empty fields, verb forms, duplicates, two-way synonyms,
+synonyms across books, compound nouns in word_parts.csv, stale pages):  python3 build/check.py
 Errors stop the push (exit code 1). Warnings are listed for a human to look at.
 """
 import glob, json, os, re, subprocess, sys
@@ -97,7 +98,37 @@ for b, R in allrows.items():
         if src != b and a in have and s in have and s not in have[a] and (a, s) not in skip:
             warns.append(f"{b}: {a} and {s} are synonyms in {src} but not linked here (link them, or list them in data/{b}/not_linked.csv with a reason)")
 
-# 5. committed pages match the data
+# 5. compound nouns: every noun that ends in another known noun needs a line in data/word_parts.csv
+#    (its parts, or "-" when it is not a real compound or the parts would mislead, e.g. Ausbildung, Verbrauch)
+wp = {}
+with open(B.P("data", "word_parts.csv"), encoding="utf-8-sig", newline="") as fh:
+    for i, r in enumerate(_csv.DictReader(fh), start=2):
+        g, p = (r.get("german") or "").strip(), (r.get("parts") or "").strip()
+        if not g or not p:
+            errors.append(f"word_parts.csv line {i}: needs german and parts (use - for no parts)")
+        elif g in wp:
+            errors.append(f"word_parts.csv line {i}: {g} is listed twice")
+        wp[g] = p
+NOUN = re.compile(r"^(der|die|das) (\S+?)(,.*)?(\s*\(.*\))?$")
+nouns = {}
+for b, R in allrows.items():
+    for d in R:
+        m = NOUN.match(d["g"].replace("\u200b", "").strip())
+        if m:
+            nouns.setdefault(m.group(2), b)
+heads = {w for w in nouns if len(w) >= 4}
+for p in wp.values():
+    heads |= {m.group(2) for m in (re.match(r"^(der|die|das) (\S+)$", x) for x in p.split(" + ")) if m and len(m.group(2)) >= 4}
+for w, b in sorted(nouns.items()):
+    if w not in wp:
+        h = [H for H in heads if H != w and len(w) - len(H) >= 3 and w.lower().endswith(H.lower())]
+        if h:
+            warns.append(f"{b}: {w} looks like a compound noun (ends in {max(h, key=len)}): add it to data/word_parts.csv with its parts, or with - if it is not a compound")
+for g in wp:
+    if g not in nouns:
+        warns.append(f"word_parts.csv: {g} is not a noun in any book (typo, or the word was renamed)")
+
+# 6. committed pages match the data
 r = subprocess.run([sys.executable, B.P("build", "build.py"), "--check"], capture_output=True, text=True)
 if r.returncode:
     errors.append((r.stdout + r.stderr).strip())

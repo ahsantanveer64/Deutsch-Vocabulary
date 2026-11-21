@@ -8,12 +8,17 @@ Aktenablage,die Akte + die Ablage
 Aktentasche,die Akte + die Tasche
 Alarmknopf,der Alarm + der Knopf
 Albtraum,der Alb + der Traum
+Alleinstellungsmerkmal,die Alleinstellung + das Merkmal
 Altenheim,die Alten (Pl.) + das Heim
 Altersarmut,das Alter + die Armut
 Altersbeschränkung,das Alter + die Beschränkung
 Altersgerechtigkeit,das Alter + die Gerechtigkeit
 Altersgruppe,das Alter + die Gruppe
 Altersvorsorge,das Alter + die Vorsorge
+Alterungsprozess,die Alterung + der Prozess
+Altpapier,alt + das Papier
+Andrang,-
+Anerkennung,-
 Anforderungsprofil,die Anforderung + das Profil
 Angststörung,die Angst + die Störung
 Anhalteweg,anhalten + der Weg
@@ -21,6 +26,7 @@ Anpassungsfähigkeit,die Anpassung + die Fähigkeit
 Anschaffungskosten,die Anschaffung + die Kosten
 Ansprechpartner,ansprechen + der Partner
 Anteilseigner,der Anteil + der Eigner
+Anti-Gewalt-Training,anti + die Gewalt + das Training
 Anwesenheitspflicht,die Anwesenheit + die Pflicht
 Arbeitsablauf,die Arbeit + der Ablauf
 Arbeitsagentur,die Arbeit + die Agentur
@@ -59,6 +65,8 @@ Arzneimittel,die Arznei + das Mittel
 Atemübung,der Atem + die Übung
 Aufenthaltsgenehmigung,der Aufenthalt + die Genehmigung
 Auffassungsgabe,die Auffassung + die Gabe
+Aufführung,-
+Aufgabe,-
 Aufgabenbereich,die Aufgabe + der Bereich
 Aufgabengebiet,die Aufgabe + das Gebiet
 Aufgabenverteilung,die Aufgabe + die Verteilung
@@ -66,24 +74,39 @@ Aufmerksamkeitsspanne,die Aufmerksamkeit + die Spanne
 Aufnahmefähigkeit,die Aufnahme + die Fähigkeit
 Aufstiegschance,der Aufstieg + die Chance
 Aufstiegsmöglichkeit,der Aufstieg + die Möglichkeit
+Aufwand,-
+Aufzug,-
 Augenblick,das Auge + der Blick
+Ausbildung,-
 Ausbildungsangebot,die Ausbildung + das Angebot
 Ausbildungsvergütung,die Ausbildung + die Vergütung
+Ausdauer,-
 Ausdrucksfähigkeit,der Ausdruck + die Fähigkeit
 Ausdrucksweise,der Ausdruck + die Weise
+Ausfall,-
+Ausführung,-
+Ausgabe,-
 Auslandsaufenthalt,das Ausland + der Aufenthalt
 Auslandserfahrung,das Ausland + die Erfahrung
+Ausrichter,-
 Austauschprogramm,der Austausch + das Programm
+Austragungsort,die Austragung + der Ort
+Auszahlung,-
+Auszeit,-
 Autobahn,das Auto + die Bahn
 Autofahrer,das Auto + der Fahrer
 Autofahrerin,das Auto + die Fahrerin
 Automatisierungstechnik,die Automatisierung + die Technik
 Autoverkauf,das Auto + der Verkauf
 Autowerkstatt,das Auto + die Werkstatt
+Außenseite,außen + die Seite
 Backofen,backen + der Ofen
 Badewanne,das Bad + die Wanne
 Bahnradfahrer,die Bahn + der Radfahrer
+Bahnradfahrerin,die Bahn + die Radfahrerin
 Balkendiagramm,der Balken + das Diagramm
+Ballast,-
+Ballungsgebiet,die Ballung + das Gebiet
 Bankgeschäft,die Bank + das Geschäft
 Bargeld,bar + das Geld
 Bauhof,der Bau + der Hof
@@ -91,6 +114,7 @@ Bauunternehmen,der Bau + das Unternehmen
 Bauvorhaben,der Bau + das Vorhaben
 Bedienungsanleitung,die Bedienung + die Anleitung
 Beförderungsvertrag,die Beförderung + der Vertrag
+Begriff,-
 Behandlungsmethode,die Behandlung + die Methode
 Behandlungsrichtlinie,die Behandlung + die Richtlinie
 Belastungsgrenze,die Belastung + die Grenze
@@ -106,9 +130,12 @@ Berufsorientierung,der Beruf + die Orientierung
 Berufsperspektive,der Beruf + die Perspektive
 Berufsschule,der Beruf + die Schule
 Beschleunigungsgesellschaft,die Beschleunigung + die Gesellschaft
+Beschwerde,-
 Beschäftigungsmöglichkeit,die Beschäftigung + die Möglichkeit
 Beschäftigungsquote,die Beschäftigung + die Quote
 Besprechungsraum,die Besprechung + der Raum
+Besteck,-
+Bestellbestätigung,die Bestellung + die Bestätigung
 Bestleistung,beste + die Leistung
 Betonwand,der Beton + die Wand
 Betreuungsarbeit,die Betreuung + die Arbeit
@@ -118,6 +145,7 @@ Betriebsrat,der Betrieb + der Rat
 Betriebswirtschaftslehre,die Betriebswirtschaft + die Lehre
 Bewegungsmangel,die Bewegung + der Mangel
 Bewegungspause,die Bewegung + die Pause
+Beweis,-
 Bewerberauswahl,der Bewerber + die Auswahl
 Bewerbermangel,der Bewerber + der Mangel
 Bewerbungscoach,die Bewerbung + der Coach
@@ -127,6 +155,7 @@ Bewerbungsgespräch,die Bewerbung + das Gespräch
 Bewerbungsprozess,die Bewerbung + der Prozess
 Bewerbungsunterlagen,die Bewerbung + die Unterlagen
 Bewerbungsvideo,die Bewerbung + das Video
+Bezirkssportanlage,der Bezirk + die Sportanlage
 Bezugsperson,der Bezug + die Person
 Bildschirmarbeit,der Bildschirm + die Arbeit
 Bildschirmbelastung,der Bildschirm + die Belastung
@@ -144,14 +173,17 @@ Bildungsreform,die Bildung + die Reform
 Bildunterschrift,das Bild + die Unterschrift
 Bindungstheorie,die Bindung + die Theorie
 Biodiversitätsdatenbank,die Biodiversität + die Datenbank
+Biomüll,bio (biologisch) + der Müll
 Blickkontakt,der Blick + der Kontakt
 Blutdruck,das Blut + der Druck
 Bluthochdruck,das Blut + der Hochdruck
 Blutvergiftung,das Blut + die Vergiftung
 Blutzuckerspiegel,der Blutzucker + der Spiegel
 Bodenpolitik,der Boden + die Politik
+Botschaft,-
 Bremsstrecke,die Bremse + die Strecke
 Bronzemedaille,die Bronze + die Medaille
+Bruttogehalt,brutto + das Gehalt
 Buchdruck,das Buch + der Druck
 Buchungsbestätigung,die Buchung + die Bestätigung
 Bundeskanzler,der Bund + der Kanzler
@@ -169,11 +201,16 @@ Büroausstattung,das Büro + die Ausstattung
 Bürogebäude,das Büro + das Gebäude
 Büroorganisation,das Büro + die Organisation
 Büroverwaltung,das Büro + die Verwaltung
+CO2-Bilanz,das CO2 + die Bilanz
+Carbonbeton,das Carbon + der Beton
 Chancengleichheit,die Chance + die Gleichheit
 Charakterbildung,der Charakter + die Bildung
 Charakterstärke,der Charakter + die Stärke
 Cholesterinspiegel,das Cholesterin + der Spiegel
+Cloud-Speicher,die Cloud + der Speicher
 Computersicherheit,der Computer + die Sicherheit
+Cyberkriminalität,cyber (Internet) + die Kriminalität
+Cybermobbing,cyber (Internet) + das Mobbing
 Dateianhang,die Datei + der Anhang
 Datenaktualisierung,die Daten + die Aktualisierung
 Datenanalyse,die Daten + die Analyse
@@ -210,26 +247,56 @@ Dienstleistungssektor,die Dienstleistung + der Sektor
 Dienstreise,der Dienst + die Reise
 Digitalisierungsoffensive,die Digitalisierung + die Offensive
 Digitalisierungspolitik,die Digitalisierung + die Politik
+Disqualifikation,-
+Diät-Assistent,die Diät + der Assistent
+Dokumentenmanagementsystem,das Dokumentenmanagement + das System
 Dokumentenverwaltung,das Dokument + die Verwaltung
 Drucksituation,der Druck + die Situation
+Durchhaltevermögen,durchhalten + das Vermögen
+Durchschnitt,-
 Durchsetzungsfähigkeit,die Durchsetzung + die Fähigkeit
 Durchsetzungsvermögen,die Durchsetzung + das Vermögen
+Durchwahl,-
+E-Learning-Plattform,das E-Learning + die Plattform
 Effizienzsteigerung,die Effizienz + die Steigerung
+Ehrgeiz,-
 Eifersucht,der Eifer + die Sucht
+Eigenbedarf,eigen + der Bedarf
+Eigenfinanzierung,eigen + die Finanzierung
+Eigeninitiative,eigen + die Initiative
 Eigenkapitalquote,das Eigenkapital + die Quote
+Eigenleistung,eigen + die Leistung
+Eigenmotivation,eigen + die Motivation
 Eigentumsbildung,das Eigentum + die Bildung
+Eigenverantwortung,eigen + die Verantwortung
 Einbauküche,der Einbau + die Küche
+Einblick,-
+Eindruck,-
+Einfall,-
+Einfamilienhaus,ein + die Familie + das Haus
+Einfluss,-
+Einfühlungsvermögen,die Einfühlung + das Vermögen
+Einkauf,-
 Einkaufsliste,der Einkauf + die Liste
 Einkommensquelle,das Einkommen + die Quelle
 Einkommensteuer,das Einkommen + die Steuer
 Einkommensungleichheit,das Einkommen + die Ungleichheit
 Einrichtungsfrage,die Einrichtung + die Frage
+Einsatz,-
 Einsatzbereitschaft,der Einsatz + die Bereitschaft
+Einschaltquote,einschalten + die Quote
+Einschulung,-
 Eintrittstermin,der Eintritt + der Termin
+Einwand,-
+Einwegverpackung,der Einweg + die Verpackung
+Einwohnermeldeamt,der Einwohner + das Meldeamt
 Einwohnerzahl,der Einwohner + die Zahl
+Einzahlung,-
 Eisschicht,das Eis + die Schicht
 Eisvolumen,das Eis + das Volumen
+Eiweißgehalt,das Eiweiß + der Gehalt
 Elfmeterschießen,der Elfmeter + das Schießen
+Elternschaft,-
 Elternzeit,die Eltern + die Zeit
 Empathiefähigkeit,die Empathie + die Fähigkeit
 Energiebedarf,die Energie + der Bedarf
@@ -243,8 +310,12 @@ Energieverbrauch,die Energie + der Verbrauch
 Energieversorgung,die Energie + die Versorgung
 Energiewende,die Energie + die Wende
 Engpass,eng + der Pass
+Entführung,-
+Entscheidung,-
 Entscheidungsfreiheit,die Entscheidung + die Freiheit
 Entscheidungsfähigkeit,die Entscheidung + die Fähigkeit
+Entschädigung,-
+Entspannung,-
 Entspannungsangebot,die Entspannung + das Angebot
 Entspannungstechnik,die Entspannung + die Technik
 Entstehungszeit,die Entstehung + die Zeit
@@ -276,20 +347,26 @@ Fachhochschule,das Fach + die Hochschule
 Fachkenntnisse,das Fach + die Kenntnisse
 Fachkompetenz,das Fach + die Kompetenz
 Fachkraft,das Fach + die Kraft
+Fachkräfteknappheit,die Fachkräfte (Pl.) + die Knappheit
+Fachkräftemangel,die Fachkräfte (Pl.) + der Mangel
 Fachwortschatz,das Fach + der Wortschatz
 Fahrstreifen,fahren + der Streifen
 Fahrtempo,fahren + das Tempo
 Fahrverhalten,fahren + das Verhalten
 Fahrweise,fahren + die Weise
+Faltenbehandlung,die Falte + die Behandlung
 Familienklima,die Familie + das Klima
 Familiensinn,die Familie + der Sinn
 Fehlermeldung,der Fehler + die Meldung
 Fehlerreduzierung,der Fehler + die Reduzierung
+Fehlhaltung,fehl (falsch) + die Haltung
+Fehlzeit,fehlen + die Zeit
 Feierabend,die Feier + der Abend
 Feiertag,die Feier + der Tag
 Fernarbeit,fern + die Arbeit
 Fernbedienung,fern + die Bedienung
 Fernsehkonsum,fernsehen + der Konsum
+Fernsehkrimiserie,fernsehen + die Krimiserie
 Fernsehprogramm,fernsehen + das Programm
 Fernsehsender,fernsehen + der Sender
 Fernsehserie,fernsehen + die Serie
@@ -301,6 +378,8 @@ Filmstudio,der Film + das Studio
 Finanzbehörde,die Finanzen (Pl.) + die Behörde
 Finanzkrise,die Finanzen (Pl.) + die Krise
 Fingerabdruck,der Finger + der Abdruck
+Firmengründung,die Firma + die Gründung
+Fixkosten,fix + die Kosten
 Fleischkonsum,das Fleisch + der Konsum
 Flugausfall,der Flug + der Ausfall
 Flächeneffizienz,die Fläche + die Effizienz
@@ -311,11 +390,15 @@ Forschungsarbeit,die Forschung + die Arbeit
 Forschungsauftrag,die Forschung + der Auftrag
 Forschungsrichtung,die Forschung + die Richtung
 Forschungsstation,die Forschung + die Station
+Fortbildung,-
+Fortschritt,-
 Fotoüberweisung,das Foto + die Überweisung
+Freigabe,-
 Freigelände,frei + das Gelände
 Freizeitbeschäftigung,die Freizeit + die Beschäftigung
 Freizeitgestaltung,die Freizeit + die Gestaltung
 Freizeitheim,die Freizeit + das Heim
+Fremdkapital,fremd + das Kapital
 Fremdsprachenkompetenz,die Fremdsprache + die Kompetenz
 Freundeskreis,der Freund + der Kreis
 Freundschaftsgeschichte,die Freundschaft + die Geschichte
@@ -332,9 +415,14 @@ Führungskompetenz,die Führung + die Kompetenz
 Führungskraft,die Führung + die Kraft
 Führungsqualität,die Führung + die Qualität
 Führungsstil,die Führung + der Stil
+Ganztagsschule,der Ganztag + die Schule
+Gebrauch,-
 Gebrauchsanweisung,der Gebrauch + die Anweisung
 Gebührenordnung,die Gebühr + die Ordnung
 Gefährdungsbeurteilung,die Gefährdung + die Beurteilung
+Gegenargument,gegen + das Argument
+Gegenwart,-
+Gehalt,-
 Gehaltsabrechnung,das Gehalt + die Abrechnung
 Gehaltsanpassung,das Gehalt + die Anpassung
 Gehaltserhöhung,das Gehalt + die Erhöhung
@@ -343,10 +431,14 @@ Gehaltsvorstellung,das Gehalt + die Vorstellung
 Gehörschutz,das Gehör + der Schutz
 Geldbetrag,das Geld + der Betrag
 Geldstrafe,das Geld + die Strafe
+Gemeinschaft,-
 Gemeinschaftskasse,die Gemeinschaft + die Kasse
 Gemeinschaftsunterkunft,die Gemeinschaft + die Unterkunft
+Gender-Gerechtigkeit,das Gender + die Gerechtigkeit
+Genehmigungsworkflow,die Genehmigung + der Workflow
 Gepäckaufgabe,das Gepäck + die Aufgabe
 Gepäckverlust,das Gepäck + der Verlust
+Gesamtschule,gesamt + die Schule
 Geschlechterrolle,das Geschlecht + die Rolle
 Geschmacksverstärker,der Geschmack + der Verstärker
 Geschwindigkeitsbegrenzung,die Geschwindigkeit + die Begrenzung
@@ -359,6 +451,7 @@ Gesichtsrekonstruktion,das Gesicht + die Rekonstruktion
 Gesundheitsbelastung,die Gesundheit + die Belastung
 Gesundheitsberatung,die Gesundheit + die Beratung
 Gesundheitsbewusstsein,die Gesundheit + das Bewusstsein
+Gesundheitsfördermaßnahme,die Gesundheitsförderung + die Maßnahme
 Gesundheitsförderung,die Gesundheit + die Förderung
 Gesundheitsgefährdung,die Gesundheit + die Gefährdung
 Gesundheitsinitiative,die Gesundheit + die Initiative
@@ -376,7 +469,10 @@ Gesundheitszustand,die Gesundheit + der Zustand
 Gewaltfreiheit,die Gewalt + die Freiheit
 Gewebeschädigung,das Gewebe + die Schädigung
 Gewinnspanne,der Gewinn + die Spanne
+Girokonto,das Giro + das Konto
 Glasflasche,das Glas + die Flasche
+Gleitzeit,gleiten + die Zeit
+Gletschermessnetz,der Gletscher + das Messnetz
 Goldmedaille,das Gold + die Medaille
 Grenzgebiet,die Grenze + das Gebiet
 Grundform,der Grund + die Form
@@ -387,18 +483,26 @@ Grundschule,der Grund + die Schule
 Grundwortschatz,der Grund + der Wortschatz
 Gründerszene,der Gründer + die Szene
 Gummiwanne,der Gummi + die Wanne
+Guthaben,-
 Gutschein,gut + der Schein
+Gästehaus,der Gast + das Haus
 Haartransplantation,das Haar + die Transplantation
 Hackerangriff,der Hacker + der Angriff
 Hackerszene,der Hacker + die Szene
 Haftanstalt,die Haft + die Anstalt
 Haftstrafe,die Haft + die Strafe
 Halbfinale,halb + das Finale
+Halbtagsschule,der Halbtag + die Schule
 Handelsbeziehung,der Handel + die Beziehung
 Handyakku,das Handy + der Akku
 Handyhersteller,das Handy + der Hersteller
+Hauptbahnhof,haupt- (wichtigste) + der Bahnhof
+Haupteingang,haupt- (wichtigste) + der Eingang
+Hauptgrund,haupt- (wichtigste) + der Grund
+Hauptschule,haupt- (wichtigste) + die Schule
 Hausbewohner,das Haus + der Bewohner
 Hausfassade,das Haus + die Fassade
+Haushalt,-
 Haushaltskosten,der Haushalt + die Kosten
 Hausordnung,das Haus + die Ordnung
 Hautelastizität,die Haut + die Elastizität
@@ -407,25 +511,40 @@ Heilungsdauer,die Heilung + die Dauer
 Heimweh,das Heim + das Weh
 Heißhunger,heiß + der Hunger
 Hemmschwelle,hemmen + die Schwelle
+Herausforderung,-
+Herz-Kreislauf-Erkrankung,das Herz + der Kreislauf + die Erkrankung
 Herzfrequenz,das Herz + die Frequenz
 Herzklopfen,das Herz + das Klopfen
 Herzkrankheit,das Herz + die Krankheit
+Hilfsbereitschaft,die Hilfe + die Bereitschaft
+Hinterhof,hinter + der Hof
 Hirnscan,das Hirn + der Scan
+Hochbegabung,hoch + die Begabung
 Hochschulabschluss,die Hochschule + der Abschluss
 Hochschulbildung,die Hochschule + die Bildung
+Hochschule,hoch + die Schule
+Hochschulzugangsberechtigung,die Hochschule + der Zugang + die Berechtigung
+Hochwasser,hoch + das Wasser
 Hofladen,der Hof + der Laden
 Hormonstörung,das Hormon + die Störung
+Höchstgeschwindigkeit,höchste + die Geschwindigkeit
 Höhenforschung,die Höhe + die Forschung
 Höhenlage,die Höhe + die Lage
 Höhepunkt,die Höhe + der Punkt
+IT-Infrastruktur,die IT + die Infrastruktur
 Identitätsentwicklung,die Identität + die Entwicklung
+Immunschwäche,immun + die Schwäche
+Immunsystem,immun + das System
+Impfkampagne,impfen + die Kampagne
 Infektionsgefahr,die Infektion + die Gefahr
 Informationsflut,die Information + die Flut
 Informationsfreiheit,die Information + die Freiheit
 Informationssicherheit,die Information + die Sicherheit
 Informationsverarbeitung,die Information + die Verarbeitung
 Informationsvermittlung,die Information + die Vermittlung
+Infrastruktur,-
 Initiativbewerbung,die Initiative + die Bewerbung
+Innerortsstraße,innerorts + die Straße
 Innovationsfähigkeit,die Innovation + die Fähigkeit
 Internetsucht,das Internet + die Sucht
 Investitionsbereitschaft,die Investition + die Bereitschaft
@@ -434,6 +553,9 @@ Jahrgangsstufe,der Jahrgang + die Stufe
 Jobsuche,der Job + die Suche
 Jugendwahn,die Jugend + der Wahn
 Kalendereinladung,der Kalender + die Einladung
+Kalorienverbrennung,die Kalorie + die Verbrennung
+Kalorienzufuhr,die Kalorie + die Zufuhr
+Kaltmiete,kalt + die Miete
 Kapitalanlage,das Kapital + die Anlage
 Kapitalflucht,das Kapital + die Flucht
 Kapitalrendite,das Kapital + die Rendite
@@ -451,6 +573,7 @@ Kaufkraft,der Kauf + die Kraft
 Kaufmannsfamilie,der Kaufmann + die Familie
 Kaufpsychologie,der Kauf + die Psychologie
 Kaufverhalten,der Kauf + das Verhalten
+Kennzahl,-
 Kernarbeitszeit,der Kern + die Arbeitszeit
 Kickertisch,der Kicker + der Tisch
 Kinderbetreuung,das Kind + die Betreuung
@@ -469,6 +592,7 @@ Klimaschutz,das Klima + der Schutz
 Klimawandel,das Klima + der Wandel
 Klimazone,das Klima + die Zone
 Klinikaufenthalt,die Klinik + der Aufenthalt
+Kohlenhydrate,-
 Komfortanspruch,der Komfort + der Anspruch
 Kommunikationsfähigkeit,die Kommunikation + die Fähigkeit
 Kommunikationsstärke,die Kommunikation + die Stärke
@@ -488,9 +612,11 @@ Kontoauszug,das Konto + der Auszug
 Kontoeröffnung,das Konto + die Eröffnung
 Kontoführungsgebühr,die Kontoführung + die Gebühr
 Kontostand,das Konto + der Stand
+Kontrolle,-
 Konzentrationsfähigkeit,die Konzentration + die Fähigkeit
 Kopfhörer,der Kopf + der Hörer
 Kosmetikbehandlung,die Kosmetik + die Behandlung
+Kosten-Nutzen-Analyse,die Kosten + der Nutzen + die Analyse
 Kostenersparnis,die Kosten + die Ersparnis
 Kostensenkung,die Kosten + die Senkung
 Kostenstruktur,die Kosten + die Struktur
@@ -509,6 +635,7 @@ Kritikfähigkeit,die Kritik + die Fähigkeit
 Kundenbewertung,der Kunde + die Bewertung
 Kundendienst,der Kunde + der Dienst
 Kundenservice,der Kunde + der Service
+Kundschaft,-
 Kunsthistoriker,die Kunst + der Historiker
 Kunsthochschule,die Kunst + die Hochschule
 Kunststoff,die Kunst + der Stoff
@@ -527,6 +654,8 @@ Ladekabel,laden + das Kabel
 Landmensch,das Land + der Mensch
 Landstraße,das Land + die Straße
 Landwirtschaft,das Land + die Wirtschaft
+Langzeitarbeitslosigkeit,die Langzeit + die Arbeitslosigkeit
+Langzeitfolge,die Langzeit + die Folge
 Lastenrad,die Last + das Rad
 Lautbildung,der Laut + die Bildung
 Lebenserwartung,das Leben + die Erwartung
@@ -540,6 +669,7 @@ Lebensmittelauswahl,die Lebensmittel + die Auswahl
 Lebensqualität,das Leben + die Qualität
 Lebensstil,das Leben + der Stil
 Lebererkrankung,die Leber + die Erkrankung
+Lehrmethodenvielfalt,die Lehrmethode + die Vielfalt
 Lehrplangestaltung,der Lehrplan + die Gestaltung
 Leidensdruck,das Leiden + der Druck
 Leistungsanalyse,die Leistung + die Analyse
@@ -557,6 +687,7 @@ Lernleistung,lernen + die Leistung
 Lernmotivation,lernen + die Motivation
 Lernroutine,lernen + die Routine
 Lernstrategie,lernen + die Strategie
+Lerntransferfähigkeit,der Lerntransfer + die Fähigkeit
 Lernumgebung,lernen + die Umgebung
 Lernzielkontrolle,das Lernziel + die Kontrolle
 Lesezugriff,lesen + der Zugriff
@@ -569,6 +700,7 @@ Liniendiagramm,die Linie + das Diagramm
 Liquiditätsengpass,die Liquidität + der Engpass
 Lohnerhöhung,der Lohn + die Erhöhung
 Lohnkosten,der Lohn + die Kosten
+Low-Code-Plattform,Low Code + die Plattform
 Luftfeuchtigkeit,die Luft + die Feuchtigkeit
 Luftqualität,die Luft + die Qualität
 Luftverschmutzung,die Luft + die Verschmutzung
@@ -576,6 +708,7 @@ Lärmbelastung,der Lärm + die Belastung
 Lärmbelästigung,der Lärm + die Belästigung
 Lärmminderung,der Lärm + die Minderung
 Lösegeld,lösen + das Geld
+Mannschaft,-
 Markenloyalität,die Marke + die Loyalität
 Markenname,die Marke + der Name
 Marktanteil,der Markt + der Anteil
@@ -589,10 +722,19 @@ Marktwert,der Markt + der Wert
 Marktwirtschaft,der Markt + die Wirtschaft
 Massenprotest,die Masse + der Protest
 Mediationsangebot,die Mediation + das Angebot
+Medienkompetenz,die Medien (Pl.) + die Kompetenz
+Medienkonsum,die Medien (Pl.) + der Konsum
+Medienvielfalt,die Medien (Pl.) + die Vielfalt
+Medienwandel,die Medien (Pl.) + der Wandel
+Medienwissenschaft,die Medien (Pl.) + die Wissenschaft
+Mehrfamilienhaus,mehr + die Familie + das Haus
+Mehrwegflasche,der Mehrweg + die Flasche
 Mehrwertsteuer,der Mehrwert + die Steuer
 Meilenstein,die Meile + der Stein
 Meinungsbildung,die Meinung + die Bildung
+Meisterschaft,-
 Menschenkenntnis,der Mensch + die Kenntnis
+Merkfähigkeit,merken + die Fähigkeit
 Messgerät,messen + das Gerät
 Mietbelastung,die Miete + die Belastung
 Mietpreisbremse,der Mietpreis + die Bremse
@@ -601,27 +743,41 @@ Mietpreisregulierung,der Mietpreis + die Regulierung
 Mietsteigerung,die Miete + die Steigerung
 Mietvertrag,die Miete + der Vertrag
 Mietwohnung,die Miete + die Wohnung
+Mindestlohn,mindest- (mindestens) + der Lohn
 Mineralstoff,das Mineral + der Stoff
+Misserfolg,-
+Missgeschick,-
+Mitarbeiter,-
 Mitarbeiterbindung,der Mitarbeiter + die Bindung
 Mitarbeitergespräch,der Mitarbeiter + das Gespräch
 Mitarbeiterzufriedenheit,der Mitarbeiter + die Zufriedenheit
+Mitbestimmung,-
+Mitbewohner,-
+Mitfahrbank,mitfahren + die Bank
 Mitgliedsstaat,das Mitglied + der Staat
+Mitspracherecht,die Mitsprache + das Recht
+Mittelalter,-
 Mobbingprävention,das Mobbing + die Prävention
 Modedesign,die Mode + das Design
 Motivationsschreiben,die Motivation + das Schreiben
 Musikgeschichte,die Musik + die Geschichte
 Musikgeschmack,die Musik + der Geschmack
+Muskelverspannung,der Muskel + die Verspannung
 Muttersprache,die Mutter + die Sprache
 Mülleimer,der Müll + der Eimer
 Müllreduzierung,der Müll + die Reduzierung
 Mülltonne,der Müll + die Tonne
 Mülltrennung,der Müll + die Trennung
 Nachbardorf,der Nachbar + das Dorf
+Nachbarschaft,-
+Nachfrage,-
 Nachhaltigkeitsbewertung,die Nachhaltigkeit + die Bewertung
 Nachhaltigkeitsbewusstsein,die Nachhaltigkeit + das Bewusstsein
 Nachhaltigkeitsstrategie,die Nachhaltigkeit + die Strategie
+Nachoperation,-
 Nachrichtensendung,die Nachricht + die Sendung
 Nachtdienst,die Nacht + der Dienst
+Nachtisch,-
 Nachtwächter,die Nacht + der Wächter
 Nahrungsaufnahme,die Nahrung + die Aufnahme
 Nahrungsergänzung,die Nahrung + die Ergänzung
@@ -632,29 +788,44 @@ Narbenbildung,die Narbe + die Bildung
 Narkoserisiko,die Narkose + das Risiko
 Nasenkorrektur,die Nase + die Korrektur
 Naturschutz,die Natur + der Schutz
+Nebenkosten,neben + die Kosten
 Nebenkostenabrechnung,die Nebenkosten + die Abrechnung
+Nebenwirkung,neben + die Wirkung
 Nervensäge,der Nerv + die Säge
+Nettogehalt,netto + das Gehalt
 Netzwerk,das Netz + das Werk
 Netzwerkverbindung,das Netzwerk + die Verbindung
+Neugründung,neu + die Gründung
+Neuzeit,neu + die Zeit
 Nichtraucherinitiative,der Nichtraucher + die Initiative
+Nichtregierungsorganisation,nicht + die Regierung + die Organisation
+Niederlage,-
 Nierenerkrankung,die Niere + die Erkrankung
 Notaufnahme,die Not + die Aufnahme
 Notausgang,die Not + der Ausgang
 Notendurchschnitt,die Note + der Durchschnitt
+Null-Energie-Bilanz,null + die Energie + die Bilanz
 Nutzungsflexibilität,die Nutzung + die Flexibilität
+Nährstoff,nähren + der Stoff
 Nährstoffdichte,der Nährstoff + die Dichte
 Nährwertangabe,der Nährwert + die Angabe
 Obdachloseneinrichtung,die Obdachlosen (Pl.) + die Einrichtung
+Oberkörper,ober- (oben) + der Körper
+Oberstufe,ober- (oben) + die Stufe
 Offensivstärke,offensiv + die Stärke
 Olympiasieger,das Olympia + der Sieger
 Olympiasiegerin,das Olympia + die Siegerin
+Online-Redaktion,online + die Redaktion
+Online-Zahlung,online + die Zahlung
 Operationsrisiko,die Operation + das Risiko
+Opportunitätskosten,die Opportunität + die Kosten
 Optikergeschäft,der Optiker + das Geschäft
 Organisationstalent,die Organisation + das Talent
 Originalzustand,das Original + der Zustand
 Papierkram,das Papier + der Kram
 Papiertonne,das Papier + die Tonne
 Papierverbrauch,das Papier + der Verbrauch
+Patenschaft,-
 Patientenschutz,der Patient + der Schutz
 Personalabbau,das Personal + der Abbau
 Personalabteilung,das Personal + die Abteilung
@@ -684,12 +855,15 @@ Preissteigerung,der Preis + die Steigerung
 Preisvergleich,der Preis + der Vergleich
 Premierminister,der Premier + der Minister
 Probezeit,die Probe + die Zeit
+Problemlösefähigkeit,das Problem + lösen + die Fähigkeit
 Problemlösungsfähigkeit,die Problemlösung + die Fähigkeit
 Produktionsstätte,die Produktion + die Stätte
 Produktivitätssteigerung,die Produktivität + die Steigerung
 Programmankündigung,das Programm + die Ankündigung
+Programmiersprache,programmieren + die Sprache
 Programmveröffentlichung,das Programm + die Veröffentlichung
 Projektleiter,das Projekt + der Leiter
+Protest,-
 Prüfungsangst,die Prüfung + die Angst
 Publikumsmagnet,das Publikum + der Magnet
 Pulsschlag,der Puls + der Schlag
@@ -707,9 +881,11 @@ Rangliste,der Rang + die Liste
 Raumbeleuchtung,der Raum + die Beleuchtung
 Raumtemperatur,der Raum + die Temperatur
 Reaktionszeit,die Reaktion + die Zeit
+Realschule,real + die Schule
 Rechnungssumme,die Rechnung + die Summe
 Rechtsanwalt,das Recht + der Anwalt
 Rechtsanwältin,das Recht + die Anwältin
+Referat,-
 Reflexionsfähigkeit,die Reflexion + die Fähigkeit
 Regelverstoß,die Regel + der Verstoß
 Regenerationsphase,die Regeneration + die Phase
@@ -720,17 +896,34 @@ Reihenfolge,die Reihe + die Folge
 Reinigungsfahrzeug,die Reinigung + das Fahrzeug
 Reiseabwicklung,die Reise + die Abwicklung
 Reiseerfahrung,die Reise + die Erfahrung
+Reisekostenabrechnung,die Reisekosten (Pl.) + die Abrechnung
 Reisemangel,die Reise + der Mangel
 Reiseunterlagen,die Reise + die Unterlagen
 Reiseversicherung,die Reise + die Versicherung
 Reiseverzögerung,die Reise + die Verzögerung
 Ressourcenknappheit,die Ressourcen + die Knappheit
 Ressourcennutzung,die Ressourcen + die Nutzung
+Restmüll,der Rest + der Müll
+Richtgeschwindigkeit,-
 Risikofaktor,das Risiko + der Faktor
+Rohstoff,roh + der Stoff
 Rohstoffmarkt,der Rohstoff + der Markt
+Rucksack,-
 Rufbereitschaft,der Ruf + die Bereitschaft
 Ruhestand,die Ruhe + der Stand
+Rundstudio,-
+Rückblick,-
 Rückengesundheit,der Rücken + die Gesundheit
+Rückerstattung,-
+Rückfrage,-
+Rückgabe,-
+Rückgang,-
+Rücklage,-
+Rückmeldung,-
+Rückruf,-
+Rücksendung,-
+Rücksprache,-
+Rückzahlung,-
 Sachspende,die Sache + die Spende
 Schadensersatz,der Schaden + der Ersatz
 Schadstoff,der Schaden + der Stoff
@@ -738,7 +931,9 @@ Schadstoffbelastung,der Schadstoff + die Belastung
 Schattenseite,der Schatten + die Seite
 Schaufenster,die Schau + das Fenster
 Schauspielkarriere,das Schauspiel + die Karriere
+Schiedsrichter,-
 Schilddrüsenerkrankung,die Schilddrüse + die Erkrankung
+Schildkröte,-
 Schlafmangel,der Schlaf + der Mangel
 Schlaganfall,schlagen + der Anfall
 Schlagzeile,schlagen + die Zeile
@@ -757,6 +952,7 @@ Schulpflicht,die Schule + die Pflicht
 Schulpflichtverletzung,die Schulpflicht + die Verletzung
 Schulsozialarbeit,die Schule + die Sozialarbeit
 Schulsozialarbeiter,die Schule + der Sozialarbeiter
+Schulsportanlage,die Schule + die Sportanlage
 Schulsystem,die Schule + das System
 Schulungsbedarf,die Schulung + der Bedarf
 Schulverwaltung,die Schule + die Verwaltung
@@ -764,6 +960,7 @@ Schutzausrüstung,der Schutz + die Ausrüstung
 Schutzbrille,der Schutz + die Brille
 Schutzhandschuh,der Schutz + der Handschuh
 Schutzmaßnahme,der Schutz + die Maßnahme
+Schwiegereltern,-
 Schönheitsbewusstsein,die Schönheit + das Bewusstsein
 Schönheitschirurgie,die Schönheit + die Chirurgie
 Schönheitseingriff,die Schönheit + der Eingriff
@@ -777,6 +974,20 @@ Sehstärke,sehen + die Stärke
 Sehstärkemessung,die Sehstärke + die Messung
 Sehtest,sehen + der Test
 Sehvermögen,sehen + das Vermögen
+Selbstakzeptanz,selbst + die Akzeptanz
+Selbstbewusstsein,selbst + das Bewusstsein
+Selbstdisziplin,selbst + die Disziplin
+Selbstfürsorge,selbst + die Fürsorge
+Selbsthilfe,selbst + die Hilfe
+Selbstkritik,selbst + die Kritik
+Selbstlernkompetenz,selbst + lernen + die Kompetenz
+Selbstoptimierung,selbst + die Optimierung
+Selbstorganisation,selbst + die Organisation
+Selbstpräsentation,selbst + die Präsentation
+Selbstreflexion,selbst + die Reflexion
+Selbstwahrnehmung,selbst + die Wahrnehmung
+Selbstwertgefühl,der Selbstwert + das Gefühl
+Selbstüberforderung,selbst + die Überforderung
 Sensibilitätsstörung,die Sensibilität + die Störung
 Serienmarathon,die Serie + der Marathon
 Servicequalität,der Service + die Qualität
@@ -786,6 +997,12 @@ Sicherheitslücke,die Sicherheit + die Lücke
 Silbermedaille,das Silber + die Medaille
 Situationskomik,die Situation + die Komik
 Sitzhaltung,sitzen + die Haltung
+Sonderangebot,sonder- (besonders) + das Angebot
+Sonderpreis,sonder- (besonders) + der Preis
+Sonnabend,-
+Sonnenaufgang,die Sonne + der Aufgang
+Sonnenuntergang,die Sonne + der Untergang
+Sozialarbeiter,sozial + der Arbeiter
 Sparkonto,sparen + das Konto
 Speicherplatz,der Speicher + der Platz
 Spekulationsobjekt,die Spekulation + das Objekt
@@ -799,6 +1016,7 @@ Spielstand,das Spiel + der Stand
 Spielsucht,das Spiel + die Sucht
 Spielzug,das Spiel + der Zug
 Spitzenleistung,die Spitze + die Leistung
+Sportartikelmarke,der Sportartikel + die Marke
 Sportereignis,der Sport + das Ereignis
 Sportgeschehen,der Sport + das Geschehen
 Sportsgeist,der Sport + der Geist
@@ -817,6 +1035,7 @@ Sprachkompetenz,die Sprache + die Kompetenz
 Sprachpraxis,die Sprache + die Praxis
 Sprachstruktur,die Sprache + die Struktur
 Spurensicherung,die Spur + die Sicherung
+Spätschicht,spät + die Schicht
 Staatsanwalt,der Staat + der Anwalt
 Staatsgeschäft,der Staat + das Geschäft
 Stadtatmosphäre,die Stadt + die Atmosphäre
@@ -840,9 +1059,11 @@ Steuererklärung,die Steuer + die Erklärung
 Steuervorteil,die Steuer + der Vorteil
 Stichtag,der Stich + der Tag
 Stimmungsschwankung,die Stimmung + die Schwankung
+Stipendienvergabe,das Stipendium + die Vergabe
 Stoffwechsel,der Stoff + der Wechsel
 Stoffwechselrate,der Stoffwechsel + die Rate
 Stoffwechselstörung,der Stoffwechsel + die Störung
+Stornogebühr,das Storno + die Gebühr
 Strafrecht,die Strafe + das Recht
 Straftat,die Strafe + die Tat
 Straßenverkehr,die Straße + der Verkehr
@@ -858,6 +1079,7 @@ Studentenwohnheim,der Student + das Wohnheim
 Studienförderung,das Studium + die Förderung
 Studierendenaustausch,die Studierenden (Pl.) + der Austausch
 Studiogast,das Studio + der Gast
+Stummfilm,stumm + der Film
 Stundenlohn,die Stunde + der Lohn
 Suchtpotenzial,die Sucht + das Potenzial
 Suchtproblematik,die Sucht + die Problematik
@@ -918,6 +1140,7 @@ Unfallgefahr,der Unfall + die Gefahr
 Unfallstatistik,der Unfall + die Statistik
 Unfallursache,der Unfall + die Ursache
 Unfallverhütung,der Unfall + die Verhütung
+Unterforderung,-
 Unterhaltungsfilm,die Unterhaltung + der Film
 Unterhaltungskultur,die Unterhaltung + die Kultur
 Unterhaltungssendung,die Unterhaltung + die Sendung
@@ -929,10 +1152,14 @@ Unterrichtsevaluation,der Unterricht + die Evaluation
 Unterrichtsform,der Unterricht + die Form
 Unterrichtsgestaltung,der Unterricht + die Gestaltung
 Unterrichtsqualität,der Unterricht + die Qualität
+Unterstufe,unter- (unten) + die Stufe
 Urlaubsanspruch,der Urlaub + der Anspruch
 Urteilsfähigkeit,das Urteil + die Fähigkeit
 Urteilsvermögen,das Urteil + das Vermögen
+Veranstalter,-
 Verantwortungsbewusstsein,die Verantwortung + das Bewusstsein
+Verbrauch,-
+Verbraucher,-
 Vereinsmitglied,der Verein + das Mitglied
 Verhaltensregel,das Verhalten + die Regel
 Verhandlungsgeschick,die Verhandlung + das Geschick
@@ -949,32 +1176,46 @@ Verkehrssituation,der Verkehr + die Situation
 Verkehrsstau,der Verkehr + der Stau
 Verkehrsunfall,der Verkehr + der Unfall
 Verlaufskontrolle,der Verlauf + die Kontrolle
+Vermieter,-
 Vermögensverteilung,das Vermögen + die Verteilung
 Verpackungsmüll,die Verpackung + der Müll
 Versandkosten,der Versand + die Kosten
 Versorgungsengpass,die Versorgung + der Engpass
 Verständigungsschwierigkeit,die Verständigung + die Schwierigkeit
 Vertrauensarbeitszeit,das Vertrauen + die Arbeitszeit
+Verzug,-
+Veränderung,-
 Videokonferenz,das Video + die Konferenz
 Viertelfinale,das Viertel + das Finale
+Virenschutz,die Viren (Pl. von das Virus) + der Schutz
 Virusinfektion,das Virus + die Infektion
 Visumspflicht,das Visum + die Pflicht
 Volkslied,das Volk + das Lied
 Volkswirtschaftslehre,die Volkswirtschaft + die Lehre
+Vollzeit,voll + die Zeit
 Vollzeitstelle,die Vollzeit + die Stelle
+Voraussetzung,-
 Vorbildfunktion,das Vorbild + die Funktion
+Vorhandensein,-
+Vorlage,-
+Vorschlag,-
 Vorschulalter,die Vorschule + das Alter
 Vorsorgeuntersuchung,die Vorsorge + die Untersuchung
 Vorstellungsgespräch,die Vorstellung + das Gespräch
 Vorstellungskraft,die Vorstellung + die Kraft
 Vorstellungsvermögen,die Vorstellung + das Vermögen
+Vorurteil,-
 Wachturm,die Wache + der Turm
+Wahrheitsgehalt,die Wahrheit + der Gehalt
+Wahrzeichen,-
 Warenkorb,die Ware + der Korb
+Warmmiete,warm + die Miete
 Warteschlange,warten + die Schlange
 Wartezeit,warten + die Zeit
 Wasserflasche,das Wasser + die Flasche
 Wasserknappheit,das Wasser + die Knappheit
 Wasserverbrauch,das Wasser + der Verbrauch
+Weiterbildung,-
 Weltanschauung,die Welt + die Anschauung
 Welterfolg,die Welt + der Erfolg
 Welthandel,die Welt + der Handel
@@ -989,6 +1230,7 @@ Wertminderung,der Wert + die Minderung
 Wertschätzung,der Wert + die Schätzung
 Wertschöpfung,der Wert + die Schöpfung
 Wertschöpfungskette,die Wertschöpfung + die Kette
+Wertstoffhof,der Wertstoff + der Hof
 Wettbewerbsanalyse,der Wettbewerb + die Analyse
 Wettbewerbsdruck,der Wettbewerb + der Druck
 Wettbewerbsverzerrung,der Wettbewerb + die Verzerrung
@@ -999,9 +1241,11 @@ Wettkampfatmosphäre,der Wettkampf + die Atmosphäre
 Wettkampferfahrung,der Wettkampf + die Erfahrung
 Wettkampfvorbereitung,der Wettkampf + die Vorbereitung
 Widerrufsrecht,der Widerruf + das Recht
+Wiedereingliederung,-
 Wildtier,das Wild + das Tier
 Willenskraft,der Wille + die Kraft
 Wirbelsäule,der Wirbel + die Säule
+Wirkstoff,wirken + der Stoff
 Wirtschaftsbeziehung,die Wirtschaft + die Beziehung
 Wirtschaftskrise,die Wirtschaft + die Krise
 Wirtschaftslage,die Wirtschaft + die Lage
@@ -1009,6 +1253,7 @@ Wirtschaftspolitik,die Wirtschaft + die Politik
 Wirtschaftswunder,die Wirtschaft + das Wunder
 Wirtschaftszweig,die Wirtschaft + der Zweig
 Wissensaneignung,das Wissen + die Aneignung
+Wissenschaft,-
 Wissenssendung,das Wissen + die Sendung
 Wissensvermittlung,das Wissen + die Vermittlung
 Wissensvernetzung,das Wissen + die Vernetzung
@@ -1021,6 +1266,7 @@ Wohnfläche,wohnen + die Fläche
 Wohnflächennutzung,die Wohnfläche + die Nutzung
 Wohngegend,wohnen + die Gegend
 Wohnheim,wohnen + das Heim
+Wohnkostenbelastung,die Wohnkosten (Pl.) + die Belastung
 Wohnmöglichkeit,wohnen + die Möglichkeit
 Wohnpräferenz,wohnen + die Präferenz
 Wohnraum,wohnen + der Raum
@@ -1040,6 +1286,7 @@ Wohnzufriedenheit,wohnen + die Zufriedenheit
 Wortmeldung,das Wort + die Meldung
 Wortschatzumfang,der Wortschatz + der Umfang
 Wortstamm,das Wort + der Stamm
+Wundheilungsstörung,die Wundheilung + die Störung
 Wärmebedarf,die Wärme + der Bedarf
 Wärmepumpe,die Wärme + die Pumpe
 Wärmepumpensystem,die Wärmepumpe + das System
@@ -1059,6 +1306,7 @@ Zeitmanagement,die Zeit + das Management
 Zeitmanagementfähigkeit,das Zeitmanagement + die Fähigkeit
 Zeitplan,die Zeit + der Plan
 Zeitraum,die Zeit + der Raum
+Zerfall,-
 Zeugenaussage,der Zeuge + die Aussage
 Zielgruppe,das Ziel + die Gruppe
 Zielorientierung,das Ziel + die Orientierung
@@ -1069,13 +1317,31 @@ Zivilcourage,zivil + die Courage
 Zoodirektor,der Zoo + der Direktor
 Zuckerkonsum,der Zucker + der Konsum
 Zugangsdaten,der Zugang + die Daten
+Zugriff,-
+Zugspitze,-
 Zukunftsfähigkeit,die Zukunft + die Fähigkeit
 Zukunftssicherheit,die Zukunft + die Sicherheit
 Zulassungsvoraussetzung,die Zulassung + die Voraussetzung
+Zusammenarbeit,-
+Zusammenfassung,-
 Zusammengehörigkeitsgefühl,die Zusammengehörigkeit + das Gefühl
+Zusammenspiel,-
 Zusatzqualifikation,der Zusatz + die Qualifikation
 Zuschauerresonanz,der Zuschauer + die Resonanz
 Zweckentfremdung,der Zweck + die Entfremdung
+Zwischenfall,-
+Zwischenmahlzeit,zwischen + die Mahlzeit
+Zwischenmiete,zwischen + die Miete
+Zwischenschritt,zwischen + der Schritt
 Ökostrom,öko (ökologisch) + der Strom
 Ökovergleich,öko (ökologisch) + der Vergleich
+Überangebot,-
+Überbelastung,-
+Überblick,-
+Überernährung,-
+Überfluss,-
+Überforderung,-
+Übergabe,-
+Überproduktion,-
+Überstunde,-
 Überzeugungskraft,die Überzeugung + die Kraft

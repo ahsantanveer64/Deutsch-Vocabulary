@@ -83,11 +83,19 @@ The build adds a "Familie" line under a word when the same word or one of its sy
 
 ## Parts of compound nouns
 
-`data/word_parts.csv` lists compound nouns with the two words they are made of (german, parts), for example `Spracherwerb` = `die Sprache + der Erwerb`. Every noun row of that word, in any book, shows them in the Nomen column under "Teile", below the plural. Parts are the real noun (with article) where one exists, otherwise the verb or adjective (`Sparkonto` = `sparen + das Konto`). Words whose parts would mislead (Verbrauch, Begriff, Haushalt) are left out. `build/tools/word_parts_draft.py` can suggest splits for new words, but every line must be checked by hand.
+`data/word_parts.csv` lists compound nouns with the two words they are made of (german, parts), for example `Spracherwerb` = `die Sprache + der Erwerb`. Every noun row of that word, in any book, shows them in the Nomen column under "Teile", below the plural. Parts are the real noun (with article) where one exists, otherwise the verb or adjective (`Sparkonto` = `sparen + das Konto`). Words that are not real compounds (Ausbildung, Rückgabe, Mannschaft) or whose parts would mislead (Verbrauch, Begriff, Haushalt) are listed with `-` (no parts on purpose). `build/check.py` warns about any noun that looks like a compound (it ends in another noun of the books) and is not in the file yet. `build/tools/word_parts_draft.py` can suggest splits for new words, but every line must be checked by hand.
 
 ## Numbers on the home page
 
 All tile numbers and the Total are calculated by the build from the data, with the same rules the book pages use for their tab counts. Never type them by hand.
+
+## Starting a new chat with Claude
+
+Paste this, then add the task:
+
+> Work on my repo ahsantanveer64/Deutsch-Vocabulary (my German learning site). Read CLAUDE.md, README.md and docs/decisions.md first and follow them. Task: ... Build, check, and show me. Push only when I say push.
+
+For new words: attach the notebook photo and say the book (B1, B2, C1) and the topic.
 
 ## Rebuild anywhere
 

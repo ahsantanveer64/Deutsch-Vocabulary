@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- 147 more compound nouns got their parts (Mindestlohn, Medienkompetenz, Selbstreflexion, Kaltmiete, Hochschule ...), now 1,227 in total. Prefix words that are not real compounds (Ausbildung, Rückgabe, Überstunde, Mannschaft) are marked "-" in word_parts.csv. check.py warns about any new noun that looks like a compound and has no line yet. README: ready-made prompt for a new chat. Git remote updated to the repo's new address.
 - Tables without any verb (for example C1 Schönheitsoperationen, or the "Nomen" filter) hide the empty Präteritum and Partizip II columns, so Nomen, Englisch and Beispielsatz get the space.
 - Parts of compound nouns moved from the line under the word into the Nomen column ("Teile", one part per line with its article). C1 Spracherwerb and Sprachaneignung: the "Wortteil" note in the English box removed, the parts now stand in the Nomen column.
 - Compound nouns in B1, B2 and C1 (1080 words) show their parts in a green "Teile" line, for example der Spracherwerb: die Sprache + der Erwerb, der Notendurchschnitt: die Note + der Durchschnitt (data/word_parts.csv).

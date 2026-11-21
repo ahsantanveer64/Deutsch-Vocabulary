@@ -33,7 +33,7 @@ A GitHub Action (`.github/workflows/build.yml`) also rebuilds and checks on ever
 - **New words:** add rows in notebook order with the next `order` value (decimals like `12.5` are fine for inserts), `group` = `nb`.
 - **New category:** add the code to `CH`, its name to `TNAME` and `TSHORT`, and to a group in `BERS` (and `CAT2B`) in `book.json`.
 - **New book (e.g. C2):** create `data/C2/` like `data/C1/`, add `"C2": "B2"` to `BOOKS` in `build/build.py`, a `site/C2-overrides.json` with its texts (copy `C1-overrides.json`), a card in `site/home.html`, and the level to the search loop in `site/home.html`.
-- **Compound noun:** add a line to `data/word_parts.csv` (`Spracherwerb`, `die Sprache + der Erwerb`). Use the correct noun of each part with its article (Studien- = das Studium, Noten- = die Note); a verb or adjective only when there is no fitting noun. Leave out words whose parts mislead.
+- **Compound noun:** add a line to `data/word_parts.csv` (`Spracherwerb`, `die Sprache + der Erwerb`; `-` for a word that is not a real compound, e.g. `Ausbildung`). check.py warns when a noun looks like a compound and is missing. Use the correct noun of each part with its article (Studien- = das Studium, Noten- = die Note); a verb or adjective only when there is no fitting noun. Leave out words whose parts mislead.
 - **Pop-up card for a new word:** add it to `lexicon.json` (verbs: `"word": [Präteritum, Perfekt, reflexive, noun, english]`; other words: `"adj:word": ["", "", "", "", english, example]`).
 
 ## Sources
