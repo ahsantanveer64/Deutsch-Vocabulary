@@ -4,7 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
-- 2026-11-21: Compound nouns in all three books show their parts ("Teile" line, data/word_parts.csv), German only, no English for the parts (a part alone can mislead: Folge in Reihenfolge is not "consequence"). Opaque words (Verbrauch, Begriff, Gehalt, Haushalt, Mittelalter, Rucksack) get no parts (Ahsan asked for parts to help memorize).
+- 2026-11-21: Compound nouns in all three books show their parts (under "Teile" in the Nomen column, data/word_parts.csv; Ahsan: the noun of the part belongs in the Nomen column, not in the English box), German only, no English for the parts (a part alone can mislead: Folge in Reihenfolge is not "consequence"). Opaque words (Verbrauch, Begriff, Gehalt, Haushalt, Mittelalter, Rucksack) get no parts (Ahsan asked for parts to help memorize).
 - 2026-11-21: Words that look similar but mean something else (stornieren / stören) get their own row directly below the notebook word, with a "Verwechslungsgefahr" note. The notebook order is not changed (Ahsan).
 
 - 2026-11-21: Each meaning in meanings.csv shows at most the 3 most common synonyms; first from the three books, otherwise checked online (Duden). beibringen = to teach (Ahsan), so it belongs to vermitteln "to impart knowledge, to teach", not to "to convey".

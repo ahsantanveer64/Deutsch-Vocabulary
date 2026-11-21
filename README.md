@@ -83,7 +83,7 @@ The build adds a "Familie" line under a word when the same word or one of its sy
 
 ## Parts of compound nouns
 
-`data/word_parts.csv` lists compound nouns with the two words they are made of (german, parts), for example `Spracherwerb` = `die Sprache + der Erwerb`. Every noun row of that word, in any book, shows them in a green "Teile" line. Parts are the real noun (with article) where one exists, otherwise the verb or adjective (`Sparkonto` = `sparen + das Konto`). Words whose parts would mislead (Verbrauch, Begriff, Haushalt) are left out. `build/tools/word_parts_draft.py` can suggest splits for new words, but every line must be checked by hand.
+`data/word_parts.csv` lists compound nouns with the two words they are made of (german, parts), for example `Spracherwerb` = `die Sprache + der Erwerb`. Every noun row of that word, in any book, shows them in the Nomen column under "Teile", below the plural. Parts are the real noun (with article) where one exists, otherwise the verb or adjective (`Sparkonto` = `sparen + das Konto`). Words whose parts would mislead (Verbrauch, Begriff, Haushalt) are left out. `build/tools/word_parts_draft.py` can suggest splits for new words, but every line must be checked by hand.
 
 ## Numbers on the home page
 
