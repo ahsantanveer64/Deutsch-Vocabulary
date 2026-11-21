@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- C1 Spracherwerb and Sprachaneignung: verb line (erwerben, sich etwas aneignen) and a note with the noun inside the word (der Erwerb, die Aneignung = acquisition).
 - B2 Beschwerde: new row stören right below stornieren (look-alike words stay together, marked "Verwechslungsgefahr"); notebook order unchanged.
 - stornieren (B1, B2): note added, not to be confused with stören / die Störung (fault). Ahsan saw "Störungen am Aufzug?" on a lift sticker.
 - meanings.csv: at most 3 of the most common synonyms per meaning, taken from the three books first, otherwise from Duden; each synonym shown once. vermitteln now has 4 meanings: to convey (weitergeben, zum Ausdruck bringen, kommunizieren), to impart / to teach (beibringen, lehren, jmdm etw nahebringen), to mediate (schlichten, versöhnen, klären), to arrange / to find (verschaffen, beschaffen, besorgen).
