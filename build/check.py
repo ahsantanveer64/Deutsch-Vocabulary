@@ -57,6 +57,8 @@ for book in B.BOOKS:
             ok = {(N(r[0]), N(r[1])) for r in list(csv.reader(f))[1:] if len(r) >= 2}
     byn = {}
     for d in rows:
+        if d.get("fo"):  # verb family rows ("new", folded under a notebook verb) take no part in synonym links
+            continue
         byn.setdefault(N(d.get("g", "")), d)
     for k, d in byn.items():
         for s in (d.get("sy") or "").split(", "):
@@ -68,7 +70,7 @@ for book in B.BOOKS:
 # 4. a pair linked in one book should also be linked in every other book that has both words
 import csv as _csv
 N2 = lambda x: re.sub(r"\s+", " ", re.sub(r"\s*\([^)]*\)", "", x.replace("\u200b", ""))).strip().lower()
-allrows = {b: B.read_words(b) for b in B.BOOKS}
+allrows = {b: [d for d in B.read_words(b) if not d.get("fo")] for b in B.BOOKS}
 pairs = {}
 for b, R in allrows.items():
     for d in R:

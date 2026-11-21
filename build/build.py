@@ -294,6 +294,29 @@ def word_parts(books):
                 d["wt"] = parts[m.group(2)]
 
 
+def family_also(books):
+    """Verb family: prefix verbs of the same root that are already their own row in the same category
+    (stehen: verstehen, entstehen) are named under the "Wortfamilie" button ("fa")."""
+    pre = ("ab an auf aus be bei dar durch ein emp ent er fehl fest ge heraus herein her hervor hin hoch los miss mit nach "
+           "statt um unter ver voraus vor weg weiter wider wieder zer zu zurecht zurück zusammen über").split()
+    core = lambda g: re.sub(r"^sich (etwas )?", "", re.sub(r"\s*\(.*?\)", "", g)).strip()
+    for R in books.values():
+        parents = {(d["c"], d["fo"]) for d in R if d.get("fo")}
+        for d in R:
+            if (d.get("c"), d.get("g")) not in parents:
+                continue
+            b = core(d["g"])
+            also = []
+            for x in R:
+                if x is d or x.get("fo") or x.get("c") != d["c"] or not x.get("pt"):
+                    continue
+                c = core(x["g"])
+                if c != b and c.endswith(b) and c[:-len(b)] in pre and c not in also:
+                    also.append(c)
+            if also:
+                d["fa"] = ", ".join(also)
+
+
 # ---------- home page, search and total ----------
 def label(book, c, tname):
     if c == "S":
@@ -313,7 +336,7 @@ def page_counts(v):
         if d["c"] not in ("S", "P", "A") and not d.get("pt") and not d.get("kp") and re.match(r"^(der|die|das) ", d["g"]) \
                 and re.sub(r"\s*\(.*?\)", "", d["g"]).strip() in vb:
             d["c"] = "_" + d["c"]
-    base = [d for d in D if d["c"] not in ("S", "P") and not d["c"].startswith("_")]
+    base = [d for d in D if d["c"] not in ("S", "P") and not d["c"].startswith("_") and not d.get("fo")]
     rj = lambda c: re.fullmatch(r"[RJ]\d+", c)
     return {
         "W": sum(1 for d in base if not d.get("cp") and not rj(d["c"])),
@@ -370,8 +393,9 @@ def site_files(vals):
 def build_all():
     out, vals = {}, {}
     books = {b: read_words(b) for b in BOOKS}
-    families(books)
+    families({b: sorted(R, key=lambda d: bool(d.get("fo"))) for b, R in books.items()})  # notebook rows first, verb family rows last
     word_parts(books)
+    family_also(books)
     for book in BOOKS:
         out[book + "/index.html"], vals[book] = book_page(book, books[book])
     home, search, tok = site_files(vals)

@@ -429,7 +429,7 @@ thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:botto
 #asel{display:none;width:100%;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:12px;background:#fff;color:var(--text);margin-bottom:12px}
 @media (max-width:820px){#asel{display:block}}
 #sheet.adjv tr > :nth-child(2),#sheet.adjv tr > :nth-child(3),#sheet.adjv tr > :nth-child(5){display:none!important}.adjen,.adjds{display:none}#sheet.adjv .adjen{display:block;margin-top:4px;font-size:13px;color:var(--sub)}#sheet.adjv .adjds{display:block;margin-top:4px}.antw{font-size:16px;font-weight:600;letter-spacing:-.005em;color:rgb(20,26,38);margin-right:6px}.ante{display:block;margin-top:4px;font-size:13px;color:var(--sub)}
-#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}.famt{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 6px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;color:var(--ink-2);font:600 12.5px var(--sans,system-ui);cursor:pointer}.famt:hover{background:var(--tint)}.famar{display:inline-block;transition:transform .15s}.famt[aria-expanded="true"] .famar{transform:rotate(90deg)}tr.famr > td:first-child{padding-left:34px;background-image:linear-gradient(var(--line-strong),var(--line-strong));background-size:2px 100%;background-repeat:no-repeat;background-position:18px 0}tr.famr[hidden]{display:none}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
+#sheet.nof tr > :nth-child(2),#sheet.nof tr > :nth-child(3){display:none!important}.famt{display:flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 6px;border:1px solid var(--line-strong);border-radius:999px;background:#fff;color:var(--ink-2);font:600 12.5px var(--sans,system-ui);cursor:pointer}.famt:hover{background:var(--tint)}.famar{display:inline-block;transition:transform .15s}.famt[aria-expanded="true"] .famar{transform:rotate(90deg)}tr.famr > td:first-child{padding-left:34px;background-image:linear-gradient(var(--line-strong),var(--line-strong));background-size:2px 100%;background-repeat:no-repeat;background-position:18px 0}tr.famr[hidden]{display:none}.famalso{display:block;margin-top:6px;font-size:12.5px;color:var(--muted)}.famalso a{color:var(--ink-2);text-decoration:none;border-bottom:1px dotted currentColor}.famt[aria-expanded="false"] + .famalso{display:none}body.adjv-on #seg{display:none!important}#sheet.adjv table{width:100%!important;table-layout:fixed}#sheet.adjv col{width:auto!important}#sheet.adjv thead th:nth-child(1){width:30%!important}#sheet.adjv thead th:nth-child(4){width:26%!important}#sheet.adjv thead th:nth-child(6){width:44%!important}
 .rmp th.f1,.rmp th.f2,.rmp th.nn,.rmp th.ex,.rmp td.form,.rmp td.noun,.rmp td.sent{display:none!important}
 .rmp th.w{width:58%!important}.rmp th.en{width:42%!important}
 @media (min-width:641px) and (max-width:1560px){.stab{padding:6px 7px;font-size:13.5px;gap:5px}.search{width:min(240px,18vw)}}
@@ -597,7 +597,7 @@ try { if (location.hash.startsWith("#q=")) { q = decodeURIComponent(location.has
 // A noun already shown in the Nomen column of a verb gets no row of its own
 { const vb = new Set(); DATA.forEach(d => { if(d.pt && d.n && d.c!=="S" && d.c!=="P" && d.c!=="A") vb.add(d.n.replace(/,.*$/,"").trim()); });
   DATA.forEach(d => { if(d.c!=="S" && d.c!=="P" && d.c!=="A" && !d.pt && !d.kp && /^(der|die|das) /.test(d.g) && vb.has(d.g.replace(/\s*\(.*?\)/g,"").trim())) d.c = "_" + d.c; }); }
-const BASE = DATA.filter(d=>d.c!=="S" && d.c!=="P" && d.c[0]!=="_");
+const BASE = DATA.filter(d=>d.c!=="S" && d.c!=="P" && d.c[0]!=="_" && !d.fo); // counts: verb family rows ("new") are not counted
 const nV = BASE.filter(d=>kind(d)==="v").length, nN = BASE.filter(d=>kind(d)==="n").length;
 const NP = DATA.filter(d=>d.c==="P").length;
 const SECS = [["W","Wortschatz",BASE.filter(d=>!d.cp && !/^[RJ]\d+$/.test(d.c)).length,"Wörter · 52 Themen",""],["S","Synonyme",DATA.filter(d=>d.c==="S").length,"Wörter in Synonymgruppen","v"],["P","Präpositionen",NP,"Verben + Präposition","n"],["A","Adjektive",BASE.filter(d=>d.c==="A").length,"Adjektive & Adverbien","a"],["RW","Redewendungen",BASE.filter(d=>d.c==="RW").length,"Redewendungen","r"],["RM","Redemittel",BASE.filter(d=>/^R\d$/.test(d.c)).length,"Redemittel","m"],["BJ","Beruf",BASE.filter(d=>/^J\d+$/.test(d.c)).length,"Beruf & Meetings","b"],["G","Grammatik",GR.filter(g=>!g.cs).length,"Grammatikthemen","k"]].filter(x => x[0]!=="G" || GR.length);
@@ -674,7 +674,7 @@ function rowHTML(d){
   const kids = famFold() ? famKids(d) : [];
   if(!kids.length) return h;
   const key = d.c + "|" + d.g, open = FAMOPEN.has(key);
-  h = h.replace("</td>", `<button class="famt" data-fam="${esc(key)}" aria-expanded="${open}"><span class="famar">&#9656;</span>Wortfamilie: ${kids.length} ${kids.length === 1 ? "Verb" : "Verben"}</button></td>`);
+  h = h.replace("</td>", `<button class="famt" data-fam="${esc(key)}" aria-expanded="${open}"><span class="famar">&#9656;</span>Wortfamilie: ${kids.length} ${kids.length === 1 ? "Verb" : "Verben"}</button>${d.fa ? `<span class="famalso">Auch in dieser Liste: ${d.fa.split(", ").map(v => `<a href="#q=${encodeURIComponent(v)}">${esc(v)}</a>`).join(", ")}</span>` : ""}</td>`);
   return h + kids.map(x => rowHTML0(x).replace('<tr class="row', `<tr data-fo="${esc(key)}"${open ? "" : " hidden"} class="row famr`)).join("");
 }
 document.addEventListener("click", e => {
@@ -813,9 +813,9 @@ function render(){ if(cur==="A") k = "all";
     return;
   }
   $("#ctitle").textContent = label(cur);
-  const v = all.filter(d=>kind(d)==="v").length, n = all.filter(d=>kind(d)==="n").length;
+  const allN = all.filter(d=>!d.fo), v = allN.filter(d=>kind(d)==="v").length, n = allN.filter(d=>kind(d)==="n").length, nf = all.length - allN.length;
   const groups = TORDER.map(t => [t, rows.filter(d => d.t === t).sort((a,b)=>a.o-b.o)]).filter(([,r]) => r.length).filter(([t]) => cur!=="A" || adjT==="all" || t===adjT).sort((a,b) => cur==="A" ? THEMES[a[0]][0].localeCompare(THEMES[b[0]][0],"de") : 0);
-  $("#csub").textContent = `${all.length} Wörter · ${v} Verben · ${n} Nomen · ${all.length-v-n} andere` + "" + (rows.length!==all.length ? ` · ${rows.length} angezeigt` : "");
+  $("#csub").textContent = `${allN.length} Wörter · ${v} Verben · ${n} Nomen · ${allN.length-v-n} andere` + (nf ? ` · ${nf} neue Verben in Wortfamilien` : "") + (rows.length!==all.length ? ` · ${rows.length} angezeigt` : "");
   $("#chips").innerHTML = ord==="t" ? groups.map(([t,r]) => `<button class="chip" data-t="${t}" style="--c:${THEMES[t][1]}"><i></i>${THEMES[t][0]}<b>${r.length}</b></button>`).join("") : "";
   $("#chips").hidden = ord!=="t" || groups.length<2 || cur==="A";
   try { localStorage.setItem("wb-b2cat", cur); } catch(e) {}

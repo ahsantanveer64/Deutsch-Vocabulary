@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-21: Verb families for all books (Ahsan): every notebook base verb with common prefix verbs (stellen: sich vorstellen, einstellen, ausstellen ...) gets 2 to 7 of the most common ones, folded under it. Prefix verbs already in the same list are not repeated but named ("Auch in dieser Liste"). The new rows are not counted in the numbers.
 - 2026-11-21: Verb families (biegen: abbiegen, einbiegen, umbiegen, verbiegen) are extra rows marked "new", folded under the notebook verb and opened with a triangle, like "Lösung" in Grammatik (Ahsan). Trial with biegen first; other verbs only when Ahsan asks.
 - 2026-11-21: Compound nouns in all three books show their parts (under "Teile" in the Nomen column, data/word_parts.csv; Ahsan: the noun of the part belongs in the Nomen column, not in the English box), German only, no English for the parts (a part alone can mislead: Folge in Reihenfolge is not "consequence"). Opaque words (Verbrauch, Begriff, Gehalt, Haushalt, Mittelalter, Rucksack) get no parts (Ahsan asked for parts to help memorize).
 - 2026-11-21: Words that look similar but mean something else (stornieren / stören) get their own row directly below the notebook word, with a "Verwechslungsgefahr" note. The notebook order is not changed (Ahsan).
