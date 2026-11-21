@@ -685,12 +685,19 @@ function rowHTML(d){
     return r;
   }).join("");
 }
-document.addEventListener("click", e => {
-  const b = e.target.closest(".famt"); if(!b) return;
-  const key = b.dataset.fam, open = !FAMOPEN.has(key);
+function setFam(key, open){
   open ? FAMOPEN.add(key) : FAMOPEN.delete(key);
-  b.setAttribute("aria-expanded", open); b.closest("tr").classList.toggle("famopen", open);
+  document.querySelectorAll("#sheet .famt").forEach(b => { if(b.dataset.fam === key){ b.setAttribute("aria-expanded", open); b.closest("tr").classList.toggle("famopen", open); } });
   document.querySelectorAll("#sheet tr[data-fo]").forEach(r => { if(r.dataset.fo === key) r.hidden = !open; });
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".famt");
+  if(b){ const key = b.dataset.fam, open = !FAMOPEN.has(key); [...FAMOPEN].forEach(k => { if(k !== key) setFam(k, false); }); setFam(key, open); return; } // one family open at a time
+  // a click anywhere else (another word, another row, the page) closes the open family; clicks inside it or in a pop-up card keep it open
+  if(!FAMOPEN.size || e.target.closest("#pop")) return;
+  const tr = e.target.closest("#sheet tr");
+  const key = tr ? (tr.dataset.fo || (tr.querySelector(".famt") || {}).dataset?.fam) : null;
+  [...FAMOPEN].forEach(k => { if(k !== key) setFam(k, false); });
 });
 function rowHTML0(d){
   const kd = kind(d);

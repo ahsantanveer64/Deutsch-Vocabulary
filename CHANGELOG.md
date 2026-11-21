@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- Wortfamilie closes by itself: a click on another word, row or anywhere else on the page closes the open family; only one family is open at a time. Clicks inside the family or in a pop-up card keep it open.
 - Pop-up card for scheinen (B1, C1) now shows the noun der Schein, -e.
 - scheinen (B2 Unregelmäßige Verben, C1 Streit schlichten): Wortfamilie with erscheinen and bescheinigen (in B2 erscheinen is already in the list, so it is named under the button); Adj line scheinbar, anscheinend; C1 row got the noun der Schein.
 - Home page: on screens 1300 px and wider the three books stand side by side (B1, B2, C1 in one row); smaller screens unchanged.
