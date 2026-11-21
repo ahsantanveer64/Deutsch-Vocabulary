@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- B2 Wichtige Verben & Nomen: new row machen (to make, to do; marked "new", synonym tun) with its Wortfamilie folded under it: anmachen, ausmachen, aufmachen, zumachen, mitmachen, nachmachen, abmachen, vormachen, weismachen.
 - Verb families for all three books: 60 notebook base verbs (B1 9, B2 49 with biegen, C1 2) now have 229 prefix verbs folded under them (e.g. stellen: sich vorstellen, einstellen, ausstellen, feststellen, bestellen, darstellen), each with all forms, meaning, own example and a "Wortfamilie" note on the difference. Prefix verbs already in the same list are named under the button ("Auch in dieser Liste"). New rows are not counted (Total back to 4.849) and are left out of the synonym checks.
 - The tag on rows that are not from the notebook now says "new" instead of "ergänzt".
 - Verb family rows fold under their notebook verb: B2 biegen shows a "Wortfamilie: 4 Verben" button, the triangle opens abbiegen, einbiegen, umbiegen, verbiegen below it. New column family_of in words.csv.
