@@ -841,7 +841,8 @@ $("#q").addEventListener("input", e => { q = e.target.value; render(); });
 // Column widths, Excel-like. Saved per layout: all 6 columns, or 4 when the verb columns are hidden (no verb in the table).
 // Widths are measured on screen (getBoundingClientRect), so the font-size zoom does not distort dragging.
 let colW = null;
-const colKey = () => "wb-cols" + ($("#sheet").classList.contains("nof") ? "-nof" : "");
+try { localStorage.removeItem("wb-cols"); } catch(e) {} // old widths could be broken (saved while the verb columns were hidden): start fresh
+const colKey = () => "wb-colw" + ($("#sheet").classList.contains("nof") ? "-nof" : "");
 const visTh = () => [...document.querySelectorAll("#sheet thead th")].filter(t => !t.closest(".measure") && getComputedStyle(t).display !== "none");
 const loadW = () => { try { return JSON.parse(localStorage.getItem(colKey())); } catch(e) { return null; } };
 const saveW = w => { try { localStorage.setItem(colKey(), JSON.stringify(w.map(x => Math.round(x * 100) / 100))); } catch(e) {} };
@@ -851,7 +852,7 @@ function applyCols(){
   { const sh = $("#sheet"), f = sh.querySelectorAll("td.form"); sh.classList.toggle("nof", f.length > 0 && !sh.querySelector("td.form:not(.empty-cell)")); } // no verb forms in this view: hide Präteritum and Partizip II
   document.querySelectorAll("#sheet thead th").forEach(t => { t.style.width = ""; const r = t.querySelector(".rz"); if(r) r.remove(); });
   const ths = visTh(); if(!ths.length) return;
-  const w = loadW(); colW = w && w.length === ths.length ? w : null;
+  const w = loadW(), tw = ths[0].closest("table").getBoundingClientRect().width; colW = w && w.length === ths.length && w.every(x => x * tw / 100 >= 50) ? w : null; // ignore saved widths that would squeeze a column
   if(colW) setW(ths, colW);
   ths.forEach((th, i) => { if(i < ths.length - 1){ const r = document.createElement("span"); r.className = "rz"; r.dataset.i = i; r.title = "Ziehen: Breite ändern · Doppelklick: an Inhalt anpassen"; th.appendChild(r); } });
 }
@@ -928,7 +929,7 @@ document.addEventListener("dblclick", e => {
   colW = start.map((v, k) => k === i ? w : (d > 0 ? v - d * others[k] / (room || 1) : v - d * v / (100 - start[i])));
   setW(ths, colW); saveW(colW);
 });
-document.addEventListener("click", e => { if(!e.target.closest("#resetcols")) return; colW = null; try{ localStorage.removeItem("wb-cols"); localStorage.removeItem("wb-cols-nof"); }catch(err){} render(); });
+document.addEventListener("click", e => { if(!e.target.closest("#resetcols")) return; colW = null; try{ localStorage.removeItem("wb-colw"); localStorage.removeItem("wb-colw-nof"); }catch(err){} render(); });
 
 const LEX = {{LEX}};
 DATA.forEach((d,i) => d.i = i);

@@ -3,7 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
-- Column resizing fixed: a column now follows the mouse exactly (also with a larger font size, which used to make it jump), widening takes the space from all columns to the right instead of getting stuck at the next column, and tables without verbs (hidden Präteritum / Partizip II) keep their own widths. "Breiten zurücksetzen" resets both.
+- Column resizing fixed: a column now follows the mouse exactly (also with a larger font size, which used to make it jump), widening takes the space from all columns to the right instead of getting stuck at the next column, and tables without verbs (hidden Präteritum / Partizip II) keep their own widths. "Breiten zurücksetzen" resets both. Old saved widths (which could squeeze the Vokabel column after the verb columns were hidden) are dropped once, and saved widths that would make a column narrower than 50 px are ignored.
 - B2 Wichtige Verben & Nomen: new row machen (to make, to do; marked "new", synonym tun) with its Wortfamilie folded under it: anmachen, ausmachen, aufmachen, zumachen, mitmachen, nachmachen, abmachen, vormachen, weismachen.
 - Verb families for all three books: 60 notebook base verbs (B1 9, B2 49 with biegen, C1 2) now have 229 prefix verbs folded under them (e.g. stellen: sich vorstellen, einstellen, ausstellen, feststellen, bestellen, darstellen), each with all forms, meaning, own example and a "Wortfamilie" note on the difference. Prefix verbs already in the same list are named under the button ("Auch in dieser Liste"). New rows are not counted (Total back to 4.849) and are left out of the synonym checks.
 - The tag on rows that are not from the notebook now says "new" instead of "ergänzt".
