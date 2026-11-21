@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- The tag on rows that are not from the notebook now says "new" instead of "ergänzt".
 - Verb family rows fold under their notebook verb: B2 biegen shows a "Wortfamilie: 4 Verben" button, the triangle opens abbiegen, einbiegen, umbiegen, verbiegen below it. New column family_of in words.csv.
 - B2 biegen (trial for verb families): Perfekt corrected to "hat gebogen / ist gebogen" (to bend = hat, to turn = ist) with a second example; abbiegen, einbiegen, umbiegen, verbiegen added directly below (marked "ergänzt", note "Wortfamilie: ..."); biegen in meanings.csv. Ahsan will decide after review whether to do this for other verbs.
 - 147 more compound nouns got their parts (Mindestlohn, Medienkompetenz, Selbstreflexion, Kaltmiete, Hochschule ...), now 1,227 in total. Prefix words that are not real compounds (Ausbildung, Rückgabe, Überstunde, Mannschaft) are marked "-" in word_parts.csv. check.py warns about any new noun that looks like a compound and has no line yet. README: ready-made prompt for a new chat. Git remote updated to the repo's new address.
