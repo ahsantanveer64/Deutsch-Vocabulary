@@ -279,6 +279,21 @@ def families(books):
                 elif k in d:
                     del d[k]
 
+def word_parts(books):
+    """Compound nouns: the two words they are made of ("Teile" line), from data/word_parts.csv."""
+    import csv as _csv
+    f = P("data", "word_parts.csv")
+    if not os.path.exists(f):
+        return
+    with open(f, encoding="utf-8-sig", newline="") as fh:
+        parts = {r["german"].strip(): r["parts"].strip() for r in _csv.DictReader(fh) if r.get("parts")}
+    for R in books.values():
+        for d in R:
+            m = re.match(r"^(der|die|das) (\S+?)(,.*)?(\s*\(.*\))?$", d["g"].strip())
+            if m and m.group(2) in parts:
+                d["wt"] = parts[m.group(2)]
+
+
 # ---------- home page, search and total ----------
 def label(book, c, tname):
     if c == "S":
@@ -356,6 +371,7 @@ def build_all():
     out, vals = {}, {}
     books = {b: read_words(b) for b in BOOKS}
     families(books)
+    word_parts(books)
     for book in BOOKS:
         out[book + "/index.html"], vals[book] = book_page(book, books[book])
     home, search, tok = site_files(vals)

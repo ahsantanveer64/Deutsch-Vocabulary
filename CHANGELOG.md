@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-21
+- Compound nouns in B1, B2 and C1 (1080 words) show their parts in a green "Teile" line, for example der Spracherwerb: die Sprache + der Erwerb, der Notendurchschnitt: die Note + der Durchschnitt (data/word_parts.csv).
 - C1 Spracherwerb and Sprachaneignung: verb line (erwerben, sich etwas aneignen) and a note with the noun inside the word (der Erwerb, die Aneignung = acquisition).
 - B2 Beschwerde: new row stören right below stornieren (look-alike words stay together, marked "Verwechslungsgefahr"); notebook order unchanged.
 - stornieren (B1, B2): note added, not to be confused with stören / die Störung (fault). Ahsan saw "Störungen am Aufzug?" on a lift sticker.
