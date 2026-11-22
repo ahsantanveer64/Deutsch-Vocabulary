@@ -605,7 +605,7 @@
    "id": "indem",
    "t": "indem / dadurch, dass (Modalsätze)",
    "hf": true,
-   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method? English: **by + -ing**. **indem** starts a Nebensatz (verb at the end). **dadurch, dass** means the same, split in two: **dadurch** stands in the main clause, **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ or **mithilfe** + Genitiv. Unlike ohne and statt, **indem never takes zu**, also with the same person.",
+   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method? English: **by + -ing**. **indem** starts a Nebensatz (verb at the end). **dadurch, dass** means the same, split in two: **dadurch** stands in the main clause, **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ (with the help of = **mithilfe**, see topic 5). Unlike ohne and statt, **indem never takes zu**, also with the same person.",
    "viz": {
     "boxes": [
      {
@@ -628,9 +628,9 @@
      },
      {
       "icon": "3",
-      "name": "durch / mithilfe",
-      "sub": "nur ein Nomen · by means of / with the help of",
-      "form": "durch + Akk · mithilfe + Gen",
+      "name": "durch + Akkusativ",
+      "sub": "nur ein Nomen · through, by means of",
+      "form": "durch + Akkusativ",
       "q": "Kurze Version ohne Verb.",
       "ex": "{k:Durch} die Automatisierung spare ich Zeit.",
       "sig": "Präposition"
@@ -675,9 +675,9 @@
    "flow": [
     {
      "q": "Folgt nur ein Nomen?",
-     "a": "durch + Akk / mithilfe + Gen",
-     "f": "Präposition",
-     "ex": "{k:Mithilfe} eines Mentors habe ich mich schnell eingearbeitet."
+     "a": "durch + Akkusativ",
+     "f": "Präposition (mit Hilfe von jemandem: mithilfe, Thema 5)",
+     "ex": "{k:Durch} regelmäßiges Üben lernt man schneller."
     },
     {
      "q": "Soll der Nebensatz einfach anschließen?",
@@ -726,7 +726,7 @@
      "sm": false
     },
     {
-     "cap": "Präpositionen (+ Nomen)",
+     "cap": "Präposition (+ Nomen)",
      "sub": "",
      "head": [
       "Präposition",
@@ -740,18 +740,6 @@
        "Akkusativ",
        "through, by means of",
        "**Durch die** Automatisierung sparen wir Zeit."
-      ],
-      [
-       "**mithilfe**",
-       "Genitiv",
-       "with the help of",
-       "**Mithilfe moderner** Technologien konnte das Problem gelöst werden."
-      ],
-      [
-       "**mithilfe von**",
-       "Dativ",
-       "with the help of",
-       "**Mithilfe von** Kollegen habe ich das Projekt beendet."
       ]
      ],
      "sm": false
@@ -779,18 +767,6 @@
       [
        "Er konnte seine Position stärken, **indem** er fundierte Argumente präsentierte.",
        "He was able to strengthen his position by presenting well-founded arguments."
-      ],
-      [
-       "**Mithilfe externer** Berater optimierte das Unternehmen seine Strategie.",
-       "With the help of external consultants the company optimised its strategy."
-      ],
-      [
-       "**Mithilfe von** algorithmischen Modellen lassen sich komplexe Prozesse simulieren.",
-       "With the help of algorithmic models, complex processes can be simulated."
-      ],
-      [
-       "**Mithilfe präziser** Daten ließ sich die Hypothese eindeutig bestätigen.",
-       "With the help of precise data the hypothesis could be clearly confirmed."
       ]
      ],
      "sm": false
@@ -821,7 +797,7 @@
       ],
       [
        "**ohne … zu / statt … zu**",
-       "with zu (Thema 5 und 6)",
+       "with zu (Thema 6 und 7)",
        "Er ging, **ohne** sich **zu** verabschieden."
       ],
       [
@@ -839,7 +815,6 @@
     "The **indem** clause can come first. Then the main clause starts with the **verb**: **Indem** man langsam fährt, **kann** man Benzin sparen.",
     "**indem ≠ in dem.** indem (one word) = by doing. in dem (two words) = in which: das Büro, **in dem** ich arbeite.",
     "**dadurch, dass** often also gives a **reason**, like weil: **Dadurch, dass** viele Kollegen krank sind, verzögert sich das Projekt. = **Weil** viele Kollegen krank sind, …",
-    "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** when there is no article: mithilfe **von** Freunden.",
     "Every indem-sentence can be rewritten with **dadurch, dass**, and often with **durch** + Nomen: indem wir automatisieren = dadurch, dass wir automatisieren = **durch** Automatisierung."
    ],
    "ex": [
@@ -847,11 +822,9 @@
     "Man kann {k:dadurch} Benzin sparen, {k:dass} man langsam {a:fährt}.",
     "Ich spare Zeit, {k:indem} ich den Prozess {a:automatisiere}.",
     "Die Regierung versuchte, die Krise zu bewältigen, {k:indem} sie umfassende Reformmaßnahmen {a:einleitete}.",
-    "Sie löste den Konflikt geschickt, {k:indem} sie einen diplomatischen Kompromiss {a:vorschlug}.",
-    "{k:Mithilfe von} Förderprogrammen konnten Start-ups wachsen."
+    "Sie löste den Konflikt geschickt, {k:indem} sie einen diplomatischen Kompromiss {a:vorschlug}."
    ],
    "fx": [
-    "**Mithilfe von den Bemühungen** → **Mithilfe der** Bemühungen (with an article, use the Genitiv).",
     "**Note:** dadurch is in the main clause and the comma comes before **dass**: Man kann **dadurch** Benzin sparen, **dass** …"
    ],
    "ubc": [
@@ -859,8 +832,7 @@
     "in dem",
     "dadurch",
     "dass",
-    "durch",
-    "mithilfe"
+    "durch"
    ],
    "ub": [
     [
@@ -878,10 +850,6 @@
     [
      "___ die Automatisierung sparen wir viel Zeit.",
      "**durch** (+ Akkusativ)"
-    ],
-    [
-     "___ externer Berater optimierte das Unternehmen seine Strategie.",
-     "**mithilfe** (+ Genitiv)"
     ],
     [
      "Das ist das Büro, ___ ich seit zwei Jahren arbeite.",
@@ -1048,7 +1016,7 @@
      ]
     },
     {
-     "t": "Sätze mit durch / mithilfe",
+     "t": "Sätze mit durch",
      "rows": [
       [
        "{k:Durch} die Automatisierung sparen wir jede Woche zehn Stunden.",
@@ -1061,24 +1029,24 @@
        "durch + Akkusativ"
       ],
       [
-       "{k:Mithilfe} moderner Technologien konnte das Problem gelöst werden.",
-       "With the help of modern technologies the problem could be solved.",
-       "mithilfe + Genitiv"
-      ],
-      [
-       "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet.",
-       "With the help of a mentor he settled in quickly.",
-       "mithilfe + Genitiv"
-      ],
-      [
-       "{k:Mithilfe von} Kollegen habe ich das Projekt rechtzeitig beendet.",
-       "With the help of colleagues I finished the project on time.",
-       "mithilfe von + Dativ"
-      ],
-      [
        "{k:Durch} eine bessere Planung {a:hätten} wir den Engpass vermeiden können.",
        "With better planning we could have avoided the bottleneck.",
        "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "{k:Durch} die Schulung {a:können} neue Kollegen schneller selbstständig arbeiten.",
+       "Through the training, new colleagues can work independently sooner.",
+       "Modalverb"
+      ],
+      [
+       "{k:Durch} den Umzug in die Cloud wurden die Kosten deutlich {p:gesenkt}.",
+       "Moving to the cloud reduced costs significantly.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "{k:Durch} einen Fehler im Update ist der Server {p:ausgefallen}.",
+       "The server went down because of a bug in the update (durch = cause).",
+       "Partizip II (Perfekt)"
       ]
      ]
     }
@@ -1086,6 +1054,337 @@
   },
   {
    "no": "5",
+   "id": "mithilfe",
+   "t": "mithilfe + Genitiv / mithilfe von + Dativ",
+   "hf": true,
+   "s": "**mithilfe** = with the help of, by means of. Like durch it answers **Wie? Wodurch?**, but only with a **noun**, never with a verb. **mithilfe + Genitiv** when the noun has an article or an adjective (mithilfe **der** Daten, mithilfe **moderner** Technologien). **mithilfe von + Dativ** when there is no article or adjective, so the Genitiv cannot be seen (mithilfe **von** Kollegen). Also correct: **mit Hilfe**.",
+   "viz": {
+    "boxes": [
+     {
+      "icon": "G",
+      "name": "mithilfe + Genitiv",
+      "sub": "mit Artikel oder Adjektiv",
+      "form": "mithilfe der / des / eines / -er",
+      "q": "Der Genitiv ist sichtbar.",
+      "ex": "{k:Mithilfe} {o:der neuen Software} sparen wir Zeit.",
+      "sig": "der Daten · eines Mentors · moderner Technologien"
+     },
+     {
+      "icon": "D",
+      "name": "mithilfe von + Dativ",
+      "sub": "ohne Artikel, ohne Adjektiv",
+      "form": "mithilfe von + Nomen",
+      "q": "Der Genitiv wäre unsichtbar, deshalb von.",
+      "ex": "{k:Mithilfe von} {o:Kollegen} habe ich das Projekt beendet.",
+      "sig": "von Kollegen · von Freunden · von Excel"
+     }
+    ],
+    "legend": [
+     [
+      "k",
+      "mithilfe / mithilfe von",
+      ""
+     ],
+     [
+      "o",
+      "Nomen (auf den Kasus achten)",
+      ""
+     ]
+    ]
+   },
+   "cmp": {
+    "title": "Genitiv oder von + Dativ?",
+    "legend": [
+     [
+      "o",
+      "das Nomen nach mithilfe"
+     ]
+    ],
+    "rows": [
+     {
+      "ex": "{k:Mithilfe} {o:der Logdateien} hat die IT den Fehler gefunden.",
+      "why": "Artikel **der** → **Genitiv**."
+     },
+     {
+      "ex": "{k:Mithilfe} {o:moderner Technologien} wurde die Produktion verdoppelt.",
+      "why": "Kein Artikel, aber ein Adjektiv mit Genitiv-Endung **-er** → **Genitiv**."
+     },
+     {
+      "ex": "{k:Mithilfe von} {o:Kollegen} habe ich das Projekt beendet.",
+      "why": "Kein Artikel, kein Adjektiv: der Genitiv wäre nicht zu sehen → **von + Dativ**."
+     },
+     {
+      "ex": "{x:Mithilfe von den Bemühungen} → {k:Mithilfe} {o:der Bemühungen}",
+      "why": "Mit Artikel nicht **von** nehmen, sondern den **Genitiv** (Fehler aus dem Heft)."
+     }
+    ]
+   },
+   "flow": [
+    {
+     "q": "Hat das Nomen einen Artikel (der, des, eines …)?",
+     "a": "mithilfe + Genitiv",
+     "f": "mithilfe der / des / eines",
+     "ex": "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet."
+    },
+    {
+     "q": "Kein Artikel, aber ein Adjektiv davor?",
+     "a": "mithilfe + Genitiv",
+     "f": "Adjektiv auf -er (Plural)",
+     "ex": "{k:Mithilfe} präziser Daten wurde die Hypothese bestätigt."
+    },
+    {
+     "q": "Nur das Nomen (Plural ohne Artikel, Name)?",
+     "a": "mithilfe von + Dativ",
+     "f": "von + Nomen",
+     "ex": "{k:Mithilfe von} Videos kann man die Aussprache üben."
+    }
+   ],
+   "tables": [
+    {
+     "cap": "Regel",
+     "sub": "",
+     "head": [
+      "Form",
+      "Wann?",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**mithilfe** + Genitiv",
+       "mit Artikel",
+       "**Mithilfe der** neuen Software sparen wir Zeit."
+      ],
+      [
+       "**mithilfe** + Genitiv",
+       "Adjektiv ohne Artikel (Plural: -er)",
+       "**Mithilfe moderner** Technologien konnte das Problem gelöst werden."
+      ],
+      [
+       "**mithilfe von** + Dativ",
+       "kein Artikel, kein Adjektiv",
+       "**Mithilfe von** Kollegen habe ich das Projekt beendet."
+      ],
+      [
+       "**mit** + Possessiv + **Hilfe**",
+       "bei Personen als Pronomen",
+       "**Mit ihrer Hilfe** habe ich die Prüfung bestanden."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Im Beruf",
+     "sub": "",
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "**Mithilfe externer** Berater optimierte das Unternehmen seine Strategie.",
+       "With the help of external consultants the company optimised its strategy."
+      ],
+      [
+       "**Mithilfe von** algorithmischen Modellen lassen sich komplexe Prozesse simulieren.",
+       "With the help of algorithmic models, complex processes can be simulated."
+      ],
+      [
+       "**Mithilfe präziser** Daten ließ sich die Hypothese eindeutig bestätigen.",
+       "With the help of precise data the hypothesis could be clearly confirmed."
+      ]
+     ]
+    },
+    {
+     "cap": "mithilfe oder durch?",
+     "sub": "",
+     "head": [
+      "Wort",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**mithilfe**",
+       "with the help of (ein Mittel, eine Person hilft)",
+       "**Mithilfe eines** Tutors habe ich gelernt."
+      ],
+      [
+       "**durch**",
+       "through, by means of; auch Grund (because of)",
+       "**Durch** regelmäßiges Üben … · **Durch einen** Fehler ist der Server ausgefallen."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 1,
+   "exn": 3,
+   "pts": [
+    "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** when there is no article: mithilfe **von** Freunden.",
+    "**Spelling:** mithilfe (one word) and mit Hilfe (two words) are both correct.",
+    "For a **person as a pronoun**, say **mit seiner / ihrer Hilfe**, not mithilfe von ihm."
+   ],
+   "ex": [
+    "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet.",
+    "{k:Mithilfe} moderner Technologien konnte das Problem gelöst werden.",
+    "{k:Mithilfe von} Kollegen habe ich das Projekt rechtzeitig beendet.",
+    "{k:Mithilfe von} Förderprogrammen konnten Start-ups wachsen."
+   ],
+   "fx": [
+    "**Mithilfe von den Bemühungen** → **Mithilfe der** Bemühungen (with an article, use the Genitiv)."
+   ],
+   "ubc": [
+    "mithilfe",
+    "mithilfe von",
+    "der",
+    "des",
+    "eines"
+   ],
+   "ub": [
+    [
+     "___ externer Berater optimierte das Unternehmen seine Strategie.",
+     "**mithilfe** (Adjektiv externer = Genitiv)"
+    ],
+    [
+     "___ Kollegen habe ich das Projekt beendet.",
+     "**mithilfe von** (kein Artikel, kein Adjektiv)"
+    ],
+    [
+     "Mithilfe ___ neuen Software sparen wir Zeit.",
+     "**der** (die Software → Genitiv: der)"
+    ],
+    [
+     "Mithilfe ___ Mentors hat er sich schnell eingearbeitet.",
+     "**eines** (ein Mentor → Genitiv: eines Mentors)"
+    ],
+    [
+     "Mithilfe ___ Bemühungen aller Kollegen wurde das Ziel erreicht.",
+     "**der** (nicht: von den Bemühungen)"
+    ],
+    [
+     "___ Freunden habe ich eine Wohnung gefunden.",
+     "**mithilfe von**"
+    ],
+    [
+     "Mithilfe ___ Chatbots beantworten wir einfache Kundenfragen.",
+     "**des** (der Chatbot → Genitiv: des Chatbots)"
+    ]
+   ],
+   "exsets": [
+    {
+     "t": "Sätze mit mithilfe + Genitiv",
+     "rows": [
+      [
+       "{k:Mithilfe} eines Übersetzungstools {a:können} wir die Verträge schneller prüfen.",
+       "With the help of a translation tool we can check the contracts faster.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe} der neuen Software {a:müssen} wir die Daten nicht mehr manuell eingeben.",
+       "With the new software we no longer have to enter the data manually.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe} einer Checkliste {a:soll} sich jeder neue Mitarbeiter schnell zurechtfinden.",
+       "With the help of a checklist every new employee should find their way quickly.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe} eines Mentors hat er sich schnell {p:eingearbeitet}.",
+       "With the help of a mentor he settled in quickly.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe} moderner Technologien haben wir die Produktion {p:verdoppelt}.",
+       "With the help of modern technologies we doubled production.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe} der Logdateien hat die IT den Fehler {p:gefunden}.",
+       "With the help of the log files, IT found the bug.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe} präziser Daten wurde die Hypothese eindeutig {p:bestätigt}.",
+       "With the help of precise data the hypothesis was clearly confirmed.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "{k:Mithilfe} externer Berater wurde die Strategie {p:optimiert}.",
+       "With the help of external consultants the strategy was optimised.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "{k:Mithilfe} eines besseren Tools {a:hätten} wir das Projekt früher abschließen können.",
+       "With a better tool we could have finished the project earlier.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "{k:Mithilfe} eines Dolmetschers {a:wäre} das Gespräch viel einfacher gewesen.",
+       "With the help of an interpreter the conversation would have been much easier.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit mithilfe von + Dativ",
+     "rows": [
+      [
+       "{k:Mithilfe von} Kollegen {a:konnte} ich das Projekt rechtzeitig beenden.",
+       "With the help of colleagues I was able to finish the project on time.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe von} Videos {a:kann} man die Aussprache gut üben.",
+       "With the help of videos you can practise pronunciation well.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe von} Freunden {a:will} sie eine Wohnung in Frankfurt finden.",
+       "With the help of friends she wants to find a flat in Frankfurt.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe von} Förderprogrammen sind viele Start-ups {p:gewachsen}.",
+       "With the help of funding programmes many start-ups have grown.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe von} Excel habe ich die Daten {p:analysiert}.",
+       "I analysed the data with Excel.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe von} KI hat das Team einfache Antworten {p:automatisiert}.",
+       "With the help of AI the team automated simple answers.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe von} Sensoren wird die Temperatur im Serverraum {p:überwacht}.",
+       "The temperature in the server room is monitored with sensors.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "{k:Mithilfe von} Algorithmen wurden komplexe Prozesse {p:simuliert}.",
+       "Complex processes were simulated with the help of algorithms.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "{k:Mithilfe von} Experten {a:hätte} man den Fehler früher entdeckt.",
+       "With the help of experts the error would have been found earlier.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "{k:Mithilfe von} Kollegen {a:wäre} die Migration schneller gegangen.",
+       "With the help of colleagues the migration would have gone faster.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "no": "6",
    "id": "ohne",
    "t": "ohne … zu / ohne dass",
    "hf": true,
@@ -1487,7 +1786,7 @@
    ]
   },
   {
-   "no": "6",
+   "no": "7",
    "id": "statt",
    "t": "(an)statt … zu / (an)statt dass / stattdessen",
    "hf": true,
@@ -1951,9 +2250,10 @@
    ]
   ],
   [
-   "indem, ohne, statt",
+   "indem, mithilfe, ohne, statt",
    [
     "indem",
+    "mithilfe",
     "ohne",
     "statt"
    ]
