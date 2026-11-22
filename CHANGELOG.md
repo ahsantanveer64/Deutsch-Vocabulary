@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-22
+- Grammatik boxes: the line under each box title (e.g. "mit Artikelwort (immer) oder Adjektiv") and the short explanation are now dark and bold enough to read, not light grey.
 - B2 Grammatik topic 5: mithilfe + Genitiv also with possessive and kein- articles (meines Managers, meiner Chefin, keiner …): box, rule, path, a comparison example, one new gap (meines) and two sentences.
 - B2 Grammatik list grouped: PASSIV (1 to 3) and MODALSÄTZE (4 to 7), with short titles (also in the phone menu); topic 4 title without "(Modalsätze)". Removed duplicates of the teacher lists ("Mehr Beispiele", "Im Beruf" rows) and the one-row table "Präposition (+ Nomen)" in topic 4.
 - B2 Grammatik topic 4: meanings as the teacher gives them: indem = by doing, by means of (Mittel); dadurch, dass = as a result of, sometimes weil. Boxes, rule, path and the comparison (new example: Bürgermeister, dadurch, dass = weil) updated.
