@@ -2567,6 +2567,405 @@
     }
    ],
    "ts": "(an)statt / stattdessen"
+  },
+  {
+   "no": "8",
+   "id": "ohnezu",
+   "t": "Infinitiv ohne zu",
+   "ts": "Infinitiv ohne zu",
+   "s": "Most verbs take **zu + Infinitiv** (versuchen, vorhaben, anfangen, vergessen, Lust haben …). After the verbs below there is **no zu**: the Infinitiv stands alone at the end. A few verbs allow both, and a few look similar but **need zu**. Every rule here is checked in the Duden entry of the verb.",
+   "tables": [
+    {
+     "cap": "Nie mit zu",
+     "sub": "",
+     "head": [
+      "Verb",
+      "Beispiel",
+      "English"
+     ],
+     "rows": [
+      [
+       "**Modalverben**: dürfen, können, mögen / möchten, müssen, sollen, wollen",
+       "Ich **muss** heute länger **arbeiten**.",
+       "I have to work longer today."
+      ],
+      [
+       "**werden** (Futur, Vermutung)",
+       "Wir **werden** das Update morgen **installieren**.",
+       "We will install the update tomorrow."
+      ],
+      [
+       "**würde** (Konjunktiv II)",
+       "Ich **würde** gern im Homeoffice **arbeiten**.",
+       "I would like to work from home."
+      ],
+      [
+       "**lassen**",
+       "Ich **lasse** meinen Laptop von der IT **prüfen**.",
+       "I am having my laptop checked by IT."
+      ],
+      [
+       "**bleiben** + sitzen, stehen, liegen",
+       "Bitte **bleiben** Sie nach dem Meeting kurz **sitzen**.",
+       "Please stay seated for a moment after the meeting."
+      ],
+      [
+       "**gehen** + essen, einkaufen, schlafen, schwimmen …",
+       "Wir **gehen** in der Mittagspause **essen**.",
+       "We go out to eat at lunch."
+      ],
+      [
+       "**hören, sehen**",
+       "Ich **höre** den Kollegen nebenan **telefonieren**. · Ich **sehe** den Chef **kommen**.",
+       "I hear my colleague next door on the phone. · I see the boss coming."
+      ],
+      [
+       "**fühlen, spüren**",
+       "Vor der Präsentation **spürte** er sein Herz schneller **schlagen**.",
+       "Before the presentation he felt his heart beat faster."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Mit oder ohne zu (beides richtig)",
+     "sub": "",
+     "head": [
+      "Verb",
+      "ohne zu",
+      "mit zu"
+     ],
+     "rows": [
+      [
+       "**helfen**",
+       "Er **hilft** mir **aufräumen**.",
+       "Er **hilft** mir, die alten Tickets **zu schließen**."
+      ],
+      [
+       "**lernen**",
+       "Ich **lerne** das neue Tool **bedienen**.",
+       "Ich **lerne**, das neue Tool **zu bedienen**."
+      ],
+      [
+       "**lehren**",
+       "Sie **lehrt** die Azubis **programmieren**.",
+       "(seltener) Sie **lehrt** die Azubis, sauberen Code **zu schreiben**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Achtung: hier steht zu",
+     "sub": "",
+     "head": [
+      "Verb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**haben** + zu",
+       "= müssen",
+       "Ich **habe** heute noch drei Tickets **zu bearbeiten**."
+      ],
+      [
+       "**sein** + zu",
+       "= können / müssen + Passiv",
+       "Das Formular **ist** bis Freitag **auszufüllen**."
+      ],
+      [
+       "**es bleibt** … zu",
+       "= man muss noch …",
+       "Es **bleibt abzuwarten**, ob das Update hilft."
+      ],
+      [
+       "**scheinen**",
+       "= wirken, aussehen wie",
+       "Der Server **scheint** wieder **zu laufen**."
+      ],
+      [
+       "**brauchen** (nicht / nur)",
+       "= nicht müssen",
+       "Du **brauchst** heute nicht ins Büro **zu kommen**. (umgangssprachlich auch ohne zu)"
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Typische Fehler",
+     "sub": "",
+     "head": [
+      "Falsch",
+      "Richtig",
+      "Warum"
+     ],
+     "rows": [
+      [
+       "Ich muss heute länger zu arbeiten.",
+       "Ich muss heute länger **arbeiten**.",
+       "Modalverb: kein zu."
+      ],
+      [
+       "Ich werde dich morgen anzurufen.",
+       "Ich werde dich morgen **anrufen**.",
+       "Futur mit werden: kein zu, auch kein zu in der Mitte."
+      ],
+      [
+       "Ich würde gern im Team zu arbeiten.",
+       "Ich würde gern im Team **arbeiten**.",
+       "würde + Infinitiv: kein zu."
+      ],
+      [
+       "Ich lasse das Passwort zurückzusetzen.",
+       "Ich lasse das Passwort **zurücksetzen**.",
+       "lassen: kein zu."
+      ],
+      [
+       "Wir gehen heute Mittag zu essen.",
+       "Wir gehen heute Mittag **essen**.",
+       "gehen + Infinitiv: kein zu."
+      ],
+      [
+       "Ich habe noch viel erledigen.",
+       "Ich habe noch viel **zu erledigen**.",
+       "haben im Sinn von müssen braucht zu."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 1,
+   "pts": [
+    "**Separable verbs** too: no zu in the middle: Ich muss dich **anrufen** (not anzurufen).",
+    "**Perfekt with modal verbs**: the Infinitiv replaces the Partizip II: Ich **habe** nicht früher **kommen können**. (Duden: konnte, hat … können)",
+    "**hören, helfen** in the Perfekt: both forms are correct (Duden): Ich habe ihn kommen **hören** / **gehört**. Sie hat ihm suchen **helfen** / **geholfen**. With **sehen**, gesehen is rare: Ich habe sie gehen **sehen**.",
+    "**lehren** with zu is rarer than without (Duden).",
+    "**brauchen** needs zu in standard German, mostly with nicht or nur: Du brauchst nicht **zu** warten. Without zu is colloquial (Duden).",
+    "**All other verbs** take zu + Infinitiv: versuchen, vorhaben, anfangen, aufhören, vergessen, Lust haben, es ist wichtig …"
+   ],
+   "ex": [
+    "Ich {a:muss} heute länger {p:arbeiten}.",
+    "Ich {a:lasse} meinen Laptop von der IT {p:prüfen}.",
+    "Ich {a:habe} heute noch drei Tickets {p:zu bearbeiten}."
+   ],
+   "exn": 3,
+   "ubc": [
+    "zu",
+    "kein zu"
+   ],
+   "ub": [
+    [
+     "Ich muss heute länger ___ arbeiten.",
+     "**kein zu** (Modalverb)"
+    ],
+    [
+     "Ich versuche, den Fehler ___ finden.",
+     "**zu** (versuchen)"
+    ],
+    [
+     "Wir werden das Update morgen ___ installieren.",
+     "**kein zu** (Futur mit werden)"
+    ],
+    [
+     "Ich habe heute noch drei Tickets ___ bearbeiten.",
+     "**zu** (haben = müssen)"
+    ],
+    [
+     "Ich lasse meinen Laptop ___ reparieren.",
+     "**kein zu** (lassen)"
+    ],
+    [
+     "Wir gehen in der Mittagspause ___ essen.",
+     "**kein zu** (gehen)"
+    ],
+    [
+     "Der Server scheint wieder ___ laufen.",
+     "**zu** (scheinen)"
+    ],
+    [
+     "Ich sehe den Chef ___ kommen.",
+     "**kein zu** (sehen)"
+    ],
+    [
+     "Ich würde gern im Homeoffice ___ arbeiten.",
+     "**kein zu** (würde)"
+    ],
+    [
+     "Du brauchst heute nicht ins Büro ___ kommen.",
+     "**zu** (brauchen, Standarddeutsch)"
+    ],
+    [
+     "Es ist wichtig, regelmäßig Backups ___ machen.",
+     "**zu** (es ist wichtig)"
+    ],
+    [
+     "Bitte bleiben Sie kurz ___ sitzen.",
+     "**kein zu** (bleiben + sitzen)"
+    ]
+   ],
+   "viz": {
+    "boxes": [
+     {
+      "icon": "1",
+      "name": "kein zu",
+      "sub": "Modalverben · werden · würde · lassen · bleiben · gehen · hören · sehen · fühlen · spüren",
+      "form": "Verb … + Infinitiv am Ende",
+      "q": "Nur der Infinitiv, ohne zu.",
+      "ex": "Ich {a:lasse} meinen Laptop {p:prüfen}.",
+      "sig": "Infinitiv ohne zu"
+     },
+     {
+      "icon": "2",
+      "name": "mit oder ohne zu",
+      "sub": "helfen · lernen · lehren",
+      "form": "beides richtig",
+      "q": "lehren mit zu ist seltener.",
+      "ex": "Ich {a:lerne} das Tool {p:bedienen}. · Ich {a:lerne}, das Tool {p:zu bedienen}.",
+      "sig": "beides"
+     },
+     {
+      "icon": "3",
+      "name": "immer zu",
+      "sub": "haben (= müssen) · sein (= können / müssen) · scheinen · brauchen · alle anderen Verben",
+      "form": "zu + Infinitiv am Ende",
+      "q": "brauchen ohne zu ist umgangssprachlich.",
+      "ex": "Ich {a:habe} noch drei Tickets {p:zu bearbeiten}.",
+      "sig": "zu + Infinitiv"
+     }
+    ],
+    "legend": [
+     [
+      "a",
+      "Verb, das die Regel bestimmt",
+      ""
+     ],
+     [
+      "p",
+      "Infinitiv",
+      ""
+     ]
+    ]
+   },
+   "cmp": {
+    "title": "Gleiche Bedeutung, andere Regel",
+    "legend": [
+     [
+      "a",
+      "Verb, das die Regel bestimmt"
+     ],
+     [
+      "p",
+      "Infinitiv"
+     ]
+    ],
+    "rows": [
+     {
+      "ex": "Du {a:musst} nicht ins Büro {p:kommen}.",
+      "why": "**müssen** ist ein Modalverb: **kein zu**."
+     },
+     {
+      "ex": "Du {a:brauchst} nicht ins Büro {p:zu kommen}.",
+      "why": "**brauchen** (= nicht müssen): **mit zu**. Ohne zu ist umgangssprachlich (Duden)."
+     },
+     {
+      "ex": "Bitte {a:bleiben} Sie kurz {p:sitzen}.",
+      "why": "**bleiben** + sitzen / stehen / liegen: **kein zu**."
+     },
+     {
+      "ex": "Es {a:bleibt} {p:abzuwarten}, ob das Update hilft.",
+      "why": "**es bleibt … zu** (= man muss noch abwarten): **mit zu** (Duden)."
+     }
+    ]
+   },
+   "flow": [
+    {
+     "q": "Modalverb, werden, würde oder lassen?",
+     "a": "kein zu",
+     "f": "Infinitiv am Ende",
+     "ex": "Wir {a:werden} das Update morgen {p:installieren}."
+    },
+    {
+     "q": "bleiben, gehen, hören, sehen, fühlen oder spüren?",
+     "a": "kein zu",
+     "f": "Infinitiv am Ende",
+     "ex": "Wir {a:gehen} in der Mittagspause {p:essen}."
+    },
+    {
+     "q": "helfen, lernen oder lehren?",
+     "a": "mit oder ohne zu",
+     "f": "beides richtig",
+     "ex": "Er {a:hilft} mir {p:aufräumen}."
+    },
+    {
+     "q": "haben (= müssen), sein (= können / müssen), scheinen, brauchen?",
+     "a": "zu + Infinitiv",
+     "f": "zu am Ende",
+     "ex": "Das Formular {a:ist} bis Freitag {p:auszufüllen}."
+    },
+    {
+     "q": "Ein anderes Verb (versuchen, vorhaben, vergessen …)?",
+     "a": "zu + Infinitiv",
+     "f": "zu am Ende",
+     "ex": "Ich {a:versuche}, den Fehler {p:zu finden}."
+    }
+   ],
+   "exsets": [
+    {
+     "t": "Mehr Beispiele im Beruf",
+     "rows": [
+      [
+       "Wir {a:dürfen} keine privaten Daten auf dem Firmenlaptop {p:speichern}.",
+       "We are not allowed to store private data on the company laptop.",
+       "Modalverb"
+      ],
+      [
+       "Ich {a:habe} das Problem gestern nicht {p:lösen können}.",
+       "I wasn't able to solve the problem yesterday.",
+       "Modalverb (Perfekt)"
+      ],
+      [
+       "Der Kunde {a:wird} wohl noch im Meeting {p:sein}.",
+       "The customer is probably still in the meeting.",
+       "werden (Vermutung)"
+      ],
+      [
+       "An deiner Stelle {a:würde} ich das Ticket {p:eskalieren}.",
+       "If I were you, I would escalate the ticket.",
+       "Konjunktiv II"
+      ],
+      [
+       "Wir {a:lassen} die Daten jede Nacht automatisch {p:sichern}.",
+       "We have the data backed up automatically every night.",
+       "lassen"
+      ],
+      [
+       "Ich {a:habe} ihn gestern lange {p:telefonieren hören}.",
+       "I heard him on the phone for a long time yesterday.",
+       "hören (Perfekt)"
+      ],
+      [
+       "Nach der Arbeit {a:gehen} wir noch {p:einkaufen}.",
+       "After work we still go shopping.",
+       "gehen"
+      ],
+      [
+       "Die Azubis {a:lernen} gerade {p:programmieren}.",
+       "The trainees are learning to program right now.",
+       "lernen"
+      ],
+      [
+       "Das Problem {a:ist} leicht {p:zu lösen}.",
+       "The problem is easy to solve.",
+       "sein + zu"
+      ],
+      [
+       "Der Fehler {a:scheint} im Netzwerk {p:zu liegen}.",
+       "The error seems to be in the network.",
+       "scheinen + zu"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "categories": [
@@ -2585,6 +2984,12 @@
     "mithilfe",
     "ohne",
     "statt"
+   ]
+  ],
+  [
+   "Infinitiv",
+   [
+    "ohnezu"
    ]
   ]
  ]

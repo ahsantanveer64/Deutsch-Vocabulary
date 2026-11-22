@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-11-23
+- B2 Grammatik: new group "Infinitiv" with topic 8 "Infinitiv ohne zu": verbs that never take zu (Modalverben, werden, würde, lassen, bleiben, gehen, hören, sehen, fühlen, spüren), verbs with or without zu (helfen, lernen, lehren), look-alikes that need zu (haben, sein, es bleibt, scheinen, brauchen), typical mistakes, Übung. Rules checked in each verb's Duden entry.
+
 ## 2026-11-22
 - Full check (Wiktionary, Duden, LanguageTool): fixed B2 J9 "das Feld" example quote („Status“), B1 Kap. 4 "Fortbildung" example to Cloud-Computing (Duden), B2 Grammatik ohne dass example to "bemerkten" (matches "lief").
 - Topic 5 boxes both say how they work with an adjective: Genitiv -er (mithilfe moderner Technologien), von + Dativ -en (mithilfe von modernen Geräten).
