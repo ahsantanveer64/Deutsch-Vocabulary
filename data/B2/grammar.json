@@ -1102,17 +1102,17 @@
    "id": "mithilfe",
    "t": "mithilfe + Genitiv / mithilfe von + Dativ",
    "hf": true,
-   "s": "**mithilfe** = with the help of, by means of. Like durch it answers **Wie? Wodurch?**, but only with a **noun**, never with a verb. With an **article** (der, des, eines): always **mithilfe + Genitiv** (mithilfe **der** Daten, not von den Daten). **Without an article** both are used: **mithilfe + Genitiv** (mithilfe **moderner** Technologien) or **mithilfe von + Dativ** (mithilfe **von** modernen Geräten). With only the noun, use **von** (mithilfe **von** Kollegen). Also correct: **mit Hilfe**.",
+   "s": "**mithilfe** = with the help of, by means of. Like durch it answers **Wie? Wodurch?**, but only with a **noun**, never with a verb. With an **article word** (der, des, eines, meines, meiner, keiner, dieses …): always **mithilfe + Genitiv** (mithilfe **der** Daten, mithilfe **meines** Managers; not von den Daten, not von meinem Manager). **Without an article** both are used: **mithilfe + Genitiv** (mithilfe **moderner** Technologien) or **mithilfe von + Dativ** (mithilfe **von** modernen Geräten). With only the noun, use **von** (mithilfe **von** Kollegen). Also correct: **mit Hilfe**.",
    "viz": {
     "boxes": [
      {
       "icon": "G",
       "name": "mithilfe + Genitiv",
-      "sub": "mit Artikel (immer) oder Adjektiv",
-      "form": "mithilfe der / des / eines / -er",
+      "sub": "mit Artikelwort (immer) oder Adjektiv",
+      "form": "mithilfe der / des / eines / meines / meiner / keiner / -er",
       "q": "Der Genitiv ist sichtbar.",
       "ex": "{k:Mithilfe} {o:der neuen Software} sparen wir Zeit.",
-      "sig": "der Daten · eines Mentors · moderner Technologien"
+      "sig": "der Daten · eines Mentors · meines Managers · meiner Chefin · moderner Technologien"
      },
      {
       "icon": "D",
@@ -1151,6 +1151,10 @@
       "why": "Artikel **der** → **Genitiv**."
      },
      {
+      "ex": "{k:Mithilfe} {o:meines Managers} habe ich das Projekt rechtzeitig abgeschlossen.",
+      "why": "Possessivartikel **meines** (der Manager → des Managers) → **Genitiv**. Nicht: mithilfe von meinem Manager."
+     },
+     {
       "ex": "{k:Mithilfe} {o:moderner Technologien} wurde die Produktion verdoppelt.",
       "why": "Kein Artikel, Adjektiv mit Genitiv-Endung **-er** → **Genitiv**. Auch möglich: mithilfe **von** modernen Technologien (Dativ)."
      },
@@ -1166,9 +1170,9 @@
    },
    "flow": [
     {
-     "q": "Hat das Nomen einen Artikel (der, des, eines …)?",
+     "q": "Hat das Nomen ein Artikelwort (der, des, eines, meines, meiner, keiner …)?",
      "a": "mithilfe + Genitiv",
-     "f": "mithilfe der / des / eines",
+     "f": "mithilfe der / des / eines / meines …",
      "ex": "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet."
     },
     {
@@ -1196,8 +1200,8 @@
      "rows": [
       [
        "**mithilfe** + Genitiv",
-       "mit Artikel",
-       "**Mithilfe der** neuen Software sparen wir Zeit."
+       "mit Artikelwort: der, des, eines, meines, meiner, keiner, dieses …",
+       "**Mithilfe der** neuen Software sparen wir Zeit. · **Mithilfe meines** Managers …"
       ],
       [
        "**mithilfe** + Genitiv **oder** **mithilfe von** + Dativ",
@@ -1274,7 +1278,8 @@
     "mithilfe von",
     "der",
     "des",
-    "eines"
+    "eines",
+    "meines"
    ],
    "ub": [
     [
@@ -1292,6 +1297,10 @@
     [
      "Mithilfe ___ Mentors hat er sich schnell eingearbeitet.",
      "**eines** (ein Mentor → Genitiv: eines Mentors)"
+    ],
+    [
+     "Mithilfe ___ Managers habe ich das Projekt abgeschlossen.",
+     "**meines** (mein Manager → Genitiv: meines Managers)"
     ],
     [
      "Mithilfe ___ Bemühungen aller Kollegen wurde das Ziel erreicht.",
@@ -1408,6 +1417,16 @@
       [
        "{k:Mithilfe} einer Checkliste {a:soll} sich jeder neue Mitarbeiter schnell zurechtfinden.",
        "With the help of a checklist every new employee should find their way quickly.",
+       "Modalverb"
+      ],
+      [
+       "{k:Mithilfe} meines Managers habe ich das Projekt rechtzeitig {p:abgeschlossen}.",
+       "With the help of my manager I finished the project on time.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Mithilfe} meiner Chefin {a:konnte} ich die Probezeit gut bestehen.",
+       "With the help of my boss I was able to pass my probation period well.",
        "Modalverb"
       ],
       [

@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-22
+- B2 Grammatik topic 5: mithilfe + Genitiv also with possessive and kein- articles (meines Managers, meiner Chefin, keiner …): box, rule, path, a comparison example, one new gap (meines) and two sentences.
 - B2 Grammatik list grouped: PASSIV (1 to 3) and MODALSÄTZE (4 to 7), with short titles (also in the phone menu); topic 4 title without "(Modalsätze)". Removed duplicates of the teacher lists ("Mehr Beispiele", "Im Beruf" rows) and the one-row table "Präposition (+ Nomen)" in topic 4.
 - B2 Grammatik topic 4: meanings as the teacher gives them: indem = by doing, by means of (Mittel); dadurch, dass = as a result of, sometimes weil. Boxes, rule, path and the comparison (new example: Bürgermeister, dadurch, dass = weil) updated.
 - B2 Grammatik: all 73 example sentences from the teacher's PDF "Modalsätze" (27 pages) added as "Alle Sätze aus dem Unterricht" in topics 4 (indem / dadurch, dass: 12), 5 (mithilfe: 16), 6 (ohne: 19) and 7 (statt: 26), in the PDF's order, with the teacher's English, audio and tags (aus dem Unterricht / korrigiert / besser mit zu). The old tables "Beispiele aus dem Unterricht" in 6 and 7 are replaced by these complete lists. mithilfe rule softened: without an article both Genitiv and von + Dativ are used (teacher: mithilfe von modernen Geräten).
