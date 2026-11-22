@@ -1108,18 +1108,18 @@
      {
       "icon": "G",
       "name": "mithilfe + Genitiv",
-      "sub": "mit Artikelwort (immer) oder Adjektiv",
+      "sub": "mit Artikelwort: immer · mit Adjektiv ohne Artikel: möglich",
       "form": "mithilfe der / des / eines / meines / meiner / keiner / -er",
-      "q": "Der Genitiv ist sichtbar.",
+      "q": "Mit Adjektiv: Endung -er (mithilfe moderner Technologien). Mit Artikelwort ist der Genitiv Pflicht.",
       "ex": "{k:Mithilfe} {o:der neuen Software} sparen wir Zeit.",
       "sig": "der Daten · eines Mentors · meines Managers · meiner Chefin · moderner Technologien"
      },
      {
       "icon": "D",
       "name": "mithilfe von + Dativ",
-      "sub": "ohne Artikel",
+      "sub": "ohne Artikel · auch mit Adjektiv",
       "form": "mithilfe von + Nomen",
-      "q": "Ohne Artikel immer möglich; nötig, wenn nur das Nomen steht.",
+      "q": "Mit Adjektiv: Endung -en (mithilfe von modernen Geräten). Nötig, wenn nur das Nomen steht.",
       "ex": "{k:Mithilfe von} {o:Kollegen} habe ich das Projekt beendet.",
       "sig": "von Kollegen · von modernen Geräten · von Excel"
      }
