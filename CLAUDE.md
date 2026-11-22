@@ -25,6 +25,7 @@ A GitHub Action (`.github/workflows/build.yml`) also rebuilds and checks on ever
 - **Look-alike words** (stornieren / stören): add the look-alike as a new row directly below the notebook word (order value + 0.5), note starting with "Verwechslungsgefahr:". Never reorder the notebook.
 - **Nouns** with article and plural; **verbs** with Präsens (er-form), Präteritum, Perfekt with hat/ist; reflexive and fixed prepositions marked.
 - Accuracy first: "there should be no mistake". When unsure about a form or meaning, check and say so.
+- **Check every grammar rule, meaning or form in a dictionary before stating it** (Ahsan): dict.cc first, then Duden or Langenscheidt. Never from memory, forums or blog posts. If the dictionary cannot be opened, say so instead of guessing. Do not state a rule more strictly than the dictionary does (example: mithilfe von + Dativ is also correct with an adjective, as in the teacher's "mithilfe von modernen Geräten").
 - Bookmark stars are dark blue and stored per book (`wb-stars-B1`, `-B2`, `-C1`).
 - Home page: the footer "Total" counts every word once across all books (no Synonyme/Präpositionen copies). The build computes it.
 
