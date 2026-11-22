@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-22
+- B2 Grammatik topic 7 ((an)statt … zu / (an)statt dass / stattdessen) in the visual layout: three boxes (zu + Infinitiv, dass + Verb am Ende, stattdessen + Verb auf Position 2), a contrast "anstatt dass oder stattdessen? Was wird gemacht?" (rejected action red, chosen action green), a 4-step path incl. statt + Genitiv, coloured blocks, and 7 new clickable gap exercises (incl. trotz vs statt). Renderer: three-box picture, own legend and contrast block per topic.
 - C1 from new notebook pages: two new Lesen categories after "Das Bewerbungsvideo": "Wichtige Verben" (17, notebook "Imp verbs") and "Adjektive: Lernen und Sprache" (34, notebook "Adj", incl. 3 phrases). Words already elsewhere in C1 are kept (notebook) but counted once. Das Bewerbungsvideo: aufwendig → aufwändig (notebook spelling), wechseln → wechselnd (changing, as in the notebook). Corrections: voraussetzen ("to support" in the notebook), "ein vielversprechende Lernmethode" → eine. Synonyms linked: berücksichtigen, verdeutlichen ~ veranschaulichen, aussagekräftig ~ informativ, aufschlussreich.
 - Copyright year changed to © 2024 Ahsan Tanveer (all pages and README).
 

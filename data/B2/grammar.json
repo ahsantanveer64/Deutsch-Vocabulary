@@ -1054,7 +1054,7 @@
    "id": "statt",
    "t": "(an)statt … zu / (an)statt dass / stattdessen",
    "hf": true,
-   "s": "English **instead of + -ing**. Used to give **advice, options or alternatives**. Same logic as ohne: **same subject** → **(an)statt … zu**, **different subject** → **(an)statt dass**. **anstatt** and **statt** mean the same. **stattdessen** (instead of that) starts a **new main clause**: the verb comes right after it.",
+   "s": "English **instead of**. Used to give **advice, options or alternatives**. **anstatt** and **statt** mean the same. Same person → **(an)statt … zu** (zu + Infinitiv, like instead of + -ing). Different person → **(an)statt dass** (own subject, conjugated verb at the end). **stattdessen** (= instead of that) is not a conjunction: it starts a **new main clause**, the verb comes right after it.",
    "tables": [
     {
      "cap": "Regel",
@@ -1159,18 +1159,19 @@
      "sm": false
     }
    ],
-   "nm": 3,
+   "nm": 1,
    "pts": [
+    "**Merkhilfe:** **(an)statt dass** and **stattdessen** both have a **conjugated verb** (isst, nutzen); **(an)statt … zu** has **zu + Infinitiv**. But only **(an)statt dass** is a Nebensatz (verb at the end); **stattdessen** is a Hauptsatz (verb in position 2).",
     "**anstatt … zu / anstatt dass** = Nebensatz, verb at the **end**. **stattdessen** = Hauptsatz, verb in **position 2** (right after stattdessen).",
     "With the same person, anstatt dass sounds clumsy. Prefer **anstatt … zu**.",
     "**trotz ≠ statt.** trotz + Genitiv = **despite**: **Trotz des** Stresses blieb er ruhig. statt + Genitiv = **instead of**: **Statt des** Meetings gibt es eine E-Mail."
    ],
    "ex": [
-    "Du sollst gesund essen, statt nur Pizza zu essen.",
-    "Statt nur Pizza zu essen, sollst du gesund essen.",
-    "Statt dass du nur Pizza isst, sollst du gesund essen.",
-    "Du isst nur Pizza. Stattdessen sollst du gesund essen.",
-    "Anstatt aufzugeben, muss man es noch einmal versuchen."
+    "Du solltest gesund essen, {k:statt} nur Pizza {p:zu essen}.",
+    "{k:Statt} nur Pizza {p:zu essen}, solltest du gesund essen.",
+    "{k:Statt dass} du nur Pizza {a:isst}, solltest du gesund essen.",
+    "Du isst nur Pizza. {k:Stattdessen} {a:solltest} du gesund essen.",
+    "{k:Anstatt} {p:aufzugeben}, muss man es noch einmal versuchen."
    ],
    "fx": [
     "**trotz (Genitiv) = instead of** is wrong. trotz = **despite**. For instead of: **(an)statt** + Genitiv. Trotz des Aufgebens muss man … → **Statt aufzugeben**, muss man es noch einmal versuchen.",
@@ -1180,6 +1181,34 @@
     "**Die Firma reduzierte Personal** → more natural: Die Firma **baute** Personal **ab**."
    ],
    "ub": [
+    [
+     "Ich rufe den Kunden lieber an, ___ zehn E-Mails zu schreiben.",
+     "**(an)statt** (gleiche Person, zu + Infinitiv)"
+    ],
+    [
+     "Der Chef entscheidet allein, ___ das Team mitredet.",
+     "**(an)statt dass** (andere Person: das Team)"
+    ],
+    [
+     "Das Meeting fällt aus. ___ schicke ich Ihnen eine Zusammenfassung.",
+     "**stattdessen** (neuer Hauptsatz, Verb schicke direkt danach)"
+    ],
+    [
+     "___ zu warten, habe ich selbst angefangen.",
+     "**(an)statt** (gleiche Person: ich)"
+    ],
+    [
+     "Der Server ist langsam. ___ nutzen wir das Backup-System.",
+     "**stattdessen**"
+    ],
+    [
+     "___ des Stresses blieb er ruhig.",
+     "**trotz** (= despite; statt des Stresses wäre instead of the stress)"
+    ],
+    [
+     "Wir nutzen Teams, ___ das Team E-Mails schickt.",
+     "**(an)statt dass**"
+    ],
     [
      "Instead of waiting, I started on my own.",
      "**Anstatt zu warten**, habe ich selbst angefangen."
@@ -1196,6 +1225,100 @@
      "Correct: Trotz des Aufgebens muss man es noch einmal versuchen.",
      "**Statt aufzugeben**, muss man es noch einmal versuchen."
     ]
+   ],
+   "viz": {
+    "boxes": [
+     {
+      "icon": "1",
+      "name": "(an)statt … zu",
+      "sub": "gleiche Person · instead of + -ing",
+      "form": "zu + Infinitiv am Ende",
+      "q": "Kein neues Subjekt, kein konjugiertes Verb.",
+      "ex": "Ich rufe den Kunden an, {k:statt} zehn E-Mails {p:zu schreiben}.",
+      "sig": "Nebensatz"
+     },
+     {
+      "icon": "2",
+      "name": "(an)statt dass",
+      "sub": "andere Person · instead of someone + -ing",
+      "form": "eigenes Subjekt + Verb am Ende",
+      "q": "Konjugiertes Verb ganz am Ende.",
+      "ex": "Der Chef entscheidet allein, {k:statt dass} das Team {a:mitredet}.",
+      "sig": "Nebensatz"
+     },
+     {
+      "icon": "3",
+      "name": "stattdessen",
+      "sub": "neuer Satz · instead (of that)",
+      "form": "Stattdessen + Verb auf Position 2",
+      "q": "Zeigt zurück auf den Satz davor.",
+      "ex": "Das Meeting fällt aus. {k:Stattdessen} {a:schicke} ich eine Zusammenfassung.",
+      "sig": "Hauptsatz"
+     }
+    ],
+    "legend": [
+     [
+      "k",
+      "statt / dass / stattdessen",
+      ""
+     ],
+     [
+      "a",
+      "konjugiertes Verb",
+      ""
+     ],
+     [
+      "p",
+      "zu + Infinitiv",
+      ""
+     ]
+    ]
+   },
+   "cmp": {
+    "title": "anstatt dass oder stattdessen? Was wird gemacht?",
+    "rows": [
+     {
+      "ex": "{k:Anstatt dass} der Kollege {x:die Daten manuell eingibt}, {o:nutzen wir ein Skript}.",
+      "why": "Im **anstatt-dass**-Satz steht, was **nicht** passiert. Das, was passiert, steht im Hauptsatz."
+     },
+     {
+      "ex": "Der Kollege {x:gibt die Daten nicht mehr manuell ein}. {k:Stattdessen} {o:nutzen wir ein Skript}.",
+      "why": "Nach **stattdessen** steht, was **stattdessen** passiert. Das Abgelehnte steht im Satz davor (dessen = davon)."
+     }
+    ]
+   },
+   "flow": [
+    {
+     "q": "Folgt nur ein Nomen?",
+     "a": "(an)statt + Genitiv",
+     "f": "Präposition",
+     "ex": "{k:Statt} des Meetings schicke ich eine E-Mail."
+    },
+    {
+     "q": "Gleiche Person in beiden Teilen?",
+     "a": "(an)statt … zu",
+     "f": "zu + Infinitiv am Ende",
+     "ex": "Ich arbeite weiter, {k:anstatt} {p:aufzugeben}."
+    },
+    {
+     "q": "Andere Person im Nebensatz?",
+     "a": "(an)statt dass",
+     "f": "Verb am Ende",
+     "ex": "Wir nutzen Teams, {k:statt dass} das Team E-Mails {a:schickt}."
+    },
+    {
+     "q": "Beginnt ein neuer Satz, der auf den Satz davor zeigt?",
+     "a": "stattdessen",
+     "f": "Verb auf Position 2",
+     "ex": "Der Server ist langsam. {k:Stattdessen} {a:nutzen} wir das Backup-System."
+    }
+   ],
+   "exn": 3,
+   "ubc": [
+    "(an)statt",
+    "(an)statt dass",
+    "stattdessen",
+    "trotz"
    ]
   }
  ],
