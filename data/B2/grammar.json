@@ -262,7 +262,8 @@
     "war",
     "worden",
     "werden"
-   ]
+   ],
+   "ts": "wurde oder war?"
   },
   {
    "no": "2",
@@ -485,7 +486,8 @@
      "Interview, natürlicher: Das Dashboard wurde von mir entwickelt.",
      "**Ich habe** das Dashboard **entwickelt**."
     ]
-   ]
+   ],
+   "ts": "Passiv im Berufsalltag"
   },
   {
    "no": "3",
@@ -598,12 +600,13 @@
      "Umformen mit -bar: Der Fehler kann behoben werden.",
      "Der Fehler ist **behebbar**."
     ]
-   ]
+   ],
+   "ts": "Passiv-Ersatz"
   },
   {
    "no": "4",
    "id": "indem",
-   "t": "indem / dadurch, dass (Modalsätze)",
+   "t": "indem / dadurch, dass",
    "hf": true,
    "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?** **indem** = **by doing, by means of**: it shows the instrument or method (Mittel). **dadurch, dass** = **as a result of**: the dass part is what leads to the result in the main clause; sometimes it simply means **weil**. Every indem sentence can be rewritten with dadurch, dass. **indem** starts a Nebensatz (verb at the end). In **dadurch, dass**, **dadurch** stands in the main clause and **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ (with the help of = **mithilfe**, see topic 5). Unlike ohne and statt, **indem never takes zu**, also with the same person.",
    "viz": {
@@ -730,25 +733,6 @@
      "sm": false
     },
     {
-     "cap": "Präposition (+ Nomen)",
-     "sub": "",
-     "head": [
-      "Präposition",
-      "Kasus",
-      "Bedeutung",
-      "Beispiel"
-     ],
-     "rows": [
-      [
-       "**durch**",
-       "Akkusativ",
-       "through, by means of",
-       "**Durch die** Automatisierung sparen wir Zeit."
-      ]
-     ],
-     "sm": false
-    },
-    {
      "cap": "Im Beruf",
      "sub": "",
      "head": [
@@ -763,14 +747,6 @@
       [
        "Wir haben **dadurch** Zeit gespart, **dass** wir den Prozess automatisiert haben.",
        "We saved time by automating the process."
-      ],
-      [
-       "Das Unternehmen optimierte seine Effizienz, **indem** es interne Prozesse digitalisierte.",
-       "The company improved its efficiency by digitalising internal processes."
-      ],
-      [
-       "Er konnte seine Position stärken, **indem** er fundierte Argumente präsentierte.",
-       "He was able to strengthen his position by presenting well-founded arguments."
       ]
      ],
      "sm": false
@@ -825,8 +801,7 @@
     "Man kann Benzin sparen, {k:indem} man langsam {a:fährt}.",
     "Man kann {k:dadurch} Benzin sparen, {k:dass} man langsam {a:fährt}.",
     "Ich spare Zeit, {k:indem} ich den Prozess {a:automatisiere}.",
-    "Die Regierung versuchte, die Krise zu bewältigen, {k:indem} sie umfassende Reformmaßnahmen {a:einleitete}.",
-    "Sie löste den Konflikt geschickt, {k:indem} sie einen diplomatischen Kompromiss {a:vorschlug}."
+    "Die Regierung versuchte, die Krise zu bewältigen, {k:indem} sie umfassende Reformmaßnahmen {a:einleitete}."
    ],
    "fx": [
     "**Note:** dadurch is in the main clause and the comma comes before **dass**: Man kann **dadurch** Benzin sparen, **dass** …"
@@ -1119,7 +1094,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "ts": "indem / dadurch, dass"
   },
   {
    "no": "5",
@@ -1250,14 +1226,6 @@
      ],
      "rows": [
       [
-       "**Mithilfe externer** Berater optimierte das Unternehmen seine Strategie.",
-       "With the help of external consultants the company optimised its strategy."
-      ],
-      [
-       "**Mithilfe von** algorithmischen Modellen lassen sich komplexe Prozesse simulieren.",
-       "With the help of algorithmic models, complex processes can be simulated."
-      ],
-      [
        "**Mithilfe präziser** Daten ließ sich die Hypothese eindeutig bestätigen.",
        "With the help of precise data the hypothesis could be clearly confirmed."
       ]
@@ -1296,8 +1264,7 @@
    "ex": [
     "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet.",
     "{k:Mithilfe} moderner Technologien konnte das Problem gelöst werden.",
-    "{k:Mithilfe von} Kollegen habe ich das Projekt rechtzeitig beendet.",
-    "{k:Mithilfe von} Förderprogrammen konnten Start-ups wachsen."
+    "{k:Mithilfe von} Kollegen habe ich das Projekt rechtzeitig beendet."
    ],
    "fx": [
     "**Mithilfe von den Bemühungen** → **Mithilfe der** Bemühungen (with an article, use the Genitiv)."
@@ -1535,7 +1502,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "ts": "mithilfe / mithilfe von"
   },
   {
    "no": "6",
@@ -1616,8 +1584,7 @@
    "ex": [
     "Er geht ins Bett, {k:ohne} die Tür {p:zu schließen}.",
     "{k:Ohne} die Tür {p:zu schließen}, geht er ins Bett.",
-    "Er geht ins Bett, {k:ohne dass} er die Tür {a:schließt}.",
-    "Er spricht, {k:ohne dass} es einen Partner {a:gibt}."
+    "Er geht ins Bett, {k:ohne dass} er die Tür {a:schließt}."
    ],
    "fx": [
     "**Die Firma expandierte, ohne dass sie zusätzliche Ressourcen hatte** is correct, but with the same subject, **ohne** zusätzliche Ressourcen **zu haben** is more natural."
@@ -1994,7 +1961,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "ts": "ohne … zu / ohne dass"
   },
   {
    "no": "7",
@@ -2540,7 +2508,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "ts": "(an)statt / stattdessen"
   }
  ],
  "categories": [
@@ -2553,7 +2522,7 @@
    ]
   ],
   [
-   "indem, mithilfe, ohne, statt",
+   "Modalsätze",
    [
     "indem",
     "mithilfe",
