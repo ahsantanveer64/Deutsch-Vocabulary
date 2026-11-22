@@ -602,172 +602,96 @@
   },
   {
    "no": "4",
-   "id": "grundmuster",
-   "t": "indem, ohne, (an)statt: das Grundmuster",
+   "id": "indem",
+   "t": "indem / dadurch, dass (Modalsätze)",
    "hf": true,
-   "s": "Three topics, **one pattern**. They are the German for English **by / without / instead of + -ing**. Learn the pattern once, then only swap the word. Two questions decide everything: **1. Which English word?** (by / without / instead of) **2. Same person in both parts?** Same → **zu** + Infinitiv. Different → **dass** + Verb am Ende. Only **indem** never takes zu.",
-   "tables": [
+   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method? English: **by + -ing**. **indem** starts a Nebensatz (verb at the end). **dadurch, dass** means the same, split in two: **dadurch** stands in the main clause, **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ or **mithilfe** + Genitiv. Unlike ohne and statt, **indem never takes zu**, also with the same person.",
+   "viz": {
+    "boxes": [
+     {
+      "icon": "1",
+      "name": "indem",
+      "sub": "by + -ing",
+      "form": "indem + Verb am Ende",
+      "q": "Die Methode steht im indem-Satz.",
+      "ex": "Ich spare Zeit, {k:indem} ich den Prozess {a:automatisiere}.",
+      "sig": "Nebensatz (nie mit zu)"
+     },
+     {
+      "icon": "2",
+      "name": "dadurch, dass",
+      "sub": "by + -ing, in zwei Teilen",
+      "form": "dadurch im Hauptsatz … , dass + Verb am Ende",
+      "q": "Gleiche Bedeutung wie indem, die Methode wird betont.",
+      "ex": "Ich spare {k:dadurch} Zeit, {k:dass} ich den Prozess {a:automatisiere}.",
+      "sig": "Hauptsatz + Nebensatz"
+     },
+     {
+      "icon": "3",
+      "name": "durch / mithilfe",
+      "sub": "nur ein Nomen · by means of / with the help of",
+      "form": "durch + Akk · mithilfe + Gen",
+      "q": "Kurze Version ohne Verb.",
+      "ex": "{k:Durch} die Automatisierung spare ich Zeit.",
+      "sig": "Präposition"
+     }
+    ],
+    "legend": [
+     [
+      "k",
+      "indem / dadurch, dass / durch",
+      ""
+     ],
+     [
+      "a",
+      "konjugiertes Verb",
+      ""
+     ]
+    ]
+   },
+   "cmp": {
+    "title": "Ein Satz, drei Versionen",
+    "legend": [
+     [
+      "o",
+      "die Methode (wie? wodurch?)"
+     ]
+    ],
+    "rows": [
+     {
+      "ex": "Wir sparen Kosten, {k:indem} wir {o:die Cloud nutzen}.",
+      "why": "**indem**: die Methode im Nebensatz, Verb am Ende."
+     },
+     {
+      "ex": "Wir sparen {k:dadurch} Kosten, {k:dass} wir {o:die Cloud nutzen}.",
+      "why": "**dadurch, dass**: dadurch im Hauptsatz, Komma vor dass. Gleiche Bedeutung, die Methode wird betont."
+     },
+     {
+      "ex": "{k:Durch} {o:die Nutzung der Cloud} sparen wir Kosten.",
+      "why": "**durch** + Akkusativ: dieselbe Idee mit einem Nomen."
+     }
+    ]
+   },
+   "flow": [
     {
-     "cap": "Englisch → Deutsch",
-     "sub": "",
-     "head": [
-      "English",
-      "Deutsch",
-      "Beispiel"
-     ],
-     "rows": [
-      [
-       "**by** doing",
-       "**indem**",
-       "Ich spare Zeit, **indem** ich den Prozess **automatisiere**."
-      ],
-      [
-       "**without** doing",
-       "**ohne … zu** / **ohne dass**",
-       "Er ging, **ohne** sich **zu verabschieden**."
-      ],
-      [
-       "**instead of** doing",
-       "**(an)statt … zu** / **(an)statt dass**",
-       "Ruf ihn an, **statt** zehn E-Mails **zu schreiben**."
-      ]
-     ],
-     "sm": false
+     "q": "Folgt nur ein Nomen?",
+     "a": "durch + Akk / mithilfe + Gen",
+     "f": "Präposition",
+     "ex": "{k:Mithilfe} eines Mentors habe ich mich schnell eingearbeitet."
     },
     {
-     "cap": "Das ganze Thema in einer Tabelle",
-     "sub": "",
-     "head": [
-      "",
-      "gleiche Person (Nominativ gleich)",
-      "andere Person (Nominativ ungleich)"
-     ],
-     "rows": [
-      [
-       "**by**",
-       "…, **indem** ich … **Verb**.",
-       "…, **indem** er … **Verb**."
-      ],
-      [
-       "**without**",
-       "…, **ohne** … **zu** Verb.",
-       "…, **ohne dass** er … **Verb**."
-      ],
-      [
-       "**instead of**",
-       "…, **statt** … **zu** Verb.",
-       "…, **statt dass** er … **Verb**."
-      ]
-     ],
-     "sm": false
+     "q": "Soll der Nebensatz einfach anschließen?",
+     "a": "indem",
+     "f": "Verb am Ende, nie zu",
+     "ex": "Ich lerne Wörter, {k:indem} ich sie laut {a:wiederhole}."
     },
     {
-     "cap": "Die 3 Extras",
-     "sub": "",
-     "head": [
-      "Form",
-      "Merkhilfe",
-      "Beispiel"
-     ],
-     "rows": [
-      [
-       "**dadurch, dass**",
-       "= indem, in zwei Teile geteilt",
-       "Ich spare **dadurch** Zeit, **dass** ich automatisiere."
-      ],
-      [
-       "**stattdessen**",
-       "= Punkt + instead: neuer Hauptsatz, Verb direkt danach",
-       "Das Meeting fällt aus. **Stattdessen schreibe** ich eine E-Mail."
-      ],
-      [
-       "**durch / mithilfe / statt / ohne** + Nomen",
-       "kurze Version ohne Verb",
-       "**Durch** Automatisierung spare ich Zeit. · **Statt eines** Meetings schreibe ich eine E-Mail."
-      ]
-     ],
-     "sm": false
-    },
-    {
-     "cap": "Ein Satz, alle Versionen",
-     "sub": "",
-     "head": [
-      "Typ",
-      "Satz"
-     ],
-     "rows": [
-      [
-       "by",
-       "Ich löse Probleme, **indem** ich die Logs **analysiere**."
-      ],
-      [
-       "without (gleiche Person)",
-       "Ich löse Probleme, **ohne** den Chef **zu fragen**."
-      ],
-      [
-       "without (andere Person)",
-       "Ich löse Probleme, **ohne dass** der Kunde es **merkt**."
-      ],
-      [
-       "instead of (gleiche Person)",
-       "Ich löse Probleme, **statt** sie **zu ignorieren**."
-      ],
-      [
-       "stattdessen",
-       "Ich ignoriere Probleme nicht. **Stattdessen löse** ich sie."
-      ],
-      [
-       "Nomen",
-       "**Durch** gute Analyse löse ich Probleme schneller."
-      ]
-     ],
-     "sm": false
+     "q": "Möchtest du die Methode betonen (dadurch im Hauptsatz)?",
+     "a": "dadurch, dass",
+     "f": "Verb am Ende",
+     "ex": "Ich lerne Wörter {k:dadurch}, {k:dass} ich sie laut {a:wiederhole}."
     }
    ],
-   "nm": 4,
-   "pts": [
-    "**Same person** in both parts → **zu**: Er geht, ohne sich **zu** verabschieden. **Different person** → **dass**: Er geht, ohne **dass** ich es merke.",
-    "With the same person, dass is possible but sounds clumsy. Prefer **zu**.",
-    "Separable verbs: **zu** goes in the middle: ohne nach**zu**denken, statt an**zu**rufen, ohne sich aus**zu**ruhen.",
-    "The subordinate clause can come first. Then the main clause starts with the **verb**: **Ohne** zu fragen, **hat** er das Ticket geschlossen.",
-    "**Practice tip:** take one of your own work sentences and say it in every version out loud."
-   ],
-   "ex": [
-    "Ich spare Zeit, indem ich den Prozess automatisiere.",
-    "Er hat das Update installiert, ohne es vorher zu testen.",
-    "Die Migration lief, ohne dass die Nutzer etwas bemerkt haben.",
-    "Wir sollten den Bericht automatisieren, statt ihn jede Woche manuell zu erstellen.",
-    "Das Meeting fällt aus. Stattdessen schicke ich Ihnen eine kurze Zusammenfassung."
-   ],
-   "ub": [
-    [
-     "I solved the problem by restarting the server.",
-     "Ich habe das Problem gelöst, **indem** ich den Server neu gestartet habe."
-    ],
-    [
-     "He sent the e-mail without reading it again.",
-     "Er hat die E-Mail geschickt, **ohne** sie noch einmal **zu lesen**."
-    ],
-    [
-     "The update was installed without the users noticing.",
-     "Das Update wurde installiert, **ohne dass** die Nutzer es **bemerkten**."
-    ],
-    [
-     "Instead of complaining, we should find a solution.",
-     "**Anstatt** uns **zu beschweren**, sollten wir eine Lösung finden."
-    ],
-    [
-     "The meeting was cancelled. Instead, we talked on the phone.",
-     "Das Meeting wurde abgesagt. **Stattdessen haben** wir telefoniert."
-    ]
-   ]
-  },
-  {
-   "no": "5",
-   "id": "modal",
-   "t": "Modalsätze: indem, dadurch dass, mithilfe, durch",
-   "hf": true,
-   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method or means? English: **by + -ing**. **indem** and **dadurch, dass** start a Nebensatz (verb at the end). **mithilfe** and **durch** are prepositions (followed by a noun).",
    "tables": [
     {
      "cap": "Nebensatz: indem / dadurch, dass",
@@ -870,27 +794,107 @@
       ]
      ],
      "sm": false
+    },
+    {
+     "cap": "Nicht verwechseln",
+     "sub": "",
+     "head": [
+      "Form",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "**indem**",
+       "by + -ing (Methode)",
+       "Ich spare Zeit, **indem** ich automatisiere."
+      ],
+      [
+       "**in dem**",
+       "in which (Relativsatz)",
+       "Das ist das Büro, **in dem** ich arbeite."
+      ],
+      [
+       "**dadurch, dass**",
+       "by + -ing, oft auch **weil**",
+       "**Dadurch, dass** viele krank sind, verzögert sich das Projekt."
+      ],
+      [
+       "**ohne … zu / statt … zu**",
+       "with zu (Thema 5 und 6)",
+       "Er ging, **ohne** sich **zu** verabschieden."
+      ],
+      [
+       "**indem**",
+       "never with zu",
+       "✗ indem zu automatisieren · ✓ **indem** ich **automatisiere**"
+      ]
+     ],
+     "sm": false
     }
    ],
-   "nm": 3,
+   "nm": 1,
+   "exn": 3,
    "pts": [
+    "The **indem** clause can come first. Then the main clause starts with the **verb**: **Indem** man langsam fährt, **kann** man Benzin sparen.",
     "**indem ≠ in dem.** indem (one word) = by doing. in dem (two words) = in which: das Büro, **in dem** ich arbeite.",
     "**dadurch, dass** often also gives a **reason**, like weil: **Dadurch, dass** viele Kollegen krank sind, verzögert sich das Projekt. = **Weil** viele Kollegen krank sind, …",
     "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** when there is no article: mithilfe **von** Freunden.",
     "Every indem-sentence can be rewritten with **dadurch, dass**, and often with **durch** + Nomen: indem wir automatisieren = dadurch, dass wir automatisieren = **durch** Automatisierung."
    ],
    "ex": [
-    "Man kann Benzin sparen, indem man langsam fährt.",
-    "Man kann dadurch Benzin sparen, dass man langsam fährt.",
-    "Die Regierung versuchte, die Krise zu bewältigen, indem sie umfassende Reformmaßnahmen einleitete.",
-    "Sie löste den Konflikt geschickt, indem sie einen diplomatischen Kompromiss vorschlug.",
-    "Mithilfe von Förderprogrammen konnten Start-ups wachsen."
+    "Man kann Benzin sparen, {k:indem} man langsam {a:fährt}.",
+    "Man kann {k:dadurch} Benzin sparen, {k:dass} man langsam {a:fährt}.",
+    "Ich spare Zeit, {k:indem} ich den Prozess {a:automatisiere}.",
+    "Die Regierung versuchte, die Krise zu bewältigen, {k:indem} sie umfassende Reformmaßnahmen {a:einleitete}.",
+    "Sie löste den Konflikt geschickt, {k:indem} sie einen diplomatischen Kompromiss {a:vorschlug}.",
+    "{k:Mithilfe von} Förderprogrammen konnten Start-ups wachsen."
    ],
    "fx": [
     "**Mithilfe von den Bemühungen** → **Mithilfe der** Bemühungen (with an article, use the Genitiv).",
     "**Note:** dadurch is in the main clause and the comma comes before **dass**: Man kann **dadurch** Benzin sparen, **dass** …"
    ],
+   "ubc": [
+    "indem",
+    "in dem",
+    "dadurch",
+    "dass",
+    "durch",
+    "mithilfe"
+   ],
    "ub": [
+    [
+     "Ich habe die Ladezeit verbessert, ___ ich die Abfragen optimiert habe.",
+     "**indem**"
+    ],
+    [
+     "Wir haben ___ Zeit gespart, dass wir den Prozess automatisiert haben.",
+     "**dadurch** (im Hauptsatz)"
+    ],
+    [
+     "Wir haben dadurch Zeit gespart, ___ wir den Prozess automatisiert haben.",
+     "**dass**"
+    ],
+    [
+     "___ die Automatisierung sparen wir viel Zeit.",
+     "**durch** (+ Akkusativ)"
+    ],
+    [
+     "___ externer Berater optimierte das Unternehmen seine Strategie.",
+     "**mithilfe** (+ Genitiv)"
+    ],
+    [
+     "Das ist das Büro, ___ ich seit zwei Jahren arbeite.",
+     "**in dem** (Relativsatz: in which)"
+    ],
+    [
+     "Man kann Stress reduzieren, ___ man regelmäßig Sport macht.",
+     "**indem**"
+    ],
+    [
+     "___, dass viele Kollegen krank sind, verzögert sich das Projekt.",
+     "**dadurch** (hier wie weil)"
+    ],
     [
      "Wie kann man Stress reduzieren? (Sport machen) → indem",
      "Man kann Stress reduzieren, **indem** man Sport **macht**."
@@ -906,11 +910,182 @@
     [
      "Mit Nomen: indem wir die Prozesse automatisieren → durch",
      "**Durch die Automatisierung** der Prozesse …"
+    ],
+    [
+     "I solved the problem by restarting the server.",
+     "Ich habe das Problem gelöst, **indem** ich den Server neu gestartet habe."
     ]
+   ],
+   "exsets": [
+    {
+     "t": "Sätze mit indem",
+     "rows": [
+      [
+       "Man {a:kann} viel Zeit sparen, {k:indem} man wiederkehrende Aufgaben {a:automatisiert}.",
+       "You can save a lot of time by automating recurring tasks.",
+       "Modalverb"
+      ],
+      [
+       "Sie {a:konnte} ihr Deutsch verbessern, {k:indem} sie jeden Tag mit Kollegen {a:sprach}.",
+       "She was able to improve her German by talking to colleagues every day.",
+       "Modalverb"
+      ],
+      [
+       "Wir {a:müssen} die Kosten senken, {k:indem} wir unnötige Lizenzen {a:kündigen}.",
+       "We have to cut costs by cancelling unnecessary licences.",
+       "Modalverb"
+      ],
+      [
+       "Er {a:will} sich weiterentwickeln, {k:indem} er neben dem Job eine Zertifizierung {a:macht}.",
+       "He wants to develop further by doing a certification alongside his job.",
+       "Modalverb"
+      ],
+      [
+       "Ich habe das Problem gelöst, {k:indem} ich den Server neu {p:gestartet} {a:habe}.",
+       "I solved the problem by restarting the server.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Sie hat den Kunden überzeugt, {k:indem} sie ihm eine Live-Demo {p:gezeigt} {a:hat}.",
+       "She convinced the customer by showing him a live demo.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Wir haben Fehler vermieden, {k:indem} wir jeden Schritt {p:dokumentiert} {a:haben}.",
+       "We avoided mistakes by documenting every step.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Sicherheit wurde erhöht, {k:indem} die Zwei-Faktor-Authentifizierung {p:eingeführt} {a:wurde}.",
+       "Security was increased by introducing two-factor authentication.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Die Kosten wurden gesenkt, {k:indem} die Server in die Cloud {p:verlagert} {a:wurden}.",
+       "Costs were reduced by moving the servers to the cloud.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Du {a:hättest} viel Zeit sparen können, {k:indem} du die Daten automatisch {p:importiert} {a:hättest}.",
+       "You could have saved a lot of time by importing the data automatically.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Wir {a:hätten} den Ausfall verhindern können, {k:indem} wir das Update vorher {p:getestet} {a:hätten}.",
+       "We could have prevented the outage by testing the update beforehand.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Sie {a:hätte} den Streit vermeiden können, {k:indem} sie früher mit dem Team {p:gesprochen} {a:hätte}.",
+       "She could have avoided the dispute by talking to the team earlier.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit dadurch, dass",
+     "rows": [
+      [
+       "Man {a:kann} {k:dadurch} Benzin sparen, {k:dass} man langsamer {a:fährt}.",
+       "You can save petrol by driving more slowly.",
+       "Modalverb"
+      ],
+      [
+       "Wir {a:konnten} {k:dadurch} viele Kunden gewinnen, {k:dass} wir schneller {a:lieferten}.",
+       "We were able to win many customers by delivering faster.",
+       "Modalverb"
+      ],
+      [
+       "Neue Mitarbeiter {a:sollen} sich {k:dadurch} schneller einarbeiten, {k:dass} sie einen Mentor {a:bekommen}.",
+       "New employees are supposed to settle in faster by getting a mentor.",
+       "Modalverb"
+      ],
+      [
+       "{k:Dadurch, dass} wir im Homeoffice arbeiten {a:dürfen}, sparen wir viel Zeit.",
+       "Because we are allowed to work from home, we save a lot of time.",
+       "Modalverb"
+      ],
+      [
+       "Wir haben {k:dadurch} Zeit gespart, {k:dass} wir den Prozess {p:automatisiert} {a:haben}.",
+       "We saved time by automating the process.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Er hat {k:dadurch} Vertrauen gewonnen, {k:dass} er immer pünktlich {p:geliefert} {a:hat}.",
+       "He gained trust by always delivering on time.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "{k:Dadurch, dass} viele Kollegen krank {p:geworden} {a:sind}, hat sich das Projekt verzögert.",
+       "Because many colleagues fell ill, the project was delayed.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Fehlerquote wurde {k:dadurch} gesenkt, {k:dass} jeder Code {p:geprüft} {a:wurde}.",
+       "The error rate was reduced by having all code reviewed.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Das Problem wurde {k:dadurch} gelöst, {k:dass} die Datenbank neu {p:aufgesetzt} {a:wurde}.",
+       "The problem was solved by setting up the database again.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Wir {a:hätten} {k:dadurch} Geld sparen können, {k:dass} wir die Lizenzen früher {p:gekündigt} {a:hätten}.",
+       "We could have saved money by cancelling the licences earlier.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Der Ausfall {a:wäre} {k:dadurch} vermeidbar gewesen, {k:dass} man die Warnungen ernst {p:genommen} {a:hätte}.",
+       "The outage could have been avoided by taking the warnings seriously.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Sie {a:hätte} {k:dadurch} mehr erreicht, {k:dass} sie öfter {p:nachgefragt} {a:hätte}.",
+       "She would have achieved more by asking more often.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit durch / mithilfe",
+     "rows": [
+      [
+       "{k:Durch} die Automatisierung sparen wir jede Woche zehn Stunden.",
+       "Through automation we save ten hours every week.",
+       "durch + Akkusativ"
+      ],
+      [
+       "{k:Durch} regelmäßiges Üben hat sie ihr Deutsch stark verbessert.",
+       "By practising regularly she improved her German a lot.",
+       "durch + Akkusativ"
+      ],
+      [
+       "{k:Mithilfe} moderner Technologien konnte das Problem gelöst werden.",
+       "With the help of modern technologies the problem could be solved.",
+       "mithilfe + Genitiv"
+      ],
+      [
+       "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet.",
+       "With the help of a mentor he settled in quickly.",
+       "mithilfe + Genitiv"
+      ],
+      [
+       "{k:Mithilfe von} Kollegen habe ich das Projekt rechtzeitig beendet.",
+       "With the help of colleagues I finished the project on time.",
+       "mithilfe von + Dativ"
+      ],
+      [
+       "{k:Durch} eine bessere Planung {a:hätten} wir den Engpass vermeiden können.",
+       "With better planning we could have avoided the bottleneck.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    }
    ]
   },
   {
-   "no": "6",
+   "no": "5",
    "id": "ohne",
    "t": "ohne … zu / ohne dass",
    "hf": true,
@@ -1312,7 +1487,7 @@
    ]
   },
   {
-   "no": "7",
+   "no": "6",
    "id": "statt",
    "t": "(an)statt … zu / (an)statt dass / stattdessen",
    "hf": true,
@@ -1778,8 +1953,7 @@
   [
    "indem, ohne, statt",
    [
-    "grundmuster",
-    "modal",
+    "indem",
     "ohne",
     "statt"
    ]
