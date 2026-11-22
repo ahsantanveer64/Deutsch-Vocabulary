@@ -886,6 +886,71 @@
    ],
    "exsets": [
     {
+     "t": "Alle Sätze aus dem Unterricht",
+     "rows": [
+      [
+       "Man kann das Herz einer Frau erobern, {k:indem} man ihr täglich Komplimente {a:macht}.",
+       "You can win a woman's heart by paying her compliments every day.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man kann das Herz einer Frau {k:dadurch} erobern, {k:dass} man ihr täglich Komplimente {a:macht}.",
+       "You can win a woman's heart by paying her compliments every day.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man kann Benzin sparen, {k:indem} man langsam {a:fährt}.",
+       "You can save petrol by driving slowly.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Indem} man langsam {a:fährt}, kann man Benzin sparen.",
+       "By driving slowly, you can save petrol.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man kann {k:dadurch} Benzin sparen, {k:dass} man langsam {a:fährt}.",
+       "You can save petrol by driving slowly.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Dadurch, dass} viele Leute {a:ankommen}, eröffnet der Bürgermeister eine neue Straße.",
+       "Because many people are arriving, the mayor is opening a new road (dadurch, dass = weil).",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Weil} viele Leute {a:ankommen}, eröffnet der Bürgermeister eine neue Straße.",
+       "Because many people are arriving, the mayor is opening a new road.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Die Regierung versuchte, die wirtschaftliche Krise zu bewältigen, {k:indem} sie umfassende Reformmaßnahmen {a:einleitete}.",
+       "The government tried to manage the economic crisis by initiating comprehensive reforms.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie löste den Konflikt geschickt, {k:indem} sie einen diplomatischen Kompromiss {a:vorschlug}.",
+       "She solved the conflict skilfully by suggesting a diplomatic compromise.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Der Wissenschaftler bestätigte seine Hypothese, {k:indem} er umfangreiche Daten {a:auswertete}.",
+       "The scientist confirmed his hypothesis by evaluating extensive data.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er konnte seine Position stärken, {k:indem} er fundierte Argumente {a:präsentierte}.",
+       "He was able to strengthen his position by presenting well-founded arguments.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Das Unternehmen optimierte seine Effizienz, {k:indem} es interne Prozesse {a:digitalisierte}.",
+       "The company optimised its efficiency by digitalising internal processes.",
+       "aus dem Unterricht"
+      ]
+     ]
+    },
+    {
      "t": "Sätze mit indem",
      "rows": [
       [
@@ -1057,13 +1122,13 @@
    "id": "mithilfe",
    "t": "mithilfe + Genitiv / mithilfe von + Dativ",
    "hf": true,
-   "s": "**mithilfe** = with the help of, by means of. Like durch it answers **Wie? Wodurch?**, but only with a **noun**, never with a verb. **mithilfe + Genitiv** when the noun has an article or an adjective (mithilfe **der** Daten, mithilfe **moderner** Technologien). **mithilfe von + Dativ** when there is no article or adjective, so the Genitiv cannot be seen (mithilfe **von** Kollegen). Also correct: **mit Hilfe**.",
+   "s": "**mithilfe** = with the help of, by means of. Like durch it answers **Wie? Wodurch?**, but only with a **noun**, never with a verb. With an **article** (der, des, eines): always **mithilfe + Genitiv** (mithilfe **der** Daten, not von den Daten). **Without an article** both are used: **mithilfe + Genitiv** (mithilfe **moderner** Technologien) or **mithilfe von + Dativ** (mithilfe **von** modernen Geräten). With only the noun, use **von** (mithilfe **von** Kollegen). Also correct: **mit Hilfe**.",
    "viz": {
     "boxes": [
      {
       "icon": "G",
       "name": "mithilfe + Genitiv",
-      "sub": "mit Artikel oder Adjektiv",
+      "sub": "mit Artikel (immer) oder Adjektiv",
       "form": "mithilfe der / des / eines / -er",
       "q": "Der Genitiv ist sichtbar.",
       "ex": "{k:Mithilfe} {o:der neuen Software} sparen wir Zeit.",
@@ -1072,11 +1137,11 @@
      {
       "icon": "D",
       "name": "mithilfe von + Dativ",
-      "sub": "ohne Artikel, ohne Adjektiv",
+      "sub": "ohne Artikel",
       "form": "mithilfe von + Nomen",
-      "q": "Der Genitiv wäre unsichtbar, deshalb von.",
+      "q": "Ohne Artikel immer möglich; nötig, wenn nur das Nomen steht.",
       "ex": "{k:Mithilfe von} {o:Kollegen} habe ich das Projekt beendet.",
-      "sig": "von Kollegen · von Freunden · von Excel"
+      "sig": "von Kollegen · von modernen Geräten · von Excel"
      }
     ],
     "legend": [
@@ -1107,7 +1172,7 @@
      },
      {
       "ex": "{k:Mithilfe} {o:moderner Technologien} wurde die Produktion verdoppelt.",
-      "why": "Kein Artikel, aber ein Adjektiv mit Genitiv-Endung **-er** → **Genitiv**."
+      "why": "Kein Artikel, Adjektiv mit Genitiv-Endung **-er** → **Genitiv**. Auch möglich: mithilfe **von** modernen Technologien (Dativ)."
      },
      {
       "ex": "{k:Mithilfe von} {o:Kollegen} habe ich das Projekt beendet.",
@@ -1128,9 +1193,9 @@
     },
     {
      "q": "Kein Artikel, aber ein Adjektiv davor?",
-     "a": "mithilfe + Genitiv",
-     "f": "Adjektiv auf -er (Plural)",
-     "ex": "{k:Mithilfe} präziser Daten wurde die Hypothese bestätigt."
+     "a": "Genitiv oder von + Dativ",
+     "f": "beides richtig",
+     "ex": "{k:Mithilfe} präziser Daten … · {k:Mithilfe von} modernen Geräten …"
     },
     {
      "q": "Nur das Nomen (Plural ohne Artikel, Name)?",
@@ -1155,13 +1220,13 @@
        "**Mithilfe der** neuen Software sparen wir Zeit."
       ],
       [
-       "**mithilfe** + Genitiv",
-       "Adjektiv ohne Artikel (Plural: -er)",
-       "**Mithilfe moderner** Technologien konnte das Problem gelöst werden."
+       "**mithilfe** + Genitiv **oder** **mithilfe von** + Dativ",
+       "Adjektiv ohne Artikel",
+       "**Mithilfe moderner** Technologien … · **Mithilfe von modernen** Geräten …"
       ],
       [
        "**mithilfe von** + Dativ",
-       "kein Artikel, kein Adjektiv",
+       "nur das Nomen, kein Artikel",
        "**Mithilfe von** Kollegen habe ich das Projekt beendet."
       ],
       [
@@ -1220,7 +1285,7 @@
    "nm": 1,
    "exn": 3,
    "pts": [
-    "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** when there is no article: mithilfe **von** Freunden.",
+    "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** without an article: mithilfe **von** Freunden, mithilfe **von** modernen Geräten.",
     "**Spelling:** mithilfe (one word) and mit Hilfe (two words) are both correct.",
     "For a **person as a pronoun**, say **mit seiner / ihrer Hilfe**, not mithilfe von ihm."
    ],
@@ -1271,6 +1336,91 @@
     ]
    ],
    "exsets": [
+    {
+     "t": "Alle Sätze aus dem Unterricht",
+     "rows": [
+      [
+       "{k:Mithilfe} der Bemühungen kann man erfolgreich werden.",
+       "With the help of the efforts you can become successful. (Heft: Mithilfe von den Bemühungen)",
+       "korrigiert"
+      ],
+      [
+       "{k:Durch} die Bemühungen kann man erfolgreich werden.",
+       "Through the efforts you can become successful.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} moderner Technologien konnte das Problem gelöst werden.",
+       "With the help of modern technologies the problem could be solved.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} innovativer Technologien eröffnen sich völlig neue Perspektiven.",
+       "With the help of innovative technologies entirely new perspectives open up.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} gezielter Fördermaßnahmen wurde die wirtschaftliche Stabilität gestärkt.",
+       "With the help of targeted support measures economic stability was strengthened.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} interdisziplinärer Ansätze können komplexe Probleme effektiver gelöst werden.",
+       "With the help of interdisciplinary approaches complex problems can be solved more effectively.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} präziser empirischer Daten ließ sich die Hypothese eindeutig bestätigen.",
+       "With the help of precise empirical data the hypothesis could be clearly confirmed.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} detaillierter Prognosen konnte die Entwicklung besser antizipiert werden.",
+       "With the help of detailed forecasts the development could be better anticipated.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} wissenschaftlicher Erkenntnisse entwickelt man eine neue Methode.",
+       "With the help of scientific findings a new method is being developed.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe} externer Berater optimierte das Unternehmen seine Strategie.",
+       "With the help of external consultants the company optimised its strategy.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} internationalen Kooperationen wurde das Projekt erfolgreich realisiert.",
+       "With the help of international cooperation the project was successfully realised.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} digitalen Infrastrukturen wird die globale Vernetzung vorangetrieben.",
+       "With the help of digital infrastructures global networking is being advanced.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} algorithmischen Modellen lassen sich komplexe Prozesse simulieren.",
+       "With the help of algorithmic models complex processes can be simulated.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} gezielten Interventionen konnte die Krise eingedämmt werden.",
+       "With the help of targeted interventions the crisis could be contained.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} Förderprogrammen konnten Start-ups wachsen.",
+       "With the help of funding programmes start-ups could grow.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Mithilfe von} modernen Geräten wurde die Diagnose gestellt.",
+       "With the help of modern devices the diagnosis was made.",
+       "aus dem Unterricht"
+      ]
+     ]
+    },
     {
      "t": "Sätze mit mithilfe + Genitiv",
      "rows": [
@@ -1418,49 +1568,6 @@
        "vorne",
        "**Ohne dass** … Verb, **Verb** + Subjekt …",
        "**Ohne dass** es einen Partner gibt, **spricht** er."
-      ]
-     ],
-     "sm": false
-    },
-    {
-     "cap": "Beispiele aus dem Unterricht",
-     "sub": "",
-     "head": [
-      "English",
-      "Deutsch"
-     ],
-     "rows": [
-      [
-       "He is going to bed without closing the door.",
-       "Er geht ins Bett, **ohne** die Tür **zu schließen**."
-      ],
-      [
-       "The student answered the question without thinking long.",
-       "Der Schüler beantwortete die Frage, **ohne** lange nach**zu**denken."
-      ],
-      [
-       "She continued speaking without reacting to objections.",
-       "Sie sprach weiter, **ohne** auf Einwände **zu reagieren**."
-      ],
-      [
-       "He left the room without saying goodbye.",
-       "Er verließ den Raum, **ohne** sich **zu verabschieden**."
-      ],
-      [
-       "She made a decision without considering the consequences.",
-       "Sie traf eine Entscheidung, **ohne** die Konsequenzen **zu bedenken**."
-      ],
-      [
-       "He invested money without calculating risks.",
-       "Er investierte Geld, **ohne** Risiken **zu kalkulieren**."
-      ],
-      [
-       "The project was completed without any problems occurring.",
-       "Das Projekt wurde abgeschlossen, **ohne dass** Probleme **auftraten**."
-      ],
-      [
-       "He continued speaking without anyone interrupting him.",
-       "Er sprach weiter, **ohne dass** ihn jemand **unterbrach**."
       ]
      ],
      "sm": false
@@ -1654,6 +1761,106 @@
    ],
    "exsets": [
     {
+     "t": "Alle Sätze aus dem Unterricht",
+     "rows": [
+      [
+       "Er geht zum Unterricht, {k:ohne} die Hausaufgaben {p:zu machen}.",
+       "He is going to class without doing the homework.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Ohne} die Hausaufgaben {p:zu machen}, geht er zum Unterricht.",
+       "Without doing the homework, he is going to class.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er geht zum Unterricht, {k:ohne dass} er die Hausaufgaben {a:macht}.",
+       "He is going to class without doing the homework.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Ohne dass} er die Hausaufgaben {a:macht}, geht er zum Unterricht.",
+       "Without doing the homework, he is going to class.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er geht ins Bett, {k:ohne} die Tür {p:zu schließen}.",
+       "He is going to bed without closing the door.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Ohne} die Tür {p:zu schließen}, geht er ins Bett.",
+       "Without closing the door, he is going to bed.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er geht ins Bett, {k:ohne dass} er die Tür {a:schließt}.",
+       "He is going to bed without closing the door.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Ohne dass} er die Tür {a:schließt}, geht er ins Bett.",
+       "Without closing the door, he is going to bed.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er spricht, {k:ohne dass} es einen Partner {a:gibt}.",
+       "He is talking without there being a partner (Nominativ ungleich).",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Ohne dass} es einen Partner {a:gibt}, spricht er.",
+       "Without there being a partner, he is talking.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Der Schüler beantwortete die Frage, {k:ohne} lange {p:nachzudenken}.",
+       "The student answered the question without thinking long.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie sprach weiter, {k:ohne} auf Einwände {p:zu reagieren}.",
+       "She continued speaking without reacting to objections.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er verließ den Raum, {k:ohne} sich {p:zu verabschieden}.",
+       "He left the room without saying goodbye.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie traf eine Entscheidung, {k:ohne} die Konsequenzen {p:zu bedenken}.",
+       "She made a decision without considering the consequences.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er investierte Geld, {k:ohne} Risiken {p:zu kalkulieren}.",
+       "He invested money without calculating risks.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Das Projekt wurde abgeschlossen, {k:ohne dass} Probleme {a:auftraten}.",
+       "The project was completed without any problems occurring.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Die Firma expandierte, {k:ohne dass} sie zusätzliche Ressourcen {a:hatte}.",
+       "The company expanded without having additional resources.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Die Firma expandierte, {k:ohne} zusätzliche Ressourcen {p:zu haben}.",
+       "The company expanded without having additional resources (same subject: more natural with zu).",
+       "besser mit zu"
+      ],
+      [
+       "Er sprach weiter, {k:ohne dass} jemand ihn {a:unterbrach}.",
+       "He continued speaking without anyone interrupting him.",
+       "aus dem Unterricht"
+      ]
+     ]
+    },
+    {
      "t": "Sätze mit ohne … zu",
      "rows": [
       [
@@ -1820,49 +2027,6 @@
        "**(an)statt** + Genitiv",
        "Präposition + Nomen",
        "**Statt des** Meetings schicke ich eine E-Mail."
-      ]
-     ],
-     "sm": false
-    },
-    {
-     "cap": "Beispiele aus dem Unterricht",
-     "sub": "",
-     "head": [
-      "English",
-      "Deutsch"
-     ],
-     "rows": [
-      [
-       "One should do relaxation exercises instead of having stress.",
-       "Man soll Entspannungsübungen machen, **anstatt** Stress **zu haben**."
-      ],
-      [
-       "The manager ignored the warnings instead of reacting on time.",
-       "Der Manager ignorierte die Warnungen, **anstatt** rechtzeitig **zu reagieren**."
-      ],
-      [
-       "He wasted time instead of working productively.",
-       "Er verschwendete Zeit, **anstatt** produktiv **zu arbeiten**."
-      ],
-      [
-       "The government hesitated instead of taking immediate measures.",
-       "Die Regierung zögerte, **anstatt** sofort Maßnahmen **zu ergreifen**."
-      ],
-      [
-       "She started arguing instead of accepting the criticism.",
-       "Sie begann zu argumentieren, **anstatt** die Kritik **anzunehmen**."
-      ],
-      [
-       "She criticised him publicly instead of having a clarifying conversation.",
-       "Sie kritisierte ihn öffentlich, **anstatt** ein klärend**es** Gespräch **zu führen**."
-      ],
-      [
-       "He made impulsive decisions instead of carefully analysing the situation.",
-       "Er traf impulsive Entscheidungen, **anstatt** die Situation sorgfältig **zu analysieren**."
-      ],
-      [
-       "He had planned to attend the meeting; instead he decided to revise the project.",
-       "Er hatte vor, an der Besprechung teilzunehmen. **Stattdessen entschied** er sich, das Projekt selbstständig zu überarbeiten."
       ]
      ],
      "sm": false
@@ -2057,6 +2221,141 @@
     "trotz"
    ],
    "exsets": [
+    {
+     "t": "Alle Sätze aus dem Unterricht",
+     "rows": [
+      [
+       "Man soll die Entspannungsübungen machen, {k:anstatt} Stress {p:zu haben}.",
+       "One should do relaxation exercises instead of having stress.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Anstatt} Stress {p:zu haben}, soll man die Entspannungsübungen machen.",
+       "Instead of having stress, one should do relaxation exercises.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man soll die Entspannungsübungen machen, {k:anstatt dass} man Stress {a:hat}.",
+       "One should do relaxation exercises instead of having stress.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Anstatt dass} man Stress {a:hat}, soll man die Entspannungsübungen machen.",
+       "Instead of having stress, one should do relaxation exercises.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Du sollst gesund essen, {k:statt} nur Pizza {p:zu essen}.",
+       "You should eat healthy instead of eating only pizza.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Statt} nur Pizza {p:zu essen}, sollst du gesund essen.",
+       "Instead of eating only pizza, you should eat healthy.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Statt dass} du nur Pizza {a:isst}, sollst du gesund essen.",
+       "Instead of eating only pizza, you should eat healthy.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Du sollst gesund essen, {k:statt dass} du nur Pizza {a:isst}.",
+       "You should eat healthy instead of eating only pizza.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Du hast Stress. {k:Stattdessen} {a:sollst} du Entspannungsübungen machen.",
+       "You are having stress. Instead of that, you should do relaxation exercises.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Du isst nur Pizza. {k:Stattdessen} {a:sollst} du gesund essen.",
+       "You eat only pizza. Instead of that, you should eat healthy.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er hatte vor, an der Besprechung teilzunehmen, {k:stattdessen} {a:entschied} er sich, das Projekt selbstständig zu überarbeiten.",
+       "He had planned to attend the meeting; instead, he decided to revise the project independently.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Anstatt} {p:aufzugeben}, muss man noch einmal versuchen.",
+       "Instead of giving up, you have to try again. (Heft: Trotz des Aufgebens …, trotz = despite)",
+       "korrigiert"
+      ],
+      [
+       "{k:Anstatt dass} man {a:aufgibt}, muss man noch einmal versuchen.",
+       "Instead of giving up, you have to try again.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man gibt auf. {k:Stattdessen} {a:muss} man noch einmal versuchen.",
+       "You give up. Instead, you have to try again.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie kritisierte ihn öffentlich, {k:anstatt dass} sie ein klärendes Gespräch {a:führte}.",
+       "She criticised him publicly instead of having a clarifying conversation. (Heft: ein klärender Gespräch)",
+       "korrigiert"
+      ],
+      [
+       "Sie kritisierte ihn öffentlich, {k:anstatt} ein klärendes Gespräch {p:zu führen}.",
+       "She criticised him publicly instead of having a clarifying conversation (same subject: better with zu).",
+       "besser mit zu"
+      ],
+      [
+       "Er traf impulsive Entscheidungen, {k:anstatt dass} er die Situation sorgfältig {a:analysierte}.",
+       "He made impulsive decisions instead of carefully analysing the situation.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er traf impulsive Entscheidungen, {k:anstatt} die Situation sorgfältig {p:zu analysieren}.",
+       "He made impulsive decisions instead of carefully analysing the situation (better with zu).",
+       "besser mit zu"
+      ],
+      [
+       "Die Firma reduzierte Personal, {k:anstatt dass} sie innovative Strategien {a:entwickelte}.",
+       "The company reduced staff instead of developing innovative strategies.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Der Staat investierte in das Militär, {k:anstatt dass} er das Bildungssystem {a:reformierte}.",
+       "The state invested in the military instead of reforming the education system. (Heft: investierte in Militär)",
+       "korrigiert"
+      ],
+      [
+       "Er ging zur Arbeit, {k:anstatt dass} er sich {a:ausruhte}.",
+       "He went to work instead of resting.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Der Manager ignorierte die Warnungen, {k:anstatt} rechtzeitig {p:zu reagieren}.",
+       "The manager ignored the warnings instead of reacting on time.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Er verschwendete Zeit, {k:anstatt} produktiv {p:zu arbeiten}.",
+       "He wasted time instead of working productively.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Die Regierung zögerte, {k:anstatt} sofort Maßnahmen {p:zu ergreifen}.",
+       "The government hesitated instead of taking immediate measures.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie begann zu argumentieren, {k:anstatt} die Kritik {p:anzunehmen}.",
+       "She started arguing instead of accepting the criticism.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie ging zur Arbeit, {k:anstatt} sich {p:auszuruhen}.",
+       "She went to work instead of resting.",
+       "aus dem Unterricht"
+      ]
+     ]
+    },
     {
      "t": "Sätze mit (an)statt … zu",
      "rows": [
