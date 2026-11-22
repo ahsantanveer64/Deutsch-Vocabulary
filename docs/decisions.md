@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-11-22: indem = by doing, by means of; dadurch, dass = as a result of, sometimes weil (teacher, via Ahsan).
 - 2026-11-22: All teacher sentences from the PDF "Modalsätze" are on the site ("Alle Sätze aus dem Unterricht" per Grammatik topic), notebook mistakes fixed and tagged "korrigiert" (Heft wording in brackets). mithilfe: with an article always Genitiv; without an article Genitiv or von + Dativ (both as in the teacher's examples).
 - 2026-11-22: Each connector gets its own Grammatik topic, it is easier to understand (Ahsan): 4 indem / dadurch, dass (with durch), 5 mithilfe / mithilfe von, 6 ohne, 7 (an)statt. The former overview topic and the former Modalsätze topic are merged into these.
 - 2026-11-21: Verb families for all books (Ahsan): every notebook base verb with common prefix verbs (stellen: sich vorstellen, einstellen, ausstellen ...) gets 2 to 7 of the most common ones, folded under it. Prefix verbs already in the same list are not repeated but named ("Auch in dieser Liste"). The new rows are not counted in the numbers.

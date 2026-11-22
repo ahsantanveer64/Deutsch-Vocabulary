@@ -605,24 +605,24 @@
    "id": "indem",
    "t": "indem / dadurch, dass (Modalsätze)",
    "hf": true,
-   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?**: how is a goal reached, with which method? English: **by + -ing**. **indem** starts a Nebensatz (verb at the end). **dadurch, dass** means the same, split in two: **dadurch** stands in the main clause, **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ (with the help of = **mithilfe**, see topic 5). Unlike ohne and statt, **indem never takes zu**, also with the same person.",
+   "s": "Modalsätze answer **Wie? Wodurch? Auf welche Art und Weise?** **indem** = **by doing, by means of**: it shows the instrument or method (Mittel). **dadurch, dass** = **as a result of**: the dass part is what leads to the result in the main clause; sometimes it simply means **weil**. Every indem sentence can be rewritten with dadurch, dass. **indem** starts a Nebensatz (verb at the end). In **dadurch, dass**, **dadurch** stands in the main clause and **dass** starts the Nebensatz. With only a noun: **durch** + Akkusativ (with the help of = **mithilfe**, see topic 5). Unlike ohne and statt, **indem never takes zu**, also with the same person.",
    "viz": {
     "boxes": [
      {
       "icon": "1",
       "name": "indem",
-      "sub": "by + -ing",
+      "sub": "by doing, by means of",
       "form": "indem + Verb am Ende",
-      "q": "Die Methode steht im indem-Satz.",
+      "q": "Zeigt das Mittel oder die Methode (Wie?).",
       "ex": "Ich spare Zeit, {k:indem} ich den Prozess {a:automatisiere}.",
       "sig": "Nebensatz (nie mit zu)"
      },
      {
       "icon": "2",
       "name": "dadurch, dass",
-      "sub": "by + -ing, in zwei Teilen",
+      "sub": "as a result of · manchmal = weil",
       "form": "dadurch im Hauptsatz … , dass + Verb am Ende",
-      "q": "Gleiche Bedeutung wie indem, die Methode wird betont.",
+      "q": "Der dass-Teil führt zum Ergebnis im Hauptsatz (Wodurch?).",
       "ex": "Ich spare {k:dadurch} Zeit, {k:dass} ich den Prozess {a:automatisiere}.",
       "sig": "Hauptsatz + Nebensatz"
      },
@@ -664,7 +664,11 @@
      },
      {
       "ex": "Wir sparen {k:dadurch} Kosten, {k:dass} wir {o:die Cloud nutzen}.",
-      "why": "**dadurch, dass**: dadurch im Hauptsatz, Komma vor dass. Gleiche Bedeutung, die Methode wird betont."
+      "why": "**dadurch, dass** (as a result of): dadurch im Hauptsatz, Komma vor dass. Hier gleiche Aussage wie mit indem."
+     },
+     {
+      "ex": "{k:Dadurch, dass} {o:viele Leute ankommen}, eröffnet der Bürgermeister eine neue Straße.",
+      "why": "Hier ist **dadurch, dass** = **weil**: ein Grund, keine Methode. Mit indem geht dieser Satz nicht."
      },
      {
       "ex": "{k:Durch} {o:die Nutzung der Cloud} sparen wir Kosten.",
@@ -680,16 +684,16 @@
      "ex": "{k:Durch} regelmäßiges Üben lernt man schneller."
     },
     {
-     "q": "Soll der Nebensatz einfach anschließen?",
+     "q": "Zeigst du das Mittel / die Methode (by doing)?",
      "a": "indem",
      "f": "Verb am Ende, nie zu",
      "ex": "Ich lerne Wörter, {k:indem} ich sie laut {a:wiederhole}."
     },
     {
-     "q": "Möchtest du die Methode betonen (dadurch im Hauptsatz)?",
+     "q": "Führt etwas zu einem Ergebnis (as a result of, oft wie weil)?",
      "a": "dadurch, dass",
-     "f": "Verb am Ende",
-     "ex": "Ich lerne Wörter {k:dadurch}, {k:dass} ich sie laut {a:wiederhole}."
+     "f": "dadurch im Hauptsatz, dass + Verb am Ende",
+     "ex": "{k:Dadurch, dass} viele Kollegen krank {a:sind}, verzögert sich das Projekt."
     }
    ],
    "tables": [
