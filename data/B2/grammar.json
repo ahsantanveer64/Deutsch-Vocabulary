@@ -1200,18 +1200,18 @@
      "rows": [
       [
        "**mithilfe** + Genitiv",
-       "mit Artikelwort: der, des, eines, meines, meiner, keiner, dieses …",
-       "**Mithilfe der** neuen Software sparen wir Zeit. · **Mithilfe meines** Managers …"
+       "Artikelwort: der, ein, mein, ihr, sein, kein, dieser …",
+       "**Mithilfe meines** Managers · **mithilfe eines** Dolmetschers · **mithilfe seines** Kollegen"
       ],
       [
-       "**mithilfe** + Genitiv **oder** **mithilfe von** + Dativ",
-       "Adjektiv ohne Artikel",
-       "**Mithilfe moderner** Technologien … · **Mithilfe von modernen** Geräten …"
+       "**beides**, Genitiv formeller",
+       "Adjektiv oder viele, **ohne** Artikel",
+       "**Mithilfe moderner** Technologien · **mithilfe von modernen** Technologien"
       ],
       [
        "**mithilfe von** + Dativ",
-       "nur das Nomen, kein Artikel",
-       "**Mithilfe von** Kollegen habe ich das Projekt beendet."
+       "nur das Nomen oder ein Name",
+       "**Mithilfe von** Kollegen · von Python · von KI · von Deutschland"
       ],
       [
        "**mit** + Possessiv + **Hilfe**",
@@ -1256,14 +1256,52 @@
       ]
      ],
      "sm": false
+    },
+    {
+     "cap": "Typische Fehler",
+     "sub": "",
+     "head": [
+      "Falsch",
+      "Richtig",
+      "Warum"
+     ],
+     "rows": [
+      [
+       "Mithilfe **von den** Bemühungen",
+       "Mithilfe **der** Bemühungen",
+       "Artikelwort → Genitiv, kein von."
+      ],
+      [
+       "mithilfe **von meinem** Manager",
+       "mithilfe **meines** Managers",
+       "Possessivartikel → Genitiv."
+      ],
+      [
+       "mithilfe **von** USA",
+       "mithilfe **der** USA",
+       "die USA hat einen Artikel (auch: der Schweiz)."
+      ],
+      [
+       "mithilfe seines **Kollegens**",
+       "mithilfe seines **Kollegen**",
+       "n-Deklination: im Genitiv kein -s (des Kunden, des Praktikanten)."
+      ],
+      [
+       "mithilfe **von externer** Berater",
+       "mithilfe **externer** Berater · mithilfe **von externen** Beratern",
+       "Die Endung zeigt den Fall: -er = Genitiv, -en nach von = Dativ."
+      ]
+     ],
+     "sm": false
     }
    ],
    "nm": 1,
    "exn": 3,
    "pts": [
     "**mithilfe + Genitiv** when there is an article or adjective: mithilfe **der** Daten, mithilfe **externer** Berater. **mithilfe von + Dativ** without an article: mithilfe **von** Freunden, mithilfe **von** modernen Geräten.",
-    "**Spelling:** mithilfe (one word) and mit Hilfe (two words) are both correct.",
-    "For a **person as a pronoun**, say **mit seiner / ihrer Hilfe**, not mithilfe von ihm."
+    "For a **person as a pronoun**, say **mit seiner / ihrer Hilfe**, not mithilfe von ihm.",
+    "**Spelling:** **mithilfe** (recommended by Duden) or **mit Hilfe**; both are correct.",
+    "Checked in dict.cc: mithilfe [+Gen.] and mithilfe von [+Dat.], both = by means of, with the help of."
    ],
    "ex": [
     "{k:Mithilfe} eines Mentors hat er sich schnell eingearbeitet.",
