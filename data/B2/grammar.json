@@ -1319,6 +1319,188 @@
     "(an)statt dass",
     "stattdessen",
     "trotz"
+   ],
+   "exsets": [
+    {
+     "t": "Sätze mit (an)statt … zu",
+     "rows": [
+      [
+       "Wir sollten den Prozess automatisieren, {k:anstatt} jeden Bericht manuell {p:erstellen zu müssen}.",
+       "We should automate the process instead of having to create every report manually.",
+       "Modalverb"
+      ],
+      [
+       "{k:Statt} stundenlang auf eine Antwort {p:warten zu müssen}, habe ich den Support direkt angerufen.",
+       "Instead of having to wait hours for an answer, I called support directly.",
+       "Modalverb"
+      ],
+      [
+       "{k:Anstatt} alles allein {p:lösen zu wollen}, solltest du das Team um Hilfe bitten.",
+       "Instead of wanting to solve everything alone, you should ask the team for help.",
+       "Modalverb"
+      ],
+      [
+       "Er hat das Update sofort {a:installiert}, {k:anstatt} es vorher {p:zu testen}.",
+       "He installed the update straight away instead of testing it first.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Der Kunde hat sich {a:beschwert}, {k:statt} die Anleitung {p:zu lesen}.",
+       "The customer complained instead of reading the instructions.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Sie wurde befördert, {k:anstatt} {p:entlassen zu werden}.",
+       "She was promoted instead of being laid off.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Die alten Daten wurden gelöscht, {k:statt} {p:archiviert zu werden}.",
+       "The old data was deleted instead of being archived.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Du {a:hättest} den Kunden anrufen sollen, {k:anstatt} ihm zehn E-Mails {p:zu schreiben}.",
+       "You should have called the customer instead of writing him ten e-mails.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Ich {a:hätte} lieber eine Weiterbildung gemacht, {k:statt} nur Überstunden {p:zu machen}.",
+       "I would rather have done further training instead of just doing overtime.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Wir {a:hätten} den Fehler früher melden müssen, {k:anstatt} ihn {p:zu ignorieren}.",
+       "We should have reported the bug earlier instead of ignoring it.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "{k:Anstatt} {p:aufzugeben}, {a:hätte} er es noch einmal versuchen können.",
+       "Instead of giving up, he could have tried again.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit (an)statt dass",
+     "rows": [
+      [
+       "Ich erledige das selbst, {k:anstatt dass} du am Wochenende arbeiten {a:musst}.",
+       "I will do it myself instead of you having to work at the weekend.",
+       "Modalverb"
+      ],
+      [
+       "Die Firma bietet Gleitzeit an, {k:statt dass} alle um 8 Uhr da sein {a:müssen}.",
+       "The company offers flexitime instead of everyone having to be there at 8.",
+       "Modalverb"
+      ],
+      [
+       "Wir schreiben ein Skript, {k:anstatt dass} jemand die Daten jede Woche kopieren {a:muss}.",
+       "We are writing a script instead of someone having to copy the data every week.",
+       "Modalverb"
+      ],
+      [
+       "Der Teamleiter entscheidet allein, {k:statt dass} das Team mitreden {a:darf}.",
+       "The team leader decides alone instead of the team being allowed to have a say.",
+       "Modalverb"
+      ],
+      [
+       "Am Ende hat der Praktikant die Fehler gefunden, {k:anstatt dass} die Tester sie {p:gefunden} {a:haben}.",
+       "In the end the intern found the bugs instead of the testers finding them.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Kunden haben selbst eine Lösung gefunden, {k:anstatt dass} unser Support ihnen {p:geholfen} {a:hat}.",
+       "The customers found a solution themselves instead of our support helping them.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Stelle wurde gestrichen, {k:anstatt dass} ein Nachfolger {p:gesucht} {a:wurde}.",
+       "The position was cut instead of a successor being sought.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Das Projekt wurde gestoppt, {k:statt dass} mehr Personal {p:eingestellt} {a:wurde}.",
+       "The project was stopped instead of more staff being hired.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Ich {a:hätte} die Aufgabe lieber selbst übernommen, {k:anstatt dass} du Überstunden machen {a:musstest}.",
+       "I would rather have taken on the task myself instead of you having to do overtime.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Der Manager {a:hätte} eingreifen müssen, {k:anstatt dass} die Kollegen den Streit allein lösen {a:mussten}.",
+       "The manager should have intervened instead of the colleagues having to settle the dispute on their own.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Es {a:wäre} besser gewesen, miteinander zu sprechen, {k:statt dass} jeder nur E-Mails {p:geschrieben} {a:hat}.",
+       "It would have been better to talk to each other instead of everyone only writing e-mails.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit stattdessen",
+     "rows": [
+      [
+       "Der Drucker ist kaputt. {k:Stattdessen} {a:müssen} wir alles digital unterschreiben.",
+       "The printer is broken. Instead, we have to sign everything digitally.",
+       "Modalverb"
+      ],
+      [
+       "Wir können das Meeting nicht verschieben. {k:Stattdessen} {a:kann} ich Ihnen die Folien vorab schicken.",
+       "We cannot postpone the meeting. Instead, I can send you the slides in advance.",
+       "Modalverb"
+      ],
+      [
+       "Er darf nicht im Homeoffice arbeiten. {k:Stattdessen} {a:muss} er jeden Tag ins Büro pendeln.",
+       "He is not allowed to work from home. Instead, he has to commute to the office every day.",
+       "Modalverb"
+      ],
+      [
+       "Er hat nicht gekündigt. {k:Stattdessen} {a:hat} er mit seinem Chef über mehr Gehalt {p:gesprochen}.",
+       "He did not resign. Instead, he talked to his boss about a higher salary.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Ich bin nicht mit dem Auto gefahren. {k:Stattdessen} {a:habe} ich die S-Bahn {p:genommen}.",
+       "I did not go by car. Instead, I took the S-Bahn.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Lieferung ist nicht angekommen. {k:Stattdessen} {a:hat} der Kunde eine falsche Rechnung {p:bekommen}.",
+       "The delivery did not arrive. Instead, the customer received a wrong invoice.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Das alte System wurde nicht repariert. {k:Stattdessen} {a:wurde} eine neue Software {p:eingeführt}.",
+       "The old system was not repaired. Instead, new software was introduced.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Die Konferenz in Berlin wurde abgesagt. {k:Stattdessen} {a:wurde} ein Online-Meeting {p:organisiert}.",
+       "The conference in Berlin was cancelled. Instead, an online meeting was organised.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Wir haben drei Wochen auf die Freigabe gewartet. {k:Stattdessen} {a:hätten} wir sofort beim Kunden nachfragen sollen.",
+       "We waited three weeks for the approval. Instead, we should have asked the customer right away.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Er hat die Fehler ignoriert. {k:Stattdessen} {a:hätte} er sie dokumentieren müssen.",
+       "He ignored the errors. Instead, he should have documented them.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Sie hat das Angebot sofort abgelehnt. {k:Stattdessen} {a:hätte} sie über das Gehalt verhandeln können.",
+       "She turned the offer down immediately. Instead, she could have negotiated the salary.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    }
    ]
   }
  ],
