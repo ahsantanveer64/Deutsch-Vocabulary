@@ -2789,6 +2789,369 @@
      ]
     }
    ]
+  },
+  {
+   "no": "9",
+   "id": "modalalt",
+   "t": "Alternativen zu Modalverben",
+   "ts": "Alternativen zu Modalverben",
+   "hf": true,
+   "s": "Every modal verb can be replaced by an expression with **zu + Infinitiv**. The modal verb disappears and the verb goes to the end **with zu** (separable verbs: an**zu**rufen). Useful in writing, emails and job interviews.",
+   "vgleg": [
+    [
+     "a",
+     "Modalverb"
+    ],
+    [
+     "k",
+     "Alternative"
+    ],
+    [
+     "p",
+     "zu + Infinitiv"
+    ]
+   ],
+   "vg": [
+    {
+     "t": "Modalverb → Alternative",
+     "sub": "aus dem Unterricht",
+     "tone": "b",
+     "items": [
+      {
+       "v": "können · Fähigkeit",
+       "n": "ability, capability",
+       "rows": [
+        {
+         "m": "Ich {a:kann} lange {p:schwimmen}.",
+         "alts": [
+          "Ich bin {k:in der Lage}, lange {p:zu schwimmen}.",
+          "Ich bin {k:imstande}, lange {p:zu schwimmen}.",
+          "Ich habe {k:die Fähigkeit}, lange {p:zu schwimmen}.",
+          "Ich bin {k:fähig}, lange {p:zu schwimmen}."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "können · Möglichkeit",
+       "n": "possibility",
+       "rows": [
+        {
+         "m": "Der Lehrer {a:kann} uns {p:fragen}.",
+         "alts": [
+          "{k:Es ist möglich} für den Lehrer, uns {p:zu fragen}.",
+          "Der Lehrer hat {k:die Möglichkeit}, uns {p:zu fragen}."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "müssen · Notwendigkeit",
+       "n": "necessity",
+       "rows": [
+        {
+         "m": "Wir {a:müssen} den Notarzt {p:anrufen}.",
+         "alts": [
+          "Wir sind {k:gezwungen}, den Notarzt {p:anzurufen}.",
+          "{k:Es ist notwendig} (für uns), den Notarzt {p:anzurufen}.",
+          "{k:Es ist erforderlich} (für uns), den Notarzt {p:anzurufen}.",
+          "Wir sind {k:verpflichtet}, den Notarzt {p:anzurufen}. (to be bound to do something)"
+         ]
+        }
+       ],
+       "fx": "Heft: Es ist verpflichtet (für uns), … A person is verpflichtet (Duden: er ist zu dieser Zahlung verpflichtet), so: Wir sind verpflichtet, …"
+      },
+      {
+       "v": "möchten · Wunsch, Lust",
+       "n": "wish, desire",
+       "rows": [
+        {
+         "m": "Wir {a:möchten} Wasser {p:trinken}.",
+         "alts": [
+          "Wir haben {k:Lust}, Wasser {p:zu trinken}.",
+          "Wir haben {k:den Wunsch}, Wasser {p:zu trinken}."
+         ]
+        }
+       ],
+       "fx": "Heft: Wir haben Wunsch, … The article is needed: den Wunsch haben, etw. zu tun (dict.cc)."
+      },
+      {
+       "v": "dürfen · Erlaubnis",
+       "n": "permission",
+       "rows": [
+        {
+         "m": "Man {a:darf} hier {p:rauchen}.",
+         "alts": [
+          "{k:Es ist erlaubt}, hier {p:zu rauchen}.",
+          "{k:Es ist gestattet}, hier {p:zu rauchen}."
+         ]
+        },
+        {
+         "m": "Die Besucher {a:dürfen} das Internet {p:benutzen}.",
+         "alts": [
+          "Die Besucher haben {k:die Erlaubnis}, das Internet {p:zu benutzen}.",
+          "Die Besucher haben {k:das Recht}, das Internet {p:zu benutzen}."
+         ]
+        }
+       ],
+       "fx": "Heft: Internet benutzen. Duden: das Internet, and all its examples use the article."
+      },
+      {
+       "v": "dürfen · Verbot",
+       "n": "prohibition",
+       "rows": [
+        {
+         "m": "Man {a:darf} dort nicht {p:rauchen}.",
+         "alts": [
+          "{k:Es ist nicht erlaubt}, dort {p:zu rauchen}.",
+          "{k:Es ist nicht gestattet}, dort {p:zu rauchen}.",
+          "{k:Es ist verboten}, dort {p:zu rauchen}.",
+          "Die Besucher haben {k:keine Erlaubnis}, dort {p:zu rauchen}."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "wollen · eigener Wille",
+       "n": "to intend, to aim, to plan",
+       "rows": [
+        {
+         "m": "Ich {a:will} eine Reise {p:machen}.",
+         "alts": [
+          "Ich habe {k:die Absicht}, eine Reise {p:zu machen}.",
+          "Ich {k:habe vor}, eine Reise {p:zu machen}.",
+          "Ich {k:beabsichtige}, eine Reise {p:zu machen}.",
+          "Ich {k:plane}, eine Reise {p:zu machen}."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "sollen · Forderung",
+       "n": "to be required to do something",
+       "rows": [
+        {
+         "m": "Man {a:soll} die Hausaufgabe regelmäßig {p:machen}.",
+         "alts": [
+          "{k:Es ist verpflichtend}, die Hausaufgabe regelmäßig {p:zu machen}. (obligatory, binding)",
+          "Man ist {k:verpflichtet}, die Hausaufgabe regelmäßig {p:zu machen}. (obliged)"
+         ]
+        }
+       ],
+       "fx": "Heft: Mann soll … man (one, pronoun) has one n; der Mann is a man."
+      },
+      {
+       "v": "sollen · aufgefordert sein",
+       "n": "to be required to do something",
+       "rows": [
+        {
+         "m": "Er {a:soll} die Bücher {p:bestellen}.",
+         "alts": [
+          "Er ist {k:aufgefordert}, die Bücher {p:zu bestellen}."
+         ]
+        }
+       ],
+       "fx": "Heft note: generally some physical activity. Duden: auffordern = von jemandem verlangen, etwas zu tun; not only physical activity."
+      }
+     ]
+    }
+   ],
+   "tables": [],
+   "nm": 1,
+   "ex": [],
+   "pts": [
+    "**zu in the middle** for separable verbs: anrufen → an**zu**rufen, absagen → ab**zu**sagen, ausfüllen → aus**zu**füllen, mitbringen → mit**zu**bringen.",
+    "**Es ist** + adjective, no person as subject: möglich, notwendig, erforderlich, erlaubt, gestattet, verboten, verpflichtend. **Person + sein**: in der Lage, imstande, fähig, gezwungen, verpflichtet, aufgefordert.",
+    "**Lust haben** has no article (Duden, dict.cc: Lust haben). **den Wunsch haben**, **die Absicht haben** have one (dict.cc).",
+    "**möglich**: Duden writes jemandem ist etwas möglich: Es ist **dem Lehrer** möglich, uns zu fragen. The class version with für is kept as in the notebook.",
+    "**sich merken** takes a Dativ pronoun: Ich bin fähig, **mir** Namen leicht zu merken. **sich bewerben um** + Akk: mich um eine neue Stelle zu bewerben."
+   ],
+   "ubc": [
+    "kann",
+    "muss",
+    "darf",
+    "will",
+    "soll",
+    "möchte"
+   ],
+   "ub": [
+    [
+     "Ich bin in der Lage, Python zu programmieren. = Ich ___ Python programmieren.",
+     "**kann** (in der Lage sein = Fähigkeit)"
+    ],
+    [
+     "Ich bin gezwungen, das Update sofort zu installieren. = Ich ___ das Update sofort installieren.",
+     "**muss** (gezwungen sein = Notwendigkeit)"
+    ],
+    [
+     "Es ist erlaubt, hier zu parken. = Man ___ hier parken.",
+     "**darf** (Erlaubnis)"
+    ],
+    [
+     "Es ist verboten, das Passwort weiterzugeben. = Man ___ das Passwort nicht weitergeben.",
+     "**darf** (nicht dürfen = Verbot)"
+    ],
+    [
+     "Ich habe vor, mich bei SAP zu bewerben. = Ich ___ mich bei SAP bewerben.",
+     "**will** (vorhaben = eigener Wille)"
+    ],
+    [
+     "Er ist aufgefordert, den Bericht bis Freitag zu schicken. = Er ___ den Bericht bis Freitag schicken.",
+     "**soll** (aufgefordert sein)"
+    ],
+    [
+     "Ich habe Lust, heute früher Feierabend zu machen. = Ich ___ heute früher Feierabend machen.",
+     "**möchte** (Lust haben = Wunsch)"
+    ],
+    [
+     "Sie ist imstande, das Problem allein zu lösen. = Sie ___ das Problem allein lösen.",
+     "**kann** (imstande sein = Fähigkeit)"
+    ],
+    [
+     "Es ist notwendig, die Daten vorher zu sichern. = Man ___ die Daten vorher sichern.",
+     "**muss** (notwendig = Notwendigkeit)"
+    ],
+    [
+     "Ich habe die Absicht, nächstes Jahr ein Zertifikat zu machen. = Ich ___ nächstes Jahr ein Zertifikat machen.",
+     "**will** (die Absicht haben)"
+    ]
+   ],
+   "exsets": [
+    {
+     "t": "Übersetzungen aus dem Unterricht",
+     "rows": [
+      [
+       "Ich bin {k:in der Lage}, mich stundenlang {p:zu konzentrieren}, wenn ich lerne.",
+       "I am able to concentrate for hours when I am learning.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich bin {k:imstande}, dieses Problem allein {p:zu lösen}.",
+       "I am capable of solving this problem alone.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich habe {k:die Fähigkeit}, in stressigen Situationen ruhig {p:zu bleiben}.",
+       "I have the ability to stay calm in stressful situations.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir sind {k:in der Lage}, Ihnen bei Ihrer Bewerbung {p:zu helfen}.",
+       "We are able to help you with your application. (du: dir bei deiner Bewerbung)",
+       "korrigiert"
+      ],
+      [
+       "Sie ist {k:in der Lage}, eine wichtige Entscheidung {p:zu treffen}.",
+       "She is in a position to make an important decision.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Sie sind {k:in der Lage}, sich schnell an neue Situationen {p:anzupassen}.",
+       "They are able to adapt quickly to new situations. (sich anpassen an)",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich bin {k:imstande}, unter Druck {p:zu arbeiten}.",
+       "I am capable of working under pressure.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich bin {k:fähig}, mir Namen leicht {p:zu merken}.",
+       "I am capable of remembering names easily. (sich merken: Dativ)",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir sind {k:gezwungen}, das Gebäude sofort {p:zu verlassen}.",
+       "We are forced to leave the building immediately.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Es ist erforderlich}, das Formular vor dem Termin {p:auszufüllen}.",
+       "It is required to fill out the form before the appointment.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Es ist notwendig}, sich nach der Operation {p:auszuruhen} / {p:zu erholen}.",
+       "It is necessary to rest after the operation.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir sind {k:gezwungen}, die Veranstaltung wegen schlechten Wetters {p:abzusagen}.",
+       "We are forced to cancel the event due to bad weather.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir haben {k:den Wunsch}, unser eigenes Unternehmen {p:zu gründen}.",
+       "We have the desire to start our own business.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir haben {k:den Wunsch}, mehr Zeit mit unserer Familie {p:zu verbringen}.",
+       "We have the desire to spend more time with our family.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Wir haben {k:Lust}, im Park spazieren {p:zu gehen}.",
+       "We feel like going for a walk in the park.",
+       "korrigiert"
+      ],
+      [
+       "Wir haben {k:Lust}, ein neues Rezept {p:auszuprobieren}.",
+       "We feel like trying a new recipe.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich habe {k:die Erlaubnis}, freitags {p:zu arbeiten}.",
+       "I have permission to work on Fridays.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Es ist erlaubt} / {k:gestattet}, den Aufzug in Notfällen {p:zu benutzen}.",
+       "It is permitted to use the elevator in emergencies.",
+       "aus dem Unterricht"
+      ],
+      [
+       "{k:Es ist nicht erlaubt}, Haustiere ins Restaurant {p:mitzubringen}.",
+       "It is not allowed to bring pets into the restaurant. (ins = in das)",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich habe {k:die Absicht}, dieses Jahr Spanisch {p:zu lernen}.",
+       "I intend to learn Spanish this year.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich {k:habe vor}, mich um eine neue Stelle {p:zu bewerben}.",
+       "I plan to apply for a new job. (sich bewerben um + Akk)",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich habe {k:die Absicht}, meine Englischkenntnisse {p:zu verbessern}.",
+       "I have the intention to improve my English skills.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Ich {k:beabsichtige}, morgen mit ihm {p:zu sprechen}.",
+       "I intend to talk with him tomorrow.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man ist {k:verpflichtet}, Steuern pünktlich {p:zu bezahlen}.",
+       "One is obliged to pay taxes on time.",
+       "aus dem Unterricht"
+      ],
+      [
+       "Man ist {k:verpflichtet}, auf der Baustelle Schutzkleidung {p:anzuziehen} / {p:zu tragen}.",
+       "One is obliged to wear protective clothing on the construction site.",
+       "aus dem Unterricht"
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    "Translation: Heft **Wir haben die Lust, im Park spazieren zu gehen** → **Wir haben Lust, …** (Duden, dict.cc: Lust haben).",
+    "Translation: Heft **Ihnen bei ihrer/deiner Bewerbung**: Ihnen (formal) goes with **Ihrer** (capital I); informal is **dir bei deiner Bewerbung**."
+   ]
   }
  ],
  "categories": [
@@ -2813,6 +3176,12 @@
    "Infinitiv",
    [
     "ohnezu"
+   ]
+  ],
+  [
+   "Modalverben",
+   [
+    "modalalt"
    ]
   ]
  ]

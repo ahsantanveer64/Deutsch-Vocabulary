@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-23
+- B2 Grammatik: new group "Modalverben" with topic 9 "Alternativen zu Modalverben" from the notebook (Kapitel 2): one card per modal verb and meaning with its zu-Infinitiv alternatives, 25 class translations, Übung (choose the modal verb). Notebook errors kept with korrigiert notes (Es ist verpflichtet, Wir haben Wunsch, Mann soll, Internet without article, die Lust, Ihnen/deiner). Design: verb cards can show modal sentence → alternatives and a korrigiert note.
 - B2 Grammatik "Infinitiv ohne zu": removed the green "Achtung: mit zu" group (haben/sein + zu, es bleibt, scheinen, brauchen) and the Übung items, mistake card, notes and examples that belonged only to it.
 - B2 Grammatik "Infinitiv ohne zu" reorganised: three colour groups of verb cards (red kein zu, orange mit oder ohne zu, green Achtung: mit zu), each with one example and English; typical mistakes as cards; flow, comparison and duplicate tables removed. Design: new optional "vg" verb-group block in the grammar renderer.
 - B2 Grammatik: new group "Infinitiv" with topic 8 "Infinitiv ohne zu": verbs that never take zu (Modalverben, werden, würde, lassen, bleiben, gehen, hören, sehen, fühlen, spüren), verbs with or without zu (helfen, lernen, lehren), look-alikes that need zu (haben, sein, es bleibt, scheinen, brauchen), typical mistakes, Übung. Rules checked in each verb's Duden entry.
