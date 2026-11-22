@@ -47,6 +47,9 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## C1 notebook corrections (shown on the site as "korrigiert")
 
+- voraussetzen: notebook "to require / to presuppose / to support"; it does not mean to support (= unterstützen); third meaning is to suppose / to assume.
+- "ein vielversprechende Lernmethode": die Lernmethode is feminine, so eine vielversprechende Lernmethode.
+- Das Bewerbungsvideo: the notebook word is wechselnd (changing), not the verb wechseln; aufwändig is the notebook spelling (aufwendig is also correct).
 - das Schönheitsbewusstsein: notebook wrote "die"; correct article is das.
 - die Zweckentfremdung: notebook "misuse for another person"; means use for another purpose (for example a flat used as a holiday rental).
 - einspeisen / eingespeist: notebook "einspeichern / to dissolve"; correct is einspeisen = to feed in (electricity into the grid).

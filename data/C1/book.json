@@ -15,7 +15,9 @@
   "IA",
   "L5",
   "L6",
-  "L7"
+  "L7",
+  "IV",
+  "AL"
  ],
  "BERS": [
   [
@@ -42,7 +44,9 @@
     "IA",
     "L5",
     "L6",
-    "L7"
+    "L7",
+    "IV",
+    "AL"
    ]
   ]
  ],
@@ -61,7 +65,9 @@
   "IA": "LES",
   "L5": "LES",
   "L6": "LES",
-  "L7": "LES"
+  "L7": "LES",
+  "IV": "LES",
+  "AL": "LES"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -78,7 +84,9 @@
   "IA": "Wichtige Adjektive",
   "L5": "Ökostrom und Energie",
   "L6": "Minimalismus und Konsum",
-  "L7": "Das Bewerbungsvideo"
+  "L7": "Das Bewerbungsvideo",
+  "IV": "Wichtige Verben",
+  "AL": "Adjektive: Lernen und Sprache"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -95,7 +103,9 @@
   "IA": "Wichtige Adjektive",
   "L5": "Ökostrom und Energie",
   "L6": "Minimalismus und Konsum",
-  "L7": "Das Bewerbungsvideo"
+  "L7": "Das Bewerbungsvideo",
+  "IV": "Wichtige Verben",
+  "AL": "Adjektive: Lernen und Sprache"
  },
  "SG": [],
  "THEMES": {

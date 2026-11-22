@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-22
+- C1 from new notebook pages: two new Lesen categories after "Das Bewerbungsvideo": "Wichtige Verben" (17, notebook "Imp verbs") and "Adjektive: Lernen und Sprache" (34, notebook "Adj", incl. 3 phrases). Words already elsewhere in C1 are kept (notebook) but counted once. Das Bewerbungsvideo: aufwendig → aufwändig (notebook spelling), wechseln → wechselnd (changing, as in the notebook). Corrections: voraussetzen ("to support" in the notebook), "ein vielversprechende Lernmethode" → eine. Synonyms linked: berücksichtigen, verdeutlichen ~ veranschaulichen, aussagekräftig ~ informativ, aufschlussreich.
 - Copyright year changed to © 2024 Ahsan Tanveer (all pages and README).
 
 ## 2026-11-21
