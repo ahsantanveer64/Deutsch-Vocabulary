@@ -3773,7 +3773,7 @@ J9,der Datensatz,record; data set,,,,"der Datensatz, ¨-e",Datensätze,Die Tabel
 J9,die Tabelle,table; spreadsheet,,,,"die Tabelle, -n",Tabellen,In dieser Tabelle stehen alle offenen Tickets.,,,,,,,,,,,,,,,,,jb27,3857,,jb27,,,,1,,,U,0,J9,
 J9,die Spalte,column,,,,"die Spalte, -n",Spalten,Bitte fügen Sie eine Spalte für das Datum hinzu.,,,,,,,,,,,,,,,,,jb27,3858,,jb27,,,,1,,,U,0,J9,
 J9,die Zeile,row; line,,,,"die Zeile, -n",Zeilen,Jede Zeile steht für einen Auftrag.,,,,,,,,,,,,,,,,,jb27,3859,,jb27,,,,1,,,U,0,J9,
-J9,das Feld,field,,,,"das Feld, -er",Felder,"Das Feld „Status"" ist leider oft leer.",,der Bereich,,,,,,,,,,,,,,,jb27,3860,,jb27,,,,1,,,U,0,J9,
+J9,das Feld,field,,,,"das Feld, -er",Felder,"Das Feld „Status“ ist leider oft leer.",,der Bereich,,,,,,,,,,,,,,,jb27,3860,,jb27,,,,1,,,U,0,J9,
 J9,der Wert,value,,,,"der Wert, -e",Werte,Einige Werte fehlen in der Quelldatei.,,,,,,,,,,,,,,,,,jb27,3861,,jb27,,,,1,,,U,0,J9,
 J9,das Datenmodell,data model,,,,"das Datenmodell, -e",Datenmodelle,Ein sauberes Datenmodell ist die Basis für jeden Power-BI-Bericht.,,,,,,,,,,,,,,,,,jb27,3862,,jb27,,,,1,,,U,0,J9,
 J9,die Beziehung,relationship (between tables),,,,"die Beziehung, -en",Beziehungen,Zwischen den beiden Tabellen fehlt noch eine Beziehung.,,,,,,,,,,,,,,,,,jb27,3863,,jb27,,,,1,,,U,0,J9,
