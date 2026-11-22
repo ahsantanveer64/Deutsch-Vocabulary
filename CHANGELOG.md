@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-23
+- B2 Grammatik "Infinitiv ohne zu" reorganised: three colour groups of verb cards (red kein zu, orange mit oder ohne zu, green Achtung: mit zu), each with one example and English; typical mistakes as cards; flow, comparison and duplicate tables removed. Design: new optional "vg" verb-group block in the grammar renderer.
 - B2 Grammatik: new group "Infinitiv" with topic 8 "Infinitiv ohne zu": verbs that never take zu (Modalverben, werden, würde, lassen, bleiben, gehen, hören, sehen, fühlen, spüren), verbs with or without zu (helfen, lernen, lehren), look-alikes that need zu (haben, sein, es bleibt, scheinen, brauchen), typical mistakes, Übung. Rules checked in each verb's Duden entry.
 
 ## 2026-11-22
