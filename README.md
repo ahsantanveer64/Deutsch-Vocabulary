@@ -106,4 +106,4 @@ The site is plain HTML. `python3 build/build.py` regenerates `B1/`, `B2/`, `C1/`
 
 `data/*/words.csv` are ordinary tables: import them into Anki, a spreadsheet, a database or another website.
 
-© 2026 Ahsan Tanveer
+© 2024 Ahsan Tanveer

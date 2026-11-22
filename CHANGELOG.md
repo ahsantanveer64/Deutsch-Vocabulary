@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-11-22
+- Copyright year changed to © 2024 Ahsan Tanveer (all pages and README).
+
 ## 2026-11-21
 - B2 Grammatik, topic 1 (Passiv: wurde oder war?) in a new visual layout (trial): "Auf einen Blick" picture (Vorgang → Zustand), Hilfsverb and Partizip II as coloured blocks in the examples, a yes/no path instead of the decision table, 3 examples first, a clickable Übung (pick wurde / ist / war ..., turns green or red), mistakes as ✗ / ✓ cards, and the other tables, tips and more examples folded away.
 - Wortfamilie closes by itself: a click on another word, row or anywhere else on the page closes the open family; only one family is open at a time. Clicks inside the family or in a pop-up card keep it open.
