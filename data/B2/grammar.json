@@ -2573,7 +2573,7 @@
    "id": "ohnezu",
    "t": "Infinitiv ohne zu",
    "ts": "Infinitiv ohne zu",
-   "s": "**zu + Infinitiv** is the normal form (versuchen, vorhaben, vergessen, Lust haben …). Learn only the exceptions: the red verbs take **no zu**, the orange ones allow both, and the green ones look similar but **need zu**. Checked in the Duden entry of each verb.",
+   "s": "**zu + Infinitiv** is the normal form (versuchen, vorhaben, vergessen, Lust haben …). Learn only the exceptions: the red verbs take **no zu**, the orange ones allow both. Checked in the Duden entry of each verb.",
    "tables": [
     {
      "cap": "Typische Fehler",
@@ -2608,11 +2608,6 @@
        "Wir gehen heute Mittag zu essen.",
        "Wir gehen heute Mittag **essen**.",
        "gehen + Infinitiv: kein zu."
-      ],
-      [
-       "Ich habe noch viel erledigen.",
-       "Ich habe noch viel **zu erledigen**.",
-       "haben im Sinn von müssen braucht zu."
       ]
      ],
      "sm": false
@@ -2621,8 +2616,6 @@
    "nm": 1,
    "pts": [
     "**Separable verbs** too: no zu in the middle: Ich muss dich **anrufen** (not anzurufen).",
-    "**müssen vs. brauchen**, same meaning, different rule: Du **musst** nicht **kommen** (Modalverb, kein zu). Du **brauchst** nicht **zu kommen** (mit zu).",
-    "**bleiben** two ways: Bitte **bleiben** Sie **sitzen** (kein zu). Es **bleibt abzuwarten** (mit zu).",
     "**Perfekt with modal verbs**: the Infinitiv replaces the Partizip II: Ich **habe** nicht früher **kommen können**. (Duden: konnte, hat … können)",
     "**hören, helfen** in the Perfekt: both forms are correct (Duden): Ich habe ihn kommen **hören** / **gehört**. Sie hat ihm suchen **helfen** / **geholfen**. With **sehen**, gesehen is rare: Ich habe sie gehen **sehen**."
    ],
@@ -2646,10 +2639,6 @@
      "**kein zu** (Futur mit werden)"
     ],
     [
-     "Ich habe heute noch drei Tickets ___ bearbeiten.",
-     "**zu** (haben = müssen)"
-    ],
-    [
      "Ich lasse meinen Laptop ___ reparieren.",
      "**kein zu** (lassen)"
     ],
@@ -2658,20 +2647,12 @@
      "**kein zu** (gehen)"
     ],
     [
-     "Der Server scheint wieder ___ laufen.",
-     "**zu** (scheinen)"
-    ],
-    [
      "Ich sehe den Chef ___ kommen.",
      "**kein zu** (sehen)"
     ],
     [
      "Ich würde gern im Homeoffice ___ arbeiten.",
      "**kein zu** (würde)"
-    ],
-    [
-     "Du brauchst heute nicht ins Büro ___ kommen.",
-     "**zu** (brauchen, Standarddeutsch)"
     ],
     [
      "Es ist wichtig, regelmäßig Backups ___ machen.",
@@ -2725,16 +2706,6 @@
        "Die Azubis {a:lernen} gerade {p:programmieren}.",
        "The trainees are learning to program right now.",
        "lernen"
-      ],
-      [
-       "Das Problem {a:ist} leicht {p:zu lösen}.",
-       "The problem is easy to solve.",
-       "sein + zu"
-      ],
-      [
-       "Der Fehler {a:scheint} im Netzwerk {p:zu liegen}.",
-       "The error seems to be in the network.",
-       "scheinen + zu"
       ]
      ]
     }
@@ -2799,7 +2770,6 @@
      "t": "mit oder ohne zu",
      "sub": "beides richtig",
      "tone": "o",
-     "half": true,
      "items": [
       {
        "v": "helfen",
@@ -2815,37 +2785,6 @@
        "v": "lehren",
        "n": "mit zu seltener",
        "ex": "Sie {a:lehrt} die Azubis {p:programmieren}."
-      }
-     ]
-    },
-    {
-     "t": "Achtung: mit zu",
-     "sub": "sieht ähnlich aus, braucht aber zu",
-     "tone": "g",
-     "half": true,
-     "items": [
-      {
-       "v": "haben + zu",
-       "n": "= müssen",
-       "ex": "Ich {a:habe} noch drei Tickets {p:zu bearbeiten}."
-      },
-      {
-       "v": "sein + zu",
-       "n": "= können / müssen + Passiv",
-       "ex": "Das Formular {a:ist} bis Freitag {p:auszufüllen}."
-      },
-      {
-       "v": "es bleibt … zu",
-       "ex": "Es {a:bleibt} {p:abzuwarten}, ob das Update hilft."
-      },
-      {
-       "v": "scheinen",
-       "ex": "Der Server {a:scheint} wieder {p:zu laufen}."
-      },
-      {
-       "v": "brauchen (nicht / nur)",
-       "n": "= nicht müssen · ohne zu nur umgangssprachlich",
-       "ex": "Du {a:brauchst} nicht ins Büro {p:zu kommen}."
       }
      ]
     }
