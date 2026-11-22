@@ -1019,22 +1019,57 @@
      "sm": false
     }
    ],
-   "nm": 3,
+   "nm": 1,
    "pts": [
+    "**Like (an)statt:** the part after **ohne** is what does **not** happen.",
+    "**Past:** with zu, use the Infinitiv Perfekt for something that should have happened before: ohne den Vertrag **gelesen zu haben**, ohne sich **verabschiedet zu haben**.",
+    "**Konjunktiv II after ohne dass** is common and correct, because the action did not happen: Er ging, ohne dass es jemand **bemerkt hätte**. The indicative (bemerkte) is also correct.",
     "With the same person, ohne dass is possible but sounds clumsy. Prefer **ohne … zu**.",
     "Separable verbs: zu in the middle: ohne nach**zu**denken, ohne an**zu**rufen. Reflexive: ohne **sich zu** verabschieden.",
     "Noun version: **ohne + Akkusativ**: **Ohne einen** Test installiere ich nichts."
    ],
    "ex": [
-    "Er geht ins Bett, ohne die Tür zu schließen.",
-    "Ohne die Tür zu schließen, geht er ins Bett.",
-    "Er geht ins Bett, ohne dass er die Tür schließt.",
-    "Er spricht, ohne dass es einen Partner gibt."
+    "Er geht ins Bett, {k:ohne} die Tür {p:zu schließen}.",
+    "{k:Ohne} die Tür {p:zu schließen}, geht er ins Bett.",
+    "Er geht ins Bett, {k:ohne dass} er die Tür {a:schließt}.",
+    "Er spricht, {k:ohne dass} es einen Partner {a:gibt}."
    ],
    "fx": [
     "**Die Firma expandierte, ohne dass sie zusätzliche Ressourcen hatte** is correct, but with the same subject, **ohne** zusätzliche Ressourcen **zu haben** is more natural."
    ],
    "ub": [
+    [
+     "Er verließ den Raum, ___ sich zu verabschieden.",
+     "**ohne** (gleiche Person: er)"
+    ],
+    [
+     "Die Migration lief, ___ die Nutzer etwas bemerkten.",
+     "**ohne dass** (andere Person: die Nutzer)"
+    ],
+    [
+     "Bitte schließen Sie kein Ticket, ohne den Kunden ___ informieren.",
+     "**zu**"
+    ],
+    [
+     "___ einen Test installiere ich nichts.",
+     "**ohne** (+ Akkusativ, nur ein Nomen)"
+    ],
+    [
+     "Er hat gekündigt, ___ sein Team davon wusste.",
+     "**ohne dass**"
+    ],
+    [
+     "Sie antwortete, ohne lange nach___denken.",
+     "**zu** (trennbares Verb: nachzudenken)"
+    ],
+    [
+     "Er unterschrieb den Vertrag, ohne ihn gelesen zu ___.",
+     "**haben** (Infinitiv Perfekt: gelesen zu haben)"
+    ],
+    [
+     "Er wurde versetzt, ohne vorher gefragt zu ___.",
+     "**werden** (Passiv: gefragt zu werden)"
+    ],
     [
      "He signed the contract without reading it.",
      "Er hat den Vertrag unterschrieben, **ohne** ihn **zu lesen**."
@@ -1047,6 +1082,233 @@
      "Don't change the configuration without asking me.",
      "Ändern Sie die Konfiguration nicht, **ohne** mich **zu fragen**."
     ]
+   ],
+   "viz": {
+    "boxes": [
+     {
+      "icon": "1",
+      "name": "ohne … zu",
+      "sub": "gleiche Person · without + -ing",
+      "form": "zu + Infinitiv am Ende",
+      "q": "Kein neues Subjekt, kein konjugiertes Verb.",
+      "ex": "Er hat das Update installiert, {k:ohne} es vorher {p:zu testen}.",
+      "sig": "Nebensatz"
+     },
+     {
+      "icon": "2",
+      "name": "ohne dass",
+      "sub": "andere Person · without someone + -ing",
+      "form": "eigenes Subjekt + Verb am Ende",
+      "q": "Konjugiertes Verb ganz am Ende.",
+      "ex": "Die Migration lief, {k:ohne dass} die Nutzer etwas {a:bemerkten}.",
+      "sig": "Nebensatz"
+     },
+     {
+      "icon": "3",
+      "name": "ohne + Akkusativ",
+      "sub": "nur ein Nomen · without + noun",
+      "form": "ohne + Akkusativ",
+      "q": "Kein Verb, nur ein Nomen.",
+      "ex": "{k:Ohne} einen Test installiere ich nichts.",
+      "sig": "Präposition"
+     }
+    ],
+    "legend": [
+     [
+      "k",
+      "ohne / ohne dass",
+      ""
+     ],
+     [
+      "a",
+      "konjugiertes Verb",
+      ""
+     ],
+     [
+      "p",
+      "zu + Infinitiv",
+      ""
+     ]
+    ]
+   },
+   "cmp": {
+    "title": "Wer macht etwas nicht?",
+    "legend": [
+     [
+      "x",
+      "passiert nicht"
+     ]
+    ],
+    "rows": [
+     {
+      "ex": "Er hat gekündigt, {k:ohne} {x:mit seinem Team zu sprechen}.",
+      "why": "**ohne … zu**: **er** hat nicht mit dem Team gesprochen (gleiche Person, kein neues Subjekt)."
+     },
+     {
+      "ex": "Er hat gekündigt, {k:ohne dass} {x:sein Team davon wusste}.",
+      "why": "**ohne dass**: **sein Team** wusste es nicht (andere Person, eigenes Subjekt). Wie bei (an)statt dass: im ohne-Teil steht, was **nicht** passiert."
+     }
+    ]
+   },
+   "flow": [
+    {
+     "q": "Folgt nur ein Nomen?",
+     "a": "ohne + Akkusativ",
+     "f": "Präposition",
+     "ex": "{k:Ohne} einen Test installiere ich nichts."
+    },
+    {
+     "q": "Gleiche Person in beiden Teilen?",
+     "a": "ohne … zu",
+     "f": "zu + Infinitiv am Ende",
+     "ex": "Er ging, {k:ohne} sich {p:zu verabschieden}."
+    },
+    {
+     "q": "Andere Person im Nebensatz?",
+     "a": "ohne dass",
+     "f": "Verb am Ende",
+     "ex": "Er ging, {k:ohne dass} sein Chef es {a:merkte}."
+    }
+   ],
+   "exn": 3,
+   "ubc": [
+    "ohne",
+    "ohne dass",
+    "zu",
+    "haben",
+    "werden"
+   ],
+   "exsets": [
+    {
+     "t": "Sätze mit ohne … zu",
+     "rows": [
+      [
+       "Er wollte kündigen, {k:ohne} vorher mit seinem Chef {p:sprechen zu müssen}.",
+       "He wanted to resign without having to talk to his boss first.",
+       "Modalverb"
+      ],
+      [
+       "Mit dem neuen Tool können wir Rechnungen bezahlen, {k:ohne} Belege {p:ausdrucken zu müssen}.",
+       "With the new tool we can pay invoices without having to print receipts.",
+       "Modalverb"
+      ],
+      [
+       "Sie hat die Prüfung bestanden, {k:ohne} lange {p:lernen zu müssen}.",
+       "She passed the exam without having to study for long.",
+       "Modalverb"
+      ],
+      [
+       "{k:Ohne} {p:programmieren zu können}, ist es schwer, einen Job in der IT zu finden.",
+       "Without being able to program, it is hard to find a job in IT.",
+       "Modalverb"
+      ],
+      [
+       "Er hat den Vertrag unterschrieben, {k:ohne} ihn {p:gelesen zu haben}.",
+       "He signed the contract without having read it.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Sie ist nach Hause gegangen, {k:ohne} sich {p:verabschiedet zu haben}.",
+       "She went home without having said goodbye.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Er hat das Update {a:installiert}, {k:ohne} es vorher {p:zu testen}.",
+       "He installed the update without testing it first.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Er wurde versetzt, {k:ohne} vorher {p:gefragt zu werden}.",
+       "He was transferred without being asked first.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Die Daten wurden gelöscht, {k:ohne} vorher {p:gesichert zu werden}.",
+       "The data was deleted without being backed up first.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Du {a:hättest} den Server nicht neu starten dürfen, {k:ohne} die Kollegen {p:zu informieren}.",
+       "You should not have restarted the server without informing your colleagues.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Er {a:hätte} das Projekt nie abgeschlossen, {k:ohne} ständig Überstunden {p:zu machen}.",
+       "He would never have finished the project without constantly working overtime.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "{k:Ohne} lange {p:nachzudenken}, {a:hätte} ich das Angebot sofort angenommen.",
+       "Without thinking for long, I would have accepted the offer at once.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    },
+    {
+     "t": "Sätze mit ohne dass",
+     "rows": [
+      [
+       "Sie arbeitet im Homeoffice, {k:ohne dass} der Chef es genehmigen {a:muss}.",
+       "She works from home without the boss having to approve it.",
+       "Modalverb"
+      ],
+      [
+       "Wir lösen das Problem, {k:ohne dass} der Kunde etwas tun {a:muss}.",
+       "We will solve the problem without the customer having to do anything.",
+       "Modalverb"
+      ],
+      [
+       "Die Software aktualisiert sich automatisch, {k:ohne dass} man den Rechner neu starten {a:muss}.",
+       "The software updates itself automatically without you having to restart the computer.",
+       "Modalverb"
+      ],
+      [
+       "Die Migration lief, {k:ohne dass} die Nutzer etwas {p:bemerkt} {a:haben}.",
+       "The migration ran without the users noticing anything.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Er hat gekündigt, {k:ohne dass} sein Team davon {p:erfahren} {a:hat}.",
+       "He resigned without his team finding out about it.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Das Projekt ist gescheitert, {k:ohne dass} jemand die Gründe {p:analysiert} {a:hat}.",
+       "The project failed without anyone analysing the reasons.",
+       "Partizip II (Perfekt)"
+      ],
+      [
+       "Die Preise wurden erhöht, {k:ohne dass} die Kunden {p:informiert} {a:wurden}.",
+       "The prices were raised without the customers being informed.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Das Budget wurde gekürzt, {k:ohne dass} das Team {p:gefragt} {a:wurde}.",
+       "The budget was cut without the team being asked.",
+       "Partizip II (Passiv)"
+      ],
+      [
+       "Er verließ das Büro, {k:ohne dass} es jemand {p:bemerkt} {a:hätte}.",
+       "He left the office without anyone noticing.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Der Server lief zwei Jahre, {k:ohne dass} er ein einziges Mal {p:ausgefallen} {a:wäre}.",
+       "The server ran for two years without failing a single time.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Wir {a:hätten} das Problem nie gelöst, {k:ohne dass} uns der Support {p:geholfen} {a:hätte}.",
+       "We would never have solved the problem without support helping us.",
+       "Konjunktiv II Vergangenheit"
+      ],
+      [
+       "Sie {a:hätte} die Stelle nie bekommen, {k:ohne dass} ihr ehemaliger Chef sie {p:empfohlen} {a:hätte}.",
+       "She would never have got the job without her former boss recommending her.",
+       "Konjunktiv II Vergangenheit"
+      ]
+     ]
+    }
    ]
   },
   {
