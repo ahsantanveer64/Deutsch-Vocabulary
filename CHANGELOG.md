@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-22
+- Grammatik boxes: the round icon (G, D, 1, 2, 3 …) is centred again; the darker subtitle style had also hit the icon.
 - B2 Grammatik topic 5 (mithilfe), final rule checked in dict.cc and Duden: rule table (article word → Genitiv; adjective / viele without article → both; only noun or name → von + Dativ) and "Typische Fehler" cards (von den Bemühungen, von meinem Manager, von USA, Kollegens, von externer Berater). CLAUDE.md: check every rule in dict.cc first.
 - Grammatik boxes: the line under each box title (e.g. "mit Artikelwort (immer) oder Adjektiv") and the short explanation are now dark and bold enough to read, not light grey.
 - B2 Grammatik topic 5: mithilfe + Genitiv also with possessive and kein- articles (meines Managers, meiner Chefin, keiner …): box, rule, path, a comparison example, one new gap (meines) and two sentences.
