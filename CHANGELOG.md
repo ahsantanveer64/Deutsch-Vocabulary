@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-23
+- Konnektoren: nämlich in the Grund group now reads "because (gives the reason afterwards)", second meaning "namely, to be precise" as a note (Duden: begründend = denn; erläuternd = und zwar; dict.cc: 'cause, namely).
 - B2 Grammatik: new group "Überblick" with topic 10 "Alle Konnektoren bis B2": 84 connectors in 11 meaning groups (Grund, Folge, Gegengrund, Gegensatz, Zweck, Zeit, Bedingung, Vergleich, Art und Weise, Aufzählung, Indirekte Frage) with English, word-order type (Pos. 0, Pos. 1, im Satz, Nebensatz, Präposition + Kasus, zweiteilig, zu + Infinitiv) and own example; filter by type and search. Word class and case checked in Duden. Design: new optional "kx" connector list in the grammar renderer.
 - B2 Grammatik: new group "Modalverben" with topic 9 "Alternativen zu Modalverben" from the notebook (Kapitel 2): one card per modal verb and meaning with its zu-Infinitiv alternatives, 25 class translations, Übung (choose the modal verb). Notebook errors kept with korrigiert notes (Es ist verpflichtet, Wir haben Wunsch, Mann soll, Internet without article, die Lust, Ihnen/deiner). Design: verb cards can show modal sentence → alternatives and a korrigiert note.
 - B2 Grammatik "Infinitiv ohne zu": removed the green "Achtung: mit zu" group (haben/sein + zu, es bleibt, scheinen, brauchen) and the Übung items, mistake card, notes and examples that belonged only to it.
