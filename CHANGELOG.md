@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-23
+- Konnektoren: dadurch, dass and indem now use the teacher's English from topic 4 (as a result of, sometimes = weil; by doing, by means of).
 - Konnektoren: full re-check against dict.cc and Duden: aufgrund dessen = as a result of this; sodass also "with the result that"; als = when (past), wenn = when / whenever; bei = at, while (beim + Verb); wie wenn marked umgangssprachlich, zudem gehoben, zwecks formal; wegen / während + Genitiv (ugs. auch Dativ); removed unsourced notes (da "oft am Satzanfang", ehe "gehoben"); als ob / als wenn "meist Konjunktiv"; sondern and entweder … oder examples simplified; Pos. 0 note no longer says "only five".
 - Konnektoren: nämlich in the Grund group now reads "because (gives the reason afterwards)", second meaning "namely, to be precise" as a note (Duden: begründend = denn; erläuternd = und zwar; dict.cc: 'cause, namely).
 - B2 Grammatik: new group "Überblick" with topic 10 "Alle Konnektoren bis B2": 84 connectors in 11 meaning groups (Grund, Folge, Gegengrund, Gegensatz, Zweck, Zeit, Bedingung, Vergleich, Art und Weise, Aufzählung, Indirekte Frage) with English, word-order type (Pos. 0, Pos. 1, im Satz, Nebensatz, Präposition + Kasus, zweiteilig, zu + Infinitiv) and own example; filter by type and search. Word class and case checked in Duden. Design: new optional "kx" connector list in the grammar renderer.
