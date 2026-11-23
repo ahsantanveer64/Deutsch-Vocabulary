@@ -3152,6 +3152,782 @@
     "Translation: Heft **Wir haben die Lust, im Park spazieren zu gehen** → **Wir haben Lust, …** (Duden, dict.cc: Lust haben).",
     "Translation: Heft **Ihnen bei ihrer/deiner Bewerbung**: Ihnen (formal) goes with **Ihrer** (capital I); informal is **dir bei deiner Bewerbung**."
    ]
+  },
+  {
+   "no": "10",
+   "id": "konnektoren",
+   "t": "Alle Konnektoren bis B2",
+   "ts": "Alle Konnektoren",
+   "s": "One page for every connector up to B2. Each one belongs to one of **seven word-order types** (colour chip). Learn the type, then the word order is automatic. Filter by type or search a word.",
+   "viz": {
+    "boxes": [
+     {
+      "icon": "0",
+      "name": "Pos. 0",
+      "sub": "und · aber · oder · denn · sondern",
+      "form": "Konnektor + Subjekt + Verb",
+      "q": "Word order does not change.",
+      "ex": "Ich bleibe zu Hause, {k:denn} ich {a:bin} krank.",
+      "sig": "Hauptsatz"
+     },
+     {
+      "icon": "1",
+      "name": "Pos. 1",
+      "sub": "deshalb · trotzdem · daher …",
+      "form": "Konnektor + Verb + Subjekt",
+      "q": "The verb comes directly after.",
+      "ex": "Ich bin krank, {k:deshalb} {a:bleibe} ich zu Hause.",
+      "sig": "Hauptsatz"
+     },
+     {
+      "icon": "N",
+      "name": "Nebensatz",
+      "sub": "weil · obwohl · wenn · als …",
+      "form": "Konnektor … Verb am Ende",
+      "q": "The conjugated verb goes to the end.",
+      "ex": "Ich bleibe zu Hause, {k:weil} ich krank {a:bin}.",
+      "sig": "Nebensatz"
+     },
+     {
+      "icon": "P",
+      "name": "Präposition",
+      "sub": "wegen · trotz · während …",
+      "form": "Präposition + Nomen (Kasus)",
+      "q": "No verb, only a noun.",
+      "ex": "{k:Wegen} meiner Krankheit {a:bleibe} ich zu Hause.",
+      "sig": "Präposition"
+     }
+    ],
+    "legend": [
+     [
+      "k",
+      "Konnektor",
+      ""
+     ],
+     [
+      "a",
+      "konjugiertes Verb",
+      ""
+     ],
+     [
+      "p",
+      "zu + Infinitiv",
+      ""
+     ]
+    ]
+   },
+   "kx": {
+    "types": [
+     [
+      "0",
+      "Pos. 0",
+      "Hauptsatz, Wortstellung bleibt",
+      "… , {k:aber} es {a:hat} nicht funktioniert."
+     ],
+     [
+      "1",
+      "Pos. 1",
+      "Hauptsatz, Verb direkt danach",
+      "… , {k:deshalb} {a:bleibe} ich zu Hause."
+     ],
+     [
+      "M",
+      "im Satz",
+      "nach dem Verb",
+      "Ich {a:bin} {k:nämlich} krank."
+     ],
+     [
+      "N",
+      "Nebensatz",
+      "Verb am Ende",
+      "… , {k:weil} ich krank {a:bin}."
+     ],
+     [
+      "P",
+      "Präposition",
+      "+ Nomen im Genitiv, Dativ oder Akkusativ",
+      "{k:Wegen} des Streiks …"
+     ],
+     [
+      "2",
+      "zweiteilig",
+      "zwei Teile im Satz",
+      "{k:zwar} teuer, {k:aber} gut"
+     ],
+     [
+      "Z",
+      "zu + Infinitiv",
+      "gleiches Subjekt",
+      "{k:um} Deutsch {p:zu lernen}"
+     ]
+    ],
+    "groups": [
+     {
+      "t": "Grund",
+      "q": "warum?",
+      "rows": [
+       [
+        "weil",
+        "because",
+        "N",
+        "",
+        "Ich arbeite heute im Homeoffice, {k:weil} meine Bahn {a:ausfällt}."
+       ],
+       [
+        "da",
+        "since, as",
+        "N",
+        "oft am Satzanfang",
+        "{k:Da} der Server abgestürzt {a:ist}, {a:können} wir nicht arbeiten."
+       ],
+       [
+        "denn",
+        "because, for",
+        "0",
+        "",
+        "Ich bleibe zu Hause, {k:denn} ich {a:bin} krank."
+       ],
+       [
+        "nämlich",
+        "you see, namely",
+        "M",
+        "steht nach dem Verb",
+        "Ich komme heute nicht, ich {a:bin} {k:nämlich} krank."
+       ],
+       [
+        "wegen",
+        "because of",
+        "P",
+        "+ Genitiv (Duden: auch Dativ)",
+        "{k:Wegen} des Streiks {a:arbeite} ich heute im Homeoffice."
+       ],
+       [
+        "aufgrund",
+        "due to",
+        "P",
+        "+ Genitiv · aufgrund von + Dativ",
+        "{k:Aufgrund} eines Fehlers {a:wurde} das Update gestoppt."
+       ],
+       [
+        "dank",
+        "thanks to",
+        "P",
+        "+ Genitiv oder Dativ",
+        "{k:Dank} deiner Hilfe {a:haben} wir die Deadline geschafft."
+       ],
+       [
+        "aus diesem Grund",
+        "for this reason",
+        "1",
+        "",
+        "Der Kunde ist unzufrieden. {k:Aus diesem Grund} {a:rufe} ich ihn an."
+       ],
+       [
+        "aufgrund dessen",
+        "because of that",
+        "1",
+        "",
+        "Die Daten waren falsch. {k:Aufgrund dessen} {a:mussten} wir den Bericht korrigieren."
+       ]
+      ]
+     },
+     {
+      "t": "Folge",
+      "q": "was passiert deshalb?",
+      "rows": [
+       [
+        "deshalb",
+        "therefore, that's why",
+        "1",
+        "",
+        "Ich bin krank, {k:deshalb} {a:bleibe} ich zu Hause."
+       ],
+       [
+        "deswegen",
+        "that's why",
+        "1",
+        "",
+        "Das System ist langsam, {k:deswegen} {a:starten} wir es neu."
+       ],
+       [
+        "darum",
+        "that's why",
+        "1",
+        "",
+        "Ich habe heute viel zu tun, {k:darum} {a:komme} ich später."
+       ],
+       [
+        "daher",
+        "hence, that's why",
+        "1",
+        "",
+        "Der Server war offline, {k:daher} {a:konnte} niemand arbeiten."
+       ],
+       [
+        "also",
+        "so",
+        "1",
+        "",
+        "Das Meeting fällt aus, {k:also} {a:habe} ich mehr Zeit."
+       ],
+       [
+        "folglich",
+        "consequently",
+        "1",
+        "",
+        "Das Passwort war zu schwach, {k:folglich} {a:wurde} das Konto gehackt."
+       ],
+       [
+        "somit",
+        "thus",
+        "1",
+        "",
+        "Alle Tests sind grün, {k:somit} {a:können} wir das Release starten."
+       ],
+       [
+        "infolgedessen",
+        "as a result",
+        "1",
+        "",
+        "Das Netzwerk fiel aus, {k:infolgedessen} {a:stand} die Produktion still."
+       ],
+       [
+        "sodass",
+        "so that (result)",
+        "N",
+        "",
+        "Der Server fiel aus, {k:sodass} niemand arbeiten {a:konnte}."
+       ],
+       [
+        "so … dass",
+        "so … that",
+        "N",
+        "so + Adjektiv im Hauptsatz",
+        "Das Update war {k:so} groß, {k:dass} die Installation zwei Stunden {a:dauerte}."
+       ],
+       [
+        "infolge",
+        "as a result of",
+        "P",
+        "+ Genitiv",
+        "{k:Infolge} des Stromausfalls {a:fiel} das Rechenzentrum aus."
+       ],
+       [
+        "infolge von",
+        "as a result of",
+        "P",
+        "+ Dativ",
+        "{k:Infolge von} Sicherheitslücken {a:mussten} alle Passwörter geändert werden."
+       ]
+      ]
+     },
+     {
+      "t": "Gegengrund",
+      "q": "trotzdem, obwohl",
+      "rows": [
+       [
+        "obwohl",
+        "although",
+        "N",
+        "",
+        "{k:Obwohl} ich müde {a:war}, {a:habe} ich das Ticket noch gelöst."
+       ],
+       [
+        "trotzdem",
+        "nevertheless, still",
+        "1",
+        "",
+        "Ich war müde, {k:trotzdem} {a:habe} ich das Ticket gelöst."
+       ],
+       [
+        "dennoch",
+        "nevertheless",
+        "1",
+        "",
+        "Das Budget ist knapp, {k:dennoch} {a:starten} wir das Projekt."
+       ],
+       [
+        "trotz",
+        "despite",
+        "P",
+        "+ Genitiv (Duden: auch Dativ)",
+        "{k:Trotz} des Zeitdrucks {a:bleibt} sie ruhig."
+       ],
+       [
+        "zwar … aber",
+        "admittedly … but",
+        "2",
+        "",
+        "Das Tool ist {k:zwar} teuer, {k:aber} es {a:spart} viel Zeit."
+       ],
+       [
+        "auch wenn",
+        "even if, even though",
+        "N",
+        "",
+        "{k:Auch wenn} es schwierig {a:ist}, {a:gebe} ich nicht auf."
+       ],
+       [
+        "selbst wenn",
+        "even if",
+        "N",
+        "",
+        "{k:Selbst wenn} der Server {a:ausfällt}, {a:sind} die Daten sicher."
+       ]
+      ]
+     },
+     {
+      "t": "Gegensatz",
+      "q": "aber, sondern",
+      "rows": [
+       [
+        "aber",
+        "but",
+        "0",
+        "",
+        "Ich habe es versucht, {k:aber} es {a:hat} nicht funktioniert."
+       ],
+       [
+        "sondern",
+        "but (rather)",
+        "0",
+        "nach einer Verneinung",
+        "Das ist kein Hardwarefehler, {k:sondern} es {a:ist} ein Softwarefehler."
+       ],
+       [
+        "jedoch",
+        "however",
+        "1",
+        "auch Pos. 0",
+        "Das Angebot ist gut, {k:jedoch} {a:fehlt} uns das Budget."
+       ],
+       [
+        "während",
+        "whereas",
+        "N",
+        "Gegensatz",
+        "Mein Kollege arbeitet gern im Büro, {k:während} ich das Homeoffice {a:bevorzuge}."
+       ],
+       [
+        "dagegen",
+        "on the other hand",
+        "1",
+        "",
+        "Ich arbeite gern im Team. {k:Dagegen} {a:arbeitet} mein Kollege lieber allein."
+       ],
+       [
+        "stattdessen",
+        "instead",
+        "1",
+        "",
+        "Das Meeting fällt aus. {k:Stattdessen} {a:schreibe} ich eine E-Mail."
+       ]
+      ]
+     },
+     {
+      "t": "Zweck",
+      "q": "wozu?",
+      "rows": [
+       [
+        "damit",
+        "so that",
+        "N",
+        "auch mit anderem Subjekt",
+        "Ich erkläre es langsam, {k:damit} alle es {a:verstehen}."
+       ],
+       [
+        "um … zu",
+        "in order to",
+        "Z",
+        "gleiches Subjekt",
+        "Ich lerne Deutsch, {k:um} in Deutschland {p:zu arbeiten}."
+       ],
+       [
+        "zwecks",
+        "for the purpose of",
+        "P",
+        "+ Genitiv",
+        "{k:Zwecks} besserer Planung {a:bitten} wir um Ihre Anmeldung."
+       ]
+      ]
+     },
+     {
+      "t": "Zeit",
+      "q": "wann? wie lange?",
+      "rows": [
+       [
+        "wenn",
+        "when (every time; present, future)",
+        "N",
+        "",
+        "{k:Wenn} ich ins Büro {a:komme}, {a:trinke} ich zuerst einen Kaffee."
+       ],
+       [
+        "als",
+        "when (one time in the past)",
+        "N",
+        "",
+        "{k:Als} ich meinen ersten Job {a:bekam}, {a:war} ich sehr nervös."
+       ],
+       [
+        "während",
+        "while",
+        "N",
+        "gleichzeitig",
+        "{k:Während} das Update {a:läuft}, {a:kann} ich nicht arbeiten."
+       ],
+       [
+        "während",
+        "during",
+        "P",
+        "+ Genitiv (Duden: auch Dativ)",
+        "{k:Während} des Meetings {a:klingelte} mein Handy."
+       ],
+       [
+        "solange",
+        "as long as",
+        "N",
+        "",
+        "{k:Solange} der Server {a:läuft}, {a:ist} alles in Ordnung."
+       ],
+       [
+        "sobald",
+        "as soon as",
+        "N",
+        "",
+        "{k:Sobald} ich fertig {a:bin}, {a:schicke} ich dir den Bericht."
+       ],
+       [
+        "sowie",
+        "as soon as",
+        "N",
+        "zeitlich (Duden)",
+        "{k:Sowie} die Daten {a:ankommen}, {a:starte} ich die Analyse."
+       ],
+       [
+        "bevor",
+        "before",
+        "N",
+        "",
+        "{k:Bevor} ich das Update {a:installiere}, {a:mache} ich ein Backup."
+       ],
+       [
+        "ehe",
+        "before",
+        "N",
+        "gehoben",
+        "{k:Ehe} wir {a:entscheiden}, {a:prüfen} wir die Kosten."
+       ],
+       [
+        "nachdem",
+        "after",
+        "N",
+        "Plusquamperfekt + Präteritum",
+        "{k:Nachdem} ich die Mail gelesen {a:hatte}, {a:rief} ich den Kunden an."
+       ],
+       [
+        "seit / seitdem",
+        "since",
+        "N",
+        "",
+        "{k:Seitdem} ich im Homeoffice {a:arbeite}, {a:spare} ich viel Zeit."
+       ],
+       [
+        "seitdem",
+        "since then",
+        "1",
+        "",
+        "Ich habe einen neuen Laptop. {k:Seitdem} {a:läuft} alles schneller."
+       ],
+       [
+        "seit",
+        "since, for",
+        "P",
+        "+ Dativ",
+        "{k:Seit} einem Jahr {a:arbeite} ich als Werkstudent."
+       ],
+       [
+        "bis",
+        "until",
+        "N",
+        "",
+        "Ich warte, {k:bis} der Build fertig {a:ist}."
+       ],
+       [
+        "bis",
+        "until, by",
+        "P",
+        "+ Akkusativ",
+        "{k:Bis} nächsten Freitag {a:muss} der Bericht fertig sein."
+       ],
+       [
+        "bei",
+        "at, while, during",
+        "P",
+        "+ Dativ (beim = bei dem)",
+        "{k:Beim} Testen {a:habe} ich einen Fehler gefunden."
+       ],
+       [
+        "innerhalb",
+        "within",
+        "P",
+        "+ Genitiv · innerhalb von + Dativ",
+        "{k:Innerhalb} einer Woche {a:bekommen} Sie eine Antwort."
+       ],
+       [
+        "außerhalb",
+        "outside (of)",
+        "P",
+        "+ Genitiv",
+        "{k:Außerhalb} der Arbeitszeit {a:lese} ich keine E-Mails."
+       ],
+       [
+        "vorher",
+        "before that",
+        "1",
+        "",
+        "Ich installiere das Update. {k:Vorher} {a:mache} ich ein Backup."
+       ],
+       [
+        "danach",
+        "after that",
+        "1",
+        "",
+        "Ich schreibe den Code, {k:danach} {a:teste} ich ihn."
+       ]
+      ]
+     },
+     {
+      "t": "Bedingung",
+      "q": "unter welcher Bedingung?",
+      "rows": [
+       [
+        "wenn",
+        "if",
+        "N",
+        "",
+        "{k:Wenn} Sie Fragen {a:haben}, {a:rufen} Sie mich an."
+       ],
+       [
+        "falls",
+        "in case, if",
+        "N",
+        "",
+        "{k:Falls} der Server {a:ausfällt}, {a:informieren} wir die Kunden."
+       ],
+       [
+        "sofern",
+        "provided that",
+        "N",
+        "",
+        "{k:Sofern} nichts {a:dazwischenkommt}, {a:sind} wir am Freitag fertig."
+       ],
+       [
+        "soweit",
+        "as far as",
+        "N",
+        "",
+        "{k:Soweit} ich {a:weiß}, {a:ist} das Meeting abgesagt."
+       ],
+       [
+        "solange",
+        "as long as",
+        "N",
+        "oft verneint (Duden)",
+        "{k:Solange} der Fehler nicht behoben {a:ist}, {a:gehen} wir nicht live."
+       ],
+       [
+        "bei",
+        "in case of",
+        "P",
+        "+ Dativ",
+        "{k:Bei} Fragen {a:wenden} Sie sich bitte an die IT."
+       ],
+       [
+        "sonst / andernfalls",
+        "otherwise",
+        "1",
+        "",
+        "Speichern Sie die Datei, {k:sonst} {a:geht} alles verloren."
+       ]
+      ]
+     },
+     {
+      "t": "Vergleich",
+      "q": "wie?",
+      "rows": [
+       [
+        "als ob",
+        "as if",
+        "N",
+        "meist Konjunktiv II",
+        "Er tut, {k:als ob} er alles {a:wüsste}."
+       ],
+       [
+        "als wenn",
+        "as if",
+        "N",
+        "meist Konjunktiv II",
+        "Es sieht aus, {k:als wenn} das System abgestürzt {a:wäre}."
+       ],
+       [
+        "wie wenn",
+        "as if",
+        "N",
+        "meist Konjunktiv II",
+        "Er redet, {k:wie wenn} er der Chef {a:wäre}."
+       ],
+       [
+        "je … desto / umso",
+        "the … the",
+        "2",
+        "je: Verb am Ende · desto: Verb danach",
+        "{k:Je} mehr ich {a:übe}, {k:desto} besser {a:spreche} ich."
+       ]
+      ]
+     },
+     {
+      "t": "Art und Weise",
+      "q": "wie? (Themen 4 bis 7)",
+      "rows": [
+       [
+        "indem",
+        "by (doing)",
+        "N",
+        "",
+        "Ich lerne Wörter, {k:indem} ich sie jeden Tag {a:wiederhole}."
+       ],
+       [
+        "dadurch, dass",
+        "by (doing)",
+        "N",
+        "dadurch im Hauptsatz",
+        "Wir sparen Zeit {k:dadurch}, {k:dass} wir Prozesse {a:automatisieren}."
+       ],
+       [
+        "ohne … zu",
+        "without …-ing",
+        "Z",
+        "gleiches Subjekt",
+        "Er ging, {k:ohne} sich {p:zu verabschieden}."
+       ],
+       [
+        "ohne dass",
+        "without (sb) …-ing",
+        "N",
+        "anderes Subjekt",
+        "Er ging, {k:ohne dass} es jemand {a:merkte}."
+       ],
+       [
+        "(an)statt … zu",
+        "instead of …-ing",
+        "Z",
+        "gleiches Subjekt",
+        "{k:Statt} {p:zu warten}, {a:habe} ich angerufen."
+       ],
+       [
+        "(an)statt dass",
+        "instead of (sb) …-ing",
+        "N",
+        "anderes Subjekt",
+        "Ich mache es, {k:statt dass} du es {a:machst}."
+       ]
+      ]
+     },
+     {
+      "t": "Aufzählung und zweiteilig",
+      "q": "und, auch",
+      "rows": [
+       [
+        "und / oder",
+        "and / or",
+        "0",
+        "",
+        "Ich schreibe den Code, {k:und} sie {a:testet} ihn."
+       ],
+       [
+        "sowie",
+        "as well as",
+        "0",
+        "verbindet Wörter (= und auch)",
+        "Wir brauchen einen Laptop {k:sowie} einen zweiten Bildschirm."
+       ],
+       [
+        "außerdem",
+        "besides, moreover",
+        "1",
+        "",
+        "Die Stelle ist interessant, {k:außerdem} {a:ist} das Team nett."
+       ],
+       [
+        "zudem",
+        "moreover",
+        "1",
+        "",
+        "Das Tool ist schnell, {k:zudem} {a:ist} es kostenlos."
+       ],
+       [
+        "nicht nur … sondern auch",
+        "not only … but also",
+        "2",
+        "",
+        "Sie spricht {k:nicht nur} Deutsch, {k:sondern auch} Englisch."
+       ],
+       [
+        "sowohl … als auch",
+        "both … and",
+        "2",
+        "",
+        "Ich kenne {k:sowohl} Python {k:als auch} Java."
+       ],
+       [
+        "weder … noch",
+        "neither … nor",
+        "2",
+        "",
+        "Ich habe {k:weder} Zeit {k:noch} Lust."
+       ],
+       [
+        "entweder … oder",
+        "either … or",
+        "2",
+        "",
+        "Wir verschieben {k:entweder} das Release, {k:oder} wir {a:arbeiten} am Wochenende."
+       ],
+       [
+        "einerseits … andererseits",
+        "on the one hand … on the other hand",
+        "2",
+        "beide: Verb direkt danach",
+        "{k:Einerseits} {a:ist} Homeoffice bequem, {k:andererseits} {a:fehlt} mir das Team."
+       ]
+      ]
+     },
+     {
+      "t": "Indirekte Frage",
+      "q": "ja oder nein?",
+      "rows": [
+       [
+        "ob",
+        "whether, if",
+        "N",
+        "Ja/Nein-Frage",
+        "Ich weiß nicht, {k:ob} das Update schon installiert {a:ist}."
+       ]
+      ]
+     }
+    ]
+   },
+   "tables": [],
+   "nm": 1,
+   "ex": [],
+   "pts": [
+    "**Pos. 0** are only five: **und, aber, oder, denn, sondern**. Everything else that joins two main clauses (deshalb, trotzdem, außerdem …) puts the verb **directly after** it.",
+    "**als or wenn?** Past, one time: **als**. Every time, present or future: **wenn**.",
+    "**nachdem**: the Nebensatz is one tense earlier: Nachdem ich gegessen **hatte**, **legte** ich mich hin (Duden).",
+    "**wegen, trotz, während**: Genitiv is the written standard. Duden also lists Dativ forms: wegen dem Kind, trotz dem Regen, während dem Essen.",
+    "**Same word, two types**: während (Nebensatz or + Genitiv), bis (Nebensatz or + Akkusativ), seit (Nebensatz or + Dativ), seitdem (Nebensatz or Pos. 1), sowie (and also, or as soon as)."
+   ]
   }
  ],
  "categories": [
@@ -3182,6 +3958,12 @@
    "Modalverben",
    [
     "modalalt"
+   ]
+  ],
+  [
+   "Überblick",
+   [
+    "konnektoren"
    ]
   ]
  ]
