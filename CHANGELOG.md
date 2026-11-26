@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-11-26
+- Moved all 190 Nomen-Verb-Verbindungen from B2 (Redemittel, R1) to C1 "Nomen-Verb-Verbindungen" (now 213), after the 23 C1 notebook entries, order kept, old_c = B2-R1. B2 Redemittel now starts with Sprechen Teil 2; home card link updated. C1 back-links added for auffallen, beeinflussen, sich entschließen, hinterfragen, berücksichtigen, hervorheben, vereinbaren.
+
 ## 2026-11-23
 - Konnektoren: dadurch, dass and indem now use the teacher's English from topic 4 (as a result of, sometimes = weil; by doing, by means of).
 - Konnektoren: full re-check against dict.cc and Duden: aufgrund dessen = as a result of this; sodass also "with the result that"; als = when (past), wenn = when / whenever; bei = at, while (beim + Verb); wie wenn marked umgangssprachlich, zudem gehoben, zwecks formal; wegen / während + Genitiv (ugs. auch Dativ); removed unsourced notes (da "oft am Satzanfang", ehe "gehoben"); als ob / als wenn "meist Konjunktiv"; sondern and entweder … oder examples simplified; Pos. 0 note no longer says "only five".

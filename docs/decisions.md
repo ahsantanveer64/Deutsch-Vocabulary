@@ -62,3 +62,4 @@ Settled choices, so they are not undone later. Newest at the top of each section
 - die Reaktionsfähigkeit herabsetzen: notebook "reduce performance"; more exact: to reduce the ability to react.
 - der Medienwandel was written twice in a row (no. 43 and 44); kept once with a note.
 - Words that appear in several topics (die Kostenübernahme, gewährleisten, anspruchsvoll, unterhaltsam, ermöglichen and others) stay in every topic and are counted once.
+- Nomen-Verb-Verbindungen belong to C1 (Ahsan, 2026-11-26): the 190 entries from the B2 Redemittel PDF were moved into the C1 tab "Nomen-Verb-Verbindungen".
