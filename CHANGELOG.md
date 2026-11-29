@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-11-29
+- C1: Nomen-Verb-Verbindungen are now their own top section next to Wortschatz (not vocabulary, Ahsan). Removed from the "Mein Themenheft" sidebar group (topics renumbered 1 to 6); Wortschatz count no longer includes them. Shared design: optional "NV" section, shown only in books that have NV rows.
 - C1 Nomen-Verb-Verbindungen tab now starts with the Kontext C1 list (180 entries in its order), then the 10 Redemittel-only entries, then the 23 entries from the C1 notebook page (their own order kept) (Ahsan).
 - C1 Nomen-Verb-Verbindungen: the 180 entries from the Kontext C1 list now follow its order exactly (pages 1 to 11); the 10 entries that are only in the Redemittel notebook (Angst machen, Auffassung, Aufregung, Beweis, Einfluss, Gespräch führen, Schutz, Verabredung, Verlegenheit, Zweifel haben) moved to the end. zu dem Schluss kommen stays right after Schlüsse ziehen (same list entry).
 
