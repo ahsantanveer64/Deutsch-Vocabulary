@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-11-29
+- C1 Nomen-Verb-Verbindungen: the 180 entries from the Kontext C1 list now follow its order exactly (pages 1 to 11); the 10 entries that are only in the Redemittel notebook (Angst machen, Auffassung, Aufregung, Beweis, Einfluss, Gespräch führen, Schutz, Verabredung, Verlegenheit, Zweifel haben) moved to the end. zu dem Schluss kommen stays right after Schlüsse ziehen (same list entry).
+
 ## 2026-11-26
 - Moved all 190 Nomen-Verb-Verbindungen from B2 (Redemittel, R1) to C1 "Nomen-Verb-Verbindungen" (now 213), after the 23 C1 notebook entries, order kept, old_c = B2-R1. B2 Redemittel now starts with Sprechen Teil 2; home card link updated. C1 back-links added for auffallen, beeinflussen, sich entschließen, hinterfragen, berücksichtigen, hervorheben, vereinbaren.
 
