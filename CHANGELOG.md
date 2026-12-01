@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-12-01
+- C1 Nomen-Verb-Verbindungen: new "Bedeutung" column (as in the Kontext C1 list) between Partizip II and Englisch; it shows the German meaning that was the Syn line, so the Syn line is hidden in this tab. Search results keep the normal layout.
+
 ## 2026-11-29
 - Nomen-Verb-Verbindungen numbered 1 to 213 (grey badge before each phrase, follows the list order). On phones the section tab reads "NVV" so the two C1 tabs fit.
 - C1: Nomen-Verb-Verbindungen are now their own top section next to Wortschatz (not vocabulary, Ahsan). Removed from the "Mein Themenheft" sidebar group (topics renumbered 1 to 6); Wortschatz count no longer includes them. Shared design: optional "NV" section, shown only in books that have NV rows.
