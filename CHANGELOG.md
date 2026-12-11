@@ -3,7 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-12
-- Audio: German voice chooser next to Normal / Langsam (shown when the browser has 2+ German voices, best voice marked ★, choice saved per browser in wb-voice, plays a short sample). Default is now the best-ranked voice (natural / neural first, then premium, Google Deutsch, any de-DE). If no voice was picked yet, it is picked again on the first click, so German text is never read by the default English voice.
+- Audio voice chooser added and removed again (Ahsan): audio works as before.
 
 ## 2026-12-01
 - C1 Nomen-Verb-Verbindungen: new "Bedeutung" column (as in the Kontext C1 list) between Partizip II and Englisch; it shows the German meaning that was the Syn line, so the Syn line is hidden in this tab. Search results keep the normal layout.

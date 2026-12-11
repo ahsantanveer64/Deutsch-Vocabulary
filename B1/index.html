@@ -468,7 +468,6 @@ thead th{white-space:normal;hyphens:manual;line-height:1.25;vertical-align:botto
 .nvno{display:inline-block;min-width:2.1em;margin-right:6px;padding:0 5px;border-radius:6px;background:var(--line);color:var(--sub);font-size:12px;font-weight:700;text-align:center;vertical-align:2px}
 .stab .sts{display:none}@media (max-width:640px){.stab .stl{display:none}.stab .sts{display:inline}}
 td.bed{font-size:14px;color:var(--text,#1c2433)}
-#vsel{appearance:none;border:0;border-left:1px solid var(--line);background:transparent;font:inherit;font-size:12.5px;font-weight:600;color:var(--sub);padding:4px 8px;margin-left:2px;max-width:130px;cursor:pointer}#vsel:focus-visible{outline:2px solid var(--der)}
 .gerr{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 .gecard{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;font-size:14px;line-height:1.45}
 .gef,.ger{display:flex;gap:8px;align-items:baseline}.gef i,.ger i{font-style:normal}.gef{color:#9b2c2c;text-decoration:line-through;text-decoration-color:rgba(155,44,44,.45)}.ger{margin-top:4px;color:#166534}
@@ -521,7 +520,7 @@ td.bed{font-size:14px;color:var(--text,#1c2433)}
           <button data-k="r" aria-pressed="false">sich</button>
           <button data-k="s" aria-pressed="false" title="Nur markierte Wörter"><span class="segstar">★</span><span class="segtxt"> Markiert</span></button>
         </div>
-        <div class="seg speed" id="speed" role="group" aria-label="Audio-Tempo"><span class="sl" aria-hidden="true"><span class="spk spkicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>Audio</span><button data-r="0.95" aria-pressed="true">Normal</button><button data-r="0.7" aria-pressed="false">Langsam</button><select id="vsel" aria-label="Deutsche Stimme wählen" title="Deutsche Stimme wählen" hidden></select></div>
+        <div class="seg speed" id="speed" role="group" aria-label="Audio-Tempo"><span class="sl" aria-hidden="true"><span class="spk spkicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>Audio</span><button data-r="0.95" aria-pressed="true">Normal</button><button data-r="0.7" aria-pressed="false">Langsam</button></div>
       </div>
     </div>
     <div class="chips" id="chips"></div>
@@ -564,11 +563,8 @@ function pickVoice(){
     if(/Katja|Conrad|Amala|Florian|Seraphina|Killian|Anna|Helena|Petra|Markus|Yannick/i.test(n)) sc += 20;
     if(/de-DE/i.test(v.lang)) sc += 10; if(/eloquence|compact|espeak/i.test(n)) sc -= 50; return sc; };
   vs.sort((a,b) => score(b) - score(a));
-  // The reader's saved choice, else the best German voice: natural/neural, premium, Google Deutsch, then any de-DE voice
-  let saved = ""; try { saved = localStorage.getItem("wb-voice") || ""; } catch(e) {}
-  voice = vs.find(v => v.name === saved) || vs[0] || null;
-  const sel = document.getElementById("vsel");
-  if(sel){ sel.hidden = vs.length < 2; const ve = x => String(x).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); sel.innerHTML = vs.map((v,i) => `<option value="${ve(v.name)}"${v === voice ? " selected" : ""}>${ve(v.name.replace(/^(Microsoft|Apple)\s+/i,"").replace(/\s*[-–(]\s*German.*$|\s*\(Deutsch.*$/i,"").replace(/\s+Online\b/i,""))}${i === 0 ? " ★" : ""}</option>`).join(""); }
+  // Google Deutsch whenever the browser has it (Chrome, Android); otherwise the best available German voice
+  voice = vs.find(v => /google/i.test(v.name)) || vs[0] || null;
   const info = document.getElementById("voiceinfo");
   if(info && TTS && speechSynthesis.getVoices().length && !vs.length) info.innerHTML = '<span class="novoice">Keine deutsche Stimme auf diesem Gerät gefunden. Bitte in den Systemeinstellungen eine deutsche Sprachausgabe installieren.</span>';
 }
@@ -581,7 +577,6 @@ function speak(text, btn){
   if(!TTS) return;
   speechSynthesis.cancel();
   if(playing){ playing.classList.remove("on"); if(playing === btn){ playing = null; return; } }
-  if(!voice) pickVoice();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "de-DE"; if(voice) u.voice = voice; u.rate = rate;
   u.onend = u.onerror = () => { btn.classList.remove("on"); if(playing === btn) playing = null; };
@@ -591,7 +586,6 @@ function speak(text, btn){
 const spk = (text, lbl) => TTS ? `<button class="spk" data-say="${esc(text)}" aria-label="${lbl}" title="${lbl}">${ICON}</button>` : "";
 document.addEventListener("click", e => { const b = e.target.closest(".spk"); if(b) speak(b.dataset.say, b); });
 document.addEventListener("click", e => { const b = e.target.closest(".speed button"); if(!b) return; rate = +b.dataset.r; document.querySelectorAll(".speed button").forEach(x => x.setAttribute("aria-pressed", +x.dataset.r === rate)); });
-document.getElementById("vsel").addEventListener("change", e => { const v = speechSynthesis.getVoices().find(x => x.name === e.target.value); if(!v) return; voice = v; try { localStorage.setItem("wb-voice", v.name); } catch(err) {} speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance("Guten Tag, das ist meine Stimme."); u.lang = "de-DE"; u.voice = v; u.rate = rate; speechSynthesis.speak(u); });
 if(!TTS){ document.getElementById("speed").hidden = true; document.getElementById("voiceinfo").textContent = "Dieser Browser unterstützt keine Sprachausgabe."; }
 
 let theme = "petrol";
