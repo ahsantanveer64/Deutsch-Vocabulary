@@ -64,3 +64,4 @@ Settled choices, so they are not undone later. Newest at the top of each section
 - Words that appear in several topics (die Kostenübernahme, gewährleisten, anspruchsvoll, unterhaltsam, ermöglichen and others) stay in every topic and are counted once.
 - Nomen-Verb-Verbindungen belong to C1 (Ahsan, 2026-11-26): the 190 entries from the B2 Redemittel PDF were moved into the C1 tab "Nomen-Verb-Verbindungen".
 - Nomen-Verb-Verbindungen are not vocabulary (Ahsan, 2026-11-29): in C1 they have their own top section next to Wortschatz, in the order of the Kontext C1 list, then the Redemittel-only entries, then the C1 notebook entries.
+- Grammar explanations are written in English (Ahsan, 2026-12-13): rules, notes, captions, reasons. Example sentences, grammar terms and connectors stay German.

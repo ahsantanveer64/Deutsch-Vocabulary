@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-12-13
+- Grammar (B1 and B2): all explanations now in English (rules, notes, table captions and headers, explanation columns, "Why" in typical mistakes, picture boxes, decision paths, comparisons, verb cards, connector notes, B1 cheat sheet, the reason in brackets after Übung answers). German stays for example sentences, grammar terms (Nebensatz, Partizip II, Genitiv …) and the connectors themselves (Ahsan).
+
 ## 2026-12-12
 - Audio voice chooser added and removed again (Ahsan): audio works as before.
 
