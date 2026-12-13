@@ -8,6 +8,7 @@
   "WA",
   "FS",
   "FD",
+  "GA",
   "L1",
   "L2",
   "L3",
@@ -29,7 +30,8 @@
     "PB",
     "WA",
     "FS",
-    "FD"
+    "FD",
+    "GA"
    ]
   ],
   [
@@ -65,7 +67,8 @@
   "L6": "LES",
   "L7": "LES",
   "IV": "LES",
-  "AL": "LES"
+  "AL": "LES",
+  "GA": "NB"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -84,7 +87,8 @@
   "L6": "Minimalismus und Konsum",
   "L7": "Das Bewerbungsvideo",
   "IV": "Wichtige Verben",
-  "AL": "Adjektive: Lernen und Sprache"
+  "AL": "Adjektive: Lernen und Sprache",
+  "GA": "Gehobene Adjektive"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -103,7 +107,8 @@
   "L6": "Minimalismus und Konsum",
   "L7": "Das Bewerbungsvideo",
   "IV": "Wichtige Verben",
-  "AL": "Adjektive: Lernen und Sprache"
+  "AL": "Adjektive: Lernen und Sprache",
+  "GA": "Gehobene Adjektive"
  },
  "SG": [],
  "THEMES": {

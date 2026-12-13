@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-13
+- C1 notebook: new topic 7 "Gehobene Adjektive" (59 rows: better words for gut, schlecht, wichtig, viel, einfach, schwierig, schön, interessant, alt, schnell, teuer, billig, richtig, falsch, modern, vielleicht, schlimm, möglich, plus die Schattenseite), the simple word as Syn, notebook English (missing ones from dict.cc), own examples; korrigiert: entscheident, Kostintensiv, unter Umstände, Katastraphal, überholt = traditional. NVV 214 Vorkehrungen treffen, 215 Konsequenzen in Kauf nehmen. Synonym back-links in C1, eventuell / vielleicht linked in B1, anspruchsvoll / schwierig listed in B2 not_linked.
 - Grammar (B1 and B2): all explanations now in English (rules, notes, table captions and headers, explanation columns, "Why" in typical mistakes, picture boxes, decision paths, comparisons, verb cards, connector notes, B1 cheat sheet, the reason in brackets after Übung answers). German stays for example sentences, grammar terms (Nebensatz, Partizip II, Genitiv …) and the connectors themselves (Ahsan).
 
 ## 2026-12-12
