@@ -50,7 +50,6 @@
   "J11",
   "J12",
   "J13",
-  "A",
   "RW"
  ],
  "BERS": [
@@ -178,7 +177,6 @@
   "J11": "BRG",
   "J12": "BRG",
   "J13": "BRG",
-  "A": "ADJ",
   "RW": "RWT"
  },
  "TNAME": {
@@ -231,7 +229,6 @@
   "J11": "Redemittel: Meetings",
   "J12": "Redemittel: E-Mail, Telefon & Präsentation",
   "J13": "Redemittel: Daten & Berichte präsentieren",
-  "A": "Adjektive & Adverbien",
   "RW": "Redewendungen"
  },
  "TSHORT": {
@@ -284,7 +281,6 @@
   "J11": "Redemittel: Meetings",
   "J12": "Redemittel: E-Mail, Telefon & Präsentation",
   "J13": "Redemittel: Daten & Berichte präsentieren",
-  "A": "Adjektive",
   "RW": "Redewendungen"
  },
  "SG": [],

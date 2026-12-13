@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-12-13: C1 tabs in this order: Wortschatz, NVV, Synonyme, Adjektive. The Adjektive tab holds the B2 adjectives and the C1 adjectives (copies of the notebook rows, notebook rows stay where they are) (Ahsan).
 - 2026-12-13: The Synonyme groups live in C1 (own tab), not in B2, so B2 stays smaller (Ahsan).
 - 2026-11-22: indem = by doing, by means of; dadurch, dass = as a result of, sometimes weil (teacher, via Ahsan).
 - 2026-11-22: All teacher sentences from the PDF "Modalsätze" are on the site ("Alle Sätze aus dem Unterricht" per Grammatik topic), notebook mistakes fixed and tagged "korrigiert" (Heft wording in brackets). mithilfe: with an article always Genitiv; without an article Genitiv or von + Dativ (both as in the teacher's examples).

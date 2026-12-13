@@ -342,6 +342,7 @@ def page_counts(v):
         "W": sum(1 for d in base if not d.get("cp") and not rj(d["c"])),
         "S": sum(1 for d in D if d["c"] == "S"),
         "P": sum(1 for d in D if d["c"] == "P"),
+        "A": sum(1 for d in base if d["c"] == "A"),
         "RM": sum(1 for d in base if re.fullmatch(r"R\d", d["c"])),
         "BJ": sum(1 for d in base if re.fullmatch(r"J\d+", d["c"])),
         "G": sum(1 for g in v["GR"] if not g.get("cs")),
@@ -365,7 +366,7 @@ def site_files(vals):
     tok = {"TOTAL": total}
     for book in BOOKS:
         pc = page_counts(vals[book])
-        for k in ("W", "S", "P", "RM", "BJ", "G", "SG"):
+        for k in ("W", "S", "P", "A", "RM", "BJ", "G", "SG"):
             tok[f"{book}_{k}"] = pc[k]
         grp = {b: cs for b, _, cs in vals[book].get("BERS", [])}
         for b, cs in grp.items():

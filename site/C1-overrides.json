@@ -20,8 +20,8 @@
   "\"Wörter · 15 Kategorien\",\"\"]"
  ],
  [
-  "].filter(x => x[0]!==\"G\" || GR.length).filter(x => (x[0]!==\"NV\" && x[0]!==\"S\") || x[2]);",
-  "].filter(x => x[0]===\"W\" || x[2]).sort((a,b) => (a[0]===\"S\") - (b[0]===\"S\"));"
+  "].filter(x => x[0]!==\"G\" || GR.length).filter(x => ![\"NV\",\"S\",\"A\"].includes(x[0]) || x[2]);",
+  "].filter(x => x[0]===\"W\" || x[2]).sort((a,b) => [\"W\",\"NV\",\"S\",\"A\"].indexOf(a[0]) - [\"W\",\"NV\",\"S\",\"A\"].indexOf(b[0]));"
  ],
  [
   "Grammatik B2",

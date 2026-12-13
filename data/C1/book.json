@@ -18,7 +18,8 @@
   "L6",
   "L7",
   "IV",
-  "AL"
+  "AL",
+  "A"
  ],
  "BERS": [
   [
@@ -68,7 +69,8 @@
   "L7": "LES",
   "IV": "LES",
   "AL": "LES",
-  "GA": "NB"
+  "GA": "NB",
+  "A": "ADJ"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -88,7 +90,8 @@
   "L7": "Das Bewerbungsvideo",
   "IV": "Wichtige Verben",
   "AL": "Adjektive: Lernen und Sprache",
-  "GA": "Gehobene Adjektive"
+  "GA": "Gehobene Adjektive",
+  "A": "Adjektive & Adverbien"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -108,7 +111,8 @@
   "L7": "Das Bewerbungsvideo",
   "IV": "Wichtige Verben",
   "AL": "Adjektive: Lernen und Sprache",
-  "GA": "Gehobene Adjektive"
+  "GA": "Gehobene Adjektive",
+  "A": "Adjektive"
  },
  "SG": [
   {
