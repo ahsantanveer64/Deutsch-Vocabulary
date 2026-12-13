@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-13
+- B2 Grammatik: new topic 11 Konjunktiv II from the notebook (7 pages): own forms, würde + Infinitiv, Vergangenheit with hätte / wäre, modal verbs (Rule 1 and 2), Passiv (wäre + Partizip II + worden), Übung. Corrected: Pässierte, Kännte, in Kino, durftest, präzieren, English "if I would have known". Forms checked in Wiktionary conjugation tables and Duden.
 - C1: new tab Adjektive (Wortschatz, NVV, Synonyme, Adjektive): the 319 B2 Adjektive rows moved to C1 (old_category B2-A), plus 131 C1 adjectives from the Themenheft and Lesetexte as copies (old_category C1-<cat>, sorted into the same themes, Gegenteil left empty for now). B2 has no Adjektive tab any more. Back-links: umweltfreundlich, nachhaltig, fortschrittlich / zukunftsorientiert; one-way: leidenschaftlich / begeistert, komplex / schwierig.
 - C1: Synonyme tab placed after NVV (Wortschatz, NVV, Synonyme), also on the home page (Ahsan).
 - Synonyme moved from B2 to C1 (Ahsan: B2 has too much): all 230 rows in 101 groups are now the C1 tab "Synonyme" (old_category B2-S); B2 has no Synonyme tab any more; home page card moved to C1; B1 "Auch in" links now point to C1. C1 back-links added where the moved words meet C1 rows (Datensicherheit, umsetzen, bewerten, überwinden ...); one-way pairs with reasons in data/C1/one_way_synonyms.csv; verarbeiten / bewältigen in C1 not_linked.

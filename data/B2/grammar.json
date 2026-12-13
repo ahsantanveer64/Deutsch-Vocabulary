@@ -3928,6 +3928,435 @@
     "**wegen, trotz, während**: Genitiv is the written standard. Duden also lists Dativ forms: wegen dem Kind, trotz dem Regen, während dem Essen.",
     "**Same word, two types**: während (Nebensatz or + Genitiv), bis (Nebensatz or + Akkusativ), seit (Nebensatz or + Dativ), seitdem (Nebensatz or Pos. 1), sowie (and also, or as soon as)."
    ]
+  },
+  {
+   "no": "11",
+   "id": "konj2",
+   "t": "Konjunktiv II",
+   "ts": "Konjunktiv II",
+   "hf": true,
+   "s": "The **Konjunktiv II** talks about things that are **not real**: wishes, conditions and situations that are only imagined, or that did **not happen** in the past. **Gegenwart**: the own form (wäre, hätte, könnte …) for sein, haben, the modal verbs and a few more; **würde + Infinitiv** for all other verbs. **Vergangenheit**: **hätte / wäre + Partizip II**. With a modal verb: **hätte + Infinitiv + Modalverb (Infinitiv)**. **Passiv**: **wäre + Partizip II + worden**.",
+   "vgleg": [
+    [
+     "a",
+     "Konjunktiv II form"
+    ],
+    [
+     "p",
+     "Infinitiv / Partizip at the end"
+    ]
+   ],
+   "vg": [
+    {
+     "t": "Own form: Präteritum + Umlaut",
+     "sub": "add e when needed (war → wäre)",
+     "tone": "b",
+     "items": [
+      {
+       "v": "sein → wäre",
+       "n": "war → wäre",
+       "ex": "Ich {a:wäre} gern schon im neuen Team.",
+       "en": "I would like to be in the new team already."
+      },
+      {
+       "v": "haben → hätte",
+       "n": "hatte → hätte",
+       "ex": "Ich {a:hätte} heute Zeit für ein kurzes Meeting.",
+       "en": "I would have time for a short meeting today."
+      },
+      {
+       "v": "können → könnte",
+       "n": "konnte → könnte",
+       "ex": "{a:Könnten} Sie mir den Bericht bis Freitag schicken?",
+       "en": "Could you send me the report by Friday?"
+      },
+      {
+       "v": "dürfen → dürfte",
+       "n": "durfte → dürfte",
+       "ex": "{a:Dürfte} ich kurz Ihren Laptop benutzen?",
+       "en": "Might I use your laptop for a moment?"
+      },
+      {
+       "v": "müssen → müsste",
+       "n": "musste → müsste",
+       "ex": "Das Update {a:müsste} heute noch installiert werden.",
+       "en": "The update would have to be installed today."
+      },
+      {
+       "v": "mögen → möchte",
+       "n": "mochte → möchte",
+       "ex": "Ich {a:möchte} mich für die Stelle bewerben.",
+       "en": "I would like to apply for the position."
+      },
+      {
+       "v": "wissen → wüsste",
+       "n": "wusste → wüsste",
+       "ex": "Wenn ich das Passwort {a:wüsste}, könnte ich mich anmelden.",
+       "en": "If I knew the password, I could log in."
+      },
+      {
+       "v": "brauchen → bräuchte",
+       "n": "Duden: brauchte, besonders umgangssprachlich bräuchte",
+       "ex": "Ich {a:bräuchte} noch einen zweiten Monitor.",
+       "en": "I would need a second monitor."
+      }
+     ]
+    },
+    {
+     "t": "Same as the Präteritum",
+     "sub": "no Umlaut",
+     "tone": "o",
+     "items": [
+      {
+       "v": "sollen → sollte",
+       "ex": "Du {a:solltest} das Ticket eskalieren.",
+       "en": "You should escalate the ticket."
+      },
+      {
+       "v": "wollen → wollte",
+       "ex": "Ich {a:wollte} Sie fragen, ob das Angebot noch gilt.",
+       "en": "I wanted to ask you whether the offer is still valid."
+      },
+      {
+       "v": "wünschen → wünschte",
+       "ex": "Ich {a:wünschte}, ich hätte mehr Erfahrung mit Azure.",
+       "en": "I wish I had more experience with Azure."
+      }
+     ]
+    },
+    {
+     "t": "All other verbs: würde + Infinitiv",
+     "sub": "würde in position 2, Infinitiv at the end",
+     "tone": "r",
+     "items": [
+      {
+       "v": "spielen → würde spielen",
+       "ex": "Am Wochenende {a:würde} ich gern Fußball {p:spielen}.",
+       "en": "At the weekend I would like to play football."
+      },
+      {
+       "v": "gehen → würde gehen",
+       "n": "own form ginge exists, but is rare",
+       "ex": "Ich {a:würde} heute früher nach Hause {p:gehen}.",
+       "en": "I would go home earlier today."
+      },
+      {
+       "v": "kommen → würde kommen",
+       "n": "own form käme is also common",
+       "ex": "Ich {a:würde} gern zum Teamevent {p:kommen}.",
+       "en": "I would like to come to the team event."
+      },
+      {
+       "v": "passieren → würde passieren / passierte",
+       "n": "regular verb: the own form is the same as the Präteritum",
+       "ex": "Was {a:würde} {p:passieren}, wenn der Server ausfällt?",
+       "en": "What would happen if the server failed?",
+       "fx": "Heft: Pässierte. passieren is a regular verb, so there is no Umlaut: passierte (Wiktionary conjugation table)."
+      },
+      {
+       "v": "kennen → würde kennen",
+       "n": "own form kennte is rare (Duden: selten)",
+       "ex": "Ich {a:würde} gern das ganze Team {p:kennenlernen}.",
+       "en": "I would like to get to know the whole team.",
+       "fx": "Heft: Kännte. The Konjunktiv II of kennen is kennte, without ä (Wiktionary; Duden: selten du kenntest). In practice use würde kennen."
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "cap": "The forms at a glance",
+     "sub": "",
+     "head": [
+      "Time",
+      "Form",
+      "Example",
+      "English"
+     ],
+     "rows": [
+      [
+       "Gegenwart",
+       "own form (sein, haben, modal verbs …)",
+       "Ich **müsste** die Hausaufgabe machen.",
+       "I would have to do the homework."
+      ],
+      [
+       "Gegenwart",
+       "**würde** + Infinitiv",
+       "Ich **würde** gern im Homeoffice **arbeiten**.",
+       "I would like to work from home."
+      ],
+      [
+       "Vergangenheit",
+       "**hätte / wäre** + Partizip II",
+       "Du **hättest** die Hausaufgabe nach der Arbeit **gemacht**.",
+       "You would have done the homework after work."
+      ],
+      [
+       "Vergangenheit mit Modalverb",
+       "**hätte** + Infinitiv + Modalverb (Infinitiv)",
+       "Ich **hätte** die Hausaufgabe **machen müssen**.",
+       "I would have had to do the homework."
+      ],
+      [
+       "Vergangenheit im Passiv",
+       "**wäre** + Partizip II + **worden**",
+       "Der Vertrag **wäre** rechtzeitig **unterschrieben worden**.",
+       "The contract would have been signed on time."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Konjunktiv II der Vergangenheit",
+     "sub": "situations that did not happen",
+     "head": [
+      "German",
+      "English"
+     ],
+     "rows": [
+      [
+       "Wenn er früher **aufgestanden wäre**, **hätte** er den Zug nicht **verpasst**.",
+       "If he had got up earlier, he would not have missed the train."
+      ],
+      [
+       "Sie **wäre** erfolgreicher **gewesen**, wenn sie konsequenter **gearbeitet hätte**.",
+       "She would have been more successful if she had worked more consistently."
+      ],
+      [
+       "Wenn ich von der Verspätung **gewusst hätte**, **wäre** ich später **losgegangen**.",
+       "If I had known about the delay, I would have left later."
+      ],
+      [
+       "Er **hätte** die Stelle **angenommen**, wenn das Gehalt höher **gewesen wäre**.",
+       "He would have accepted the position if the salary had been higher."
+      ],
+      [
+       "Wenn wir besser **vorbereitet gewesen wären**, **hätten** wir souveräner **reagiert**.",
+       "If we had been better prepared, we would have reacted more confidently."
+      ],
+      [
+       "Wenn du mich rechtzeitig **informiert hättest**, **hätte** ich eine andere Entscheidung **getroffen**.",
+       "If you had informed me on time, I would have made a different decision."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Modal verbs: four tenses",
+     "sub": "Rule 1 and Rule 2",
+     "head": [
+      "Form",
+      "müssen",
+      "können"
+     ],
+     "rows": [
+      [
+       "Präsens",
+       "Ich **muss** die Arbeit machen.",
+       "Mehul **kann** ins Kino gehen."
+      ],
+      [
+       "Präteritum",
+       "Ich **musste** die Arbeit machen.",
+       "Mehul **konnte** ins Kino gehen."
+      ],
+      [
+       "Perfekt (Rule 1): **haben** + Hauptverb + Modalverb, both Infinitiv at the end",
+       "Ich **habe** die Arbeit **machen müssen**.",
+       "Mehul **hat** ins Kino **gehen können**."
+      ],
+      [
+       "Konjunktiv II Gegenwart",
+       "Ich **müsste** die Hausaufgabe machen.",
+       "Charu **könnte** ins Kino gehen."
+      ],
+      [
+       "Konjunktiv II Vergangenheit (Rule 2): **hätte** + Infinitiv + Modalverb (Infinitiv)",
+       "Ich **hätte** die Hausaufgabe **machen müssen**.",
+       "Charu **hätte** ins Kino **gehen können**. (could have gone)"
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Gegenwart → Vergangenheit with modal verbs",
+     "sub": "from class",
+     "head": [
+      "Konjunktiv II Gegenwart",
+      "Konjunktiv II Vergangenheit"
+     ],
+     "rows": [
+      [
+       "Ich **könnte** die Präsentation rechtzeitig fertigstellen. (I could finish the presentation on time.)",
+       "Ich **hätte** die Präsentation rechtzeitig **fertigstellen können**. (I could have finished the presentation on time.)"
+      ],
+      [
+       "Er **müsste** seine Prioritäten überdenken.",
+       "Er **hätte** seine Prioritäten **überdenken müssen**."
+      ],
+      [
+       "Sie **sollten** die Konsequenzen berücksichtigen.",
+       "Sie **hätten** die Konsequenzen **berücksichtigen sollen**."
+      ],
+      [
+       "Wir **könnten** das Problem effizient lösen.",
+       "Wir **hätten** das Problem effizient **lösen können**. (We could have solved the problem efficiently.)"
+      ],
+      [
+       "Du **dürftest** diese Information weitergeben.",
+       "Du **hättest** diese Information **weitergeben dürfen**."
+      ],
+      [
+       "Ich **müsste** meine Entscheidung begründen.",
+       "Ich **hätte** meine Entscheidung **begründen müssen**."
+      ],
+      [
+       "Der Politiker **könnte** seine Aussage präzisieren.",
+       "Der Politiker **hätte** seine Aussage **präzisieren können**."
+      ],
+      [
+       "Wir **sollten** den Vertrag sorgfältig prüfen.",
+       "Wir **hätten** den Vertrag sorgfältig **prüfen sollen**."
+      ],
+      [
+       "Sie **könnte** ihre Meinung überzeugender darstellen.",
+       "Sie **hätte** ihre Meinung überzeugender **darstellen können**."
+      ],
+      [
+       "Er **müsste** seine Fehler eingestehen.",
+       "Er **hätte** seine Fehler **eingestehen müssen**."
+      ]
+     ],
+     "sm": false
+    },
+    {
+     "cap": "Konjunktiv II der Vergangenheit im Passiv",
+     "sub": "Rule: wäre + Partizip II + worden",
+     "head": [
+      "German",
+      "English"
+     ],
+     "rows": [
+      [
+       "Der Vertrag **wäre** rechtzeitig **unterschrieben worden**.",
+       "The contract would have been signed on time."
+      ],
+      [
+       "Das Problem **wäre** schneller **gelöst worden**.",
+       "The problem would have been solved faster."
+      ],
+      [
+       "Der Fehler **wäre vermieden worden**.",
+       "The mistake would have been avoided."
+      ],
+      [
+       "Die Regeln **wären** strenger **kontrolliert worden**.",
+       "The rules would have been checked more strictly."
+      ],
+      [
+       "Das Gebäude **wäre renoviert worden**.",
+       "The building would have been renovated."
+      ],
+      [
+       "Die Aufgabe **wäre** rechtzeitig **erledigt worden**.",
+       "The task would have been completed on time."
+      ]
+     ],
+     "sm": false
+    }
+   ],
+   "nm": 1,
+   "pts": [
+    "**hätte or wäre?** The same choice as in the Perfekt: hat gemacht → **hätte** gemacht, ist aufgestanden → **wäre** aufgestanden, ist gewesen → **wäre** gewesen.",
+    "**Passiv**: always **wäre** (from werden, which takes sein) and **worden**, not geworden: Das Problem **wäre** gelöst **worden**.",
+    "**Modal verb in the Vergangenheit**: two Infinitive at the end, the modal verb last, no Partizip (not gemusst): Ich hätte es **machen müssen**.",
+    "**English**: the wenn part uses **had**, not would have: If I **had known** … = Wenn ich es **gewusst hätte** …",
+    "**Präteritum or Konjunktiv II?** The Umlaut makes the difference: Ich **musste** (I had to) / Ich **müsste** (I would have to). Du **durftest** (you were allowed) / Du **dürftest** (you would be allowed)."
+   ],
+   "ex": [],
+   "exn": 3,
+   "ubc": [
+    "wäre",
+    "hätte",
+    "würde",
+    "worden"
+   ],
+   "ub": [
+    [
+     "Wenn ich mehr Zeit ___, würde ich einen Kurs machen.",
+     "**hätte** (haben: own form)"
+    ],
+    [
+     "Ich ___ gern im Homeoffice arbeiten.",
+     "**würde** (arbeiten: würde + Infinitiv)"
+    ],
+    [
+     "Wenn der Zug pünktlich gewesen ___, wäre ich nicht zu spät gekommen.",
+     "**wäre** (sein: ist gewesen → wäre gewesen)"
+    ],
+    [
+     "Ich ___ den Fehler früher finden können.",
+     "**hätte** (modal verb Vergangenheit)"
+    ],
+    [
+     "Das Ticket wäre schneller bearbeitet ___.",
+     "**worden** (Passiv)"
+    ],
+    [
+     "Wenn er früher losgefahren ___, hätte er den Termin geschafft.",
+     "**wäre** (losfahren: ist losgefahren)"
+    ],
+    [
+     "An deiner Stelle ___ ich mit dem Chef sprechen.",
+     "**würde** (sprechen: würde + Infinitiv)"
+    ],
+    [
+     "Ich ___ die Präsentation gestern fertigstellen sollen.",
+     "**hätte** (modal verb Vergangenheit)"
+    ]
+   ],
+   "exsets": [
+    {
+     "t": "Mehr Beispiele im Beruf",
+     "rows": [
+      [
+       "Wenn ich die Logs früher {a:geprüft hätte}, {a:hätte} ich den Fehler schneller {p:gefunden}.",
+       "If I had checked the logs earlier, I would have found the error faster.",
+       "Vergangenheit"
+      ],
+      [
+       "Mit einem Backup {a:wären} die Daten nicht {p:verloren gegangen}.",
+       "With a backup the data would not have been lost.",
+       "Vergangenheit (sein)"
+      ],
+      [
+       "Wir {a:hätten} das Update am Wochenende {p:testen sollen}.",
+       "We should have tested the update at the weekend.",
+       "Modalverb"
+      ],
+      [
+       "Die Störung {a:wäre} früher {p:gemeldet worden}, wenn das Monitoring funktioniert hätte.",
+       "The outage would have been reported earlier if the monitoring had worked.",
+       "Passiv"
+      ],
+      [
+       "{a:Könnten} wir das Meeting auf morgen verschieben?",
+       "Could we move the meeting to tomorrow?",
+       "Gegenwart"
+      ]
+     ]
+    }
+   ],
+   "fx": [
+    "**Pässierte** → **passierte**: passieren is a regular verb, no Umlaut (Wiktionary conjugation table).",
+    "**Kännte** → **kennte**, rare (Duden: selten du kenntest); usually **würde kennen**.",
+    "**Mehul hat in Kino gehen können** → **ins Kino** (in + das, direction).",
+    "**Du durftest diese Information weitergeben** (as Konjunktiv II) → **dürftest**: durftest is the Präteritum (Wiktionary).",
+    "**präzieren** → **präzisieren** (Duden, Wiktionary).",
+    "**brauchen → bräuchte**: Duden gives **brauchte** as the standard form and **bräuchte** as especially colloquial; both are used.",
+    "English in the Heft: **If I would have known** / **if the salary would have been higher** → **If I had known** / **if the salary had been higher**."
+   ]
   }
  ],
  "categories": [
@@ -3964,6 +4393,12 @@
    "Überblick",
    [
     "konnektoren"
+   ]
+  ],
+  [
+   "Konjunktiv",
+   [
+    "konj2"
    ]
   ]
  ]
