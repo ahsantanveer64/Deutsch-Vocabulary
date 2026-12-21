@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-12-21
+- C1: notebook pages 43 to 71 added (C1_1_Vocab_1.pdf), 521 rows in notebook order. Mein Themenheft: Leistungssport, Antibiotika-Alternativen, Berufswahl und Karriere. Lesen: Gleichberechtigung und Gender Pay Gap, Adjektive: Arbeit und Einkommen, Berufung und Berufswahl, Bewerten und Essen, Die Kartoffel, Das Grundgesetz, Sport als Allheilmittel, Der innere Schweinehund. 23 Wortfamilie rows (klagen, wählen, greifen, halten, steuern, werben, wecken, klären). 54 new adjectives also in the Adjektive tab. Genders, plurals and verb forms checked against Wiktionary, Duden and dict.cc; 30 notebook slips marked korrigiert (e.g. die Mannschaft, der Ernährungsplan, der Wirkmechanismus, westlich, beinhalten = to contain, knabbern / knacken: the k is spoken). Transcription in sources/C1/transcription/p43 to p69; sources/notebooks/C1_Heft_1.pdf now has all 71 pages.
+
 ## 2026-12-13
 - B2 Grammatik: new topic 11 Konjunktiv II from the notebook (7 pages): own forms, würde + Infinitiv, Vergangenheit with hätte / wäre, modal verbs (Rule 1 and 2), Passiv (wäre + Partizip II + worden), Übung. Corrected: Pässierte, Kännte, in Kino, durftest, präzieren, English "if I would have known". Forms checked in Wiktionary conjugation tables and Duden.
 - C1: new tab Adjektive (Wortschatz, NVV, Synonyme, Adjektive): the 319 B2 Adjektive rows moved to C1 (old_category B2-A), plus 131 C1 adjectives from the Themenheft and Lesetexte as copies (old_category C1-<cat>, sorted into the same themes, Gegenteil left empty for now). B2 has no Adjektive tab any more. Back-links: umweltfreundlich, nachhaltig, fortschrittlich / zukunftsorientiert; one-way: leidenschaftlich / begeistert, komplex / schwierig.

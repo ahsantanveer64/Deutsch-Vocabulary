@@ -19,6 +19,17 @@
   "L7",
   "IV",
   "AL",
+  "L8",
+  "AP",
+  "L9",
+  "LS",
+  "BW",
+  "AB",
+  "L10",
+  "BK",
+  "L11",
+  "L12",
+  "L13",
   "A"
  ],
  "BERS": [
@@ -32,7 +43,10 @@
     "WA",
     "FS",
     "FD",
-    "GA"
+    "GA",
+    "LS",
+    "AB",
+    "BK"
    ]
   ],
   [
@@ -48,7 +62,15 @@
     "L6",
     "L7",
     "IV",
-    "AL"
+    "AL",
+    "L8",
+    "AP",
+    "L9",
+    "BW",
+    "L10",
+    "L11",
+    "L12",
+    "L13"
    ]
   ]
  ],
@@ -70,7 +92,18 @@
   "IV": "LES",
   "AL": "LES",
   "GA": "NB",
-  "A": "ADJ"
+  "A": "ADJ",
+  "L8": "LES",
+  "AP": "LES",
+  "L9": "LES",
+  "LS": "NB",
+  "BW": "LES",
+  "AB": "NB",
+  "L10": "LES",
+  "BK": "NB",
+  "L11": "LES",
+  "L12": "LES",
+  "L13": "LES"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -91,7 +124,18 @@
   "IV": "Wichtige Verben",
   "AL": "Adjektive: Lernen und Sprache",
   "GA": "Gehobene Adjektive",
-  "A": "Adjektive & Adverbien"
+  "A": "Adjektive & Adverbien",
+  "L8": "Gleichberechtigung und Gender Pay Gap",
+  "AP": "Adjektive: Arbeit und Einkommen",
+  "L9": "Berufung und Berufswahl",
+  "LS": "Leistungssport",
+  "BW": "Bewerten und Essen",
+  "AB": "Antibiotika-Alternativen",
+  "L10": "Die Kartoffel",
+  "BK": "Berufswahl und Karriere",
+  "L11": "Das Grundgesetz",
+  "L12": "Sport als Allheilmittel",
+  "L13": "Der innere Schweinehund"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -112,7 +156,18 @@
   "IV": "Wichtige Verben",
   "AL": "Adjektive: Lernen und Sprache",
   "GA": "Gehobene Adjektive",
-  "A": "Adjektive"
+  "A": "Adjektive",
+  "L8": "Gender Pay Gap",
+  "AP": "Adj.: Arbeit",
+  "L9": "Berufung",
+  "LS": "Leistungssport",
+  "BW": "Bewerten & Essen",
+  "AB": "Antibiotika",
+  "L10": "Die Kartoffel",
+  "BK": "Berufswahl",
+  "L11": "Grundgesetz",
+  "L12": "Sport als Allheilmittel",
+  "L13": "Innerer Schweinehund"
  },
  "SG": [
   {

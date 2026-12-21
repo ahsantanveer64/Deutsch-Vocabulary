@@ -6593,5 +6593,4048 @@
   "",
   "acquired",
   "Die erworbenen Kenntnisse helfen mir im Beruf."
+ ],
+ "adj:die Gleichberechtigung": [
+  "",
+  "",
+  "",
+  "",
+  "equality, equal rights",
+  "Gleichberechtigung im Team bedeutet auch gleiche Chancen auf Beförderung."
+ ],
+ "adj:die Selbstverständlichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "something taken for granted",
+  "Ein sicheres Passwort sollte heute eine Selbstverständlichkeit sein."
+ ],
+ "adj:die Verdienstmöglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "earning opportunity",
+  "In der IT gibt es gute Verdienstmöglichkeiten für Quereinsteiger."
+ ],
+ "adj:der Arbeitsmarkt": [
+  "",
+  "",
+  "",
+  "",
+  "labour market",
+  "Auf dem Arbeitsmarkt sind Cloud-Experten sehr gefragt."
+ ],
+ "adj:der Gender Pay Gap": [
+  "",
+  "",
+  "",
+  "",
+  "gender pay gap",
+  "Der Gender Pay Gap zeigt, wie viel weniger Frauen im Durchschnitt verdienen."
+ ],
+ "adj:die Lohnlücke": [
+  "",
+  "",
+  "",
+  "",
+  "wage gap",
+  "Die Firma will die Lohnlücke zwischen Männern und Frauen schließen."
+ ],
+ "adj:der Niedriglohnsektor": [
+  "",
+  "",
+  "",
+  "",
+  "low-wage sector",
+  "Viele Aushilfen arbeiten im Niedriglohnsektor."
+ ],
+ "adj:der Einzelhandel": [
+  "",
+  "",
+  "",
+  "",
+  "retail trade",
+  "Im Einzelhandel werden Kassensysteme immer häufiger digital."
+ ],
+ "adj:die Kindererziehung": [
+  "",
+  "",
+  "",
+  "",
+  "child-rearing, raising children",
+  "Viele Eltern teilen sich die Kindererziehung und arbeiten beide in Teilzeit."
+ ],
+ "adj:die Pflege": [
+  "",
+  "",
+  "",
+  "",
+  "care",
+  "Die Pflege der Eltern kostet viele Beschäftigte zusätzlich Zeit."
+ ],
+ "adj:der Verwandte / die Verwandte": [
+  "",
+  "",
+  "",
+  "",
+  "relative",
+  "Am Wochenende besuche ich meine Verwandten in Hamburg."
+ ],
+ "adj:die Erwerbstätigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "employment",
+  "Nach der Elternzeit nimmt sie ihre Erwerbstätigkeit wieder auf."
+ ],
+ "adj:die Teilzeit": [
+  "",
+  "",
+  "",
+  "",
+  "part-time",
+  "Ich arbeite als Werkstudent in Teilzeit."
+ ],
+ "adj:die Rente": [
+  "",
+  "",
+  "",
+  "",
+  "pension",
+  "Wer lange in Teilzeit arbeitet, bekommt später oft eine niedrigere Rente."
+ ],
+ "adj:die Aufstiegschance": [
+  "",
+  "",
+  "",
+  "",
+  "opportunity for advancement",
+  "In großen Konzernen gibt es oft bessere Aufstiegschancen."
+ ],
+ "adj:die Führungsposition": [
+  "",
+  "",
+  "",
+  "",
+  "leadership, management position",
+  "Sie hat nach fünf Jahren eine Führungsposition im IT-Bereich übernommen."
+ ],
+ "adj:der Vorstand": [
+  "",
+  "",
+  "",
+  "",
+  "executive board",
+  "Der Vorstand hat die neue IT-Strategie genehmigt."
+ ],
+ "adj:der Topverdiener / die Topverdienerin": [
+  "",
+  "",
+  "",
+  "",
+  "top earner",
+  "Unter den Topverdienern im Unternehmen sind nur wenige Frauen."
+ ],
+ "adj:der Frauenanteil": [
+  "",
+  "",
+  "",
+  "",
+  "proportion of women",
+  "Der Frauenanteil in unserem Entwicklerteam liegt bei 30 Prozent."
+ ],
+ "adj:die Qualifikation": [
+  "",
+  "",
+  "",
+  "",
+  "qualification",
+  "Für die Stelle sind eine Cloud-Zertifizierung und gute Deutschkenntnisse wichtige Qualifikationen."
+ ],
+ "adj:die Gehaltstransparenz": [
+  "",
+  "",
+  "",
+  "",
+  "salary transparency",
+  "Mehr Gehaltstransparenz macht unfaire Unterschiede sichtbar."
+ ],
+ "adj:das Entgelttransparenzgesetz": [
+  "",
+  "",
+  "",
+  "",
+  "Pay Transparency Act",
+  "Nach dem Entgelttransparenzgesetz können Beschäftigte fragen, was Kollegen im Durchschnitt verdienen."
+ ],
+ "adj:der Arbeitnehmer / die Arbeitnehmerin": [
+  "",
+  "",
+  "",
+  "",
+  "employee",
+  "Jeder Arbeitnehmer hat Anspruch auf bezahlten Urlaub."
+ ],
+ "adj:die Tätigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "activity, job",
+  "Zu meinen Tätigkeiten gehört die Pflege der Benutzerkonten."
+ ],
+ "adj:die Gehaltsverhandlung": [
+  "",
+  "",
+  "",
+  "",
+  "salary negotiation",
+  "Für die Gehaltsverhandlung habe ich mir die Marktwerte angeschaut."
+ ],
+ "adj:die Aufteilung": [
+  "",
+  "",
+  "",
+  "",
+  "division, distribution",
+  "Die Aufteilung der Aufgaben im Projekt war von Anfang an klar."
+ ],
+ "adj:die Ganztagsbetreuung": [
+  "",
+  "",
+  "",
+  "",
+  "full-day childcare",
+  "Ohne Ganztagsbetreuung könnten viele Eltern nicht in Vollzeit arbeiten."
+ ],
+ "gelten": [
+  "galt",
+  "hat gegolten",
+  "",
+  "die Geltung",
+  "to apply, to be valid"
+ ],
+ "sich unterscheiden": [
+  "unterschied sich",
+  "hat sich unterschieden",
+  "Akk",
+  "der Unterschied, -e",
+  "to differ"
+ ],
+ "sich ergeben aus": [
+  "ergab sich",
+  "hat sich ergeben",
+  "Akk",
+  "das Ergebnis, -se",
+  "to result from"
+ ],
+ "leisten": [
+  "leistete",
+  "hat geleistet",
+  "",
+  "die Leistung, -en",
+  "to provide, to perform"
+ ],
+ "unterbrechen": [
+  "unterbrach",
+  "hat unterbrochen",
+  "",
+  "die Unterbrechung, -en",
+  "to interrupt"
+ ],
+ "zurückkehren": [
+  "kehrte zurück",
+  "ist zurückgekehrt",
+  "",
+  "die Rückkehr",
+  "to return"
+ ],
+ "aufsteigen": [
+  "stieg auf",
+  "ist aufgestiegen",
+  "",
+  "der Aufstieg, -e",
+  "to advance"
+ ],
+ "liegen bei": [
+  "lag bei",
+  "hat bei ... gelegen",
+  "",
+  "",
+  "to be at, to stand at"
+ ],
+ "einführen": [
+  "führte ein",
+  "hat eingeführt",
+  "",
+  "die Einführung, -en",
+  "to introduce"
+ ],
+ "sich durchsetzen": [
+  "setzte sich durch",
+  "hat sich durchgesetzt",
+  "Akk",
+  "die Durchsetzung",
+  "to assert oneself"
+ ],
+ "klagen gegen": [
+  "klagte",
+  "hat geklagt",
+  "",
+  "die Klage, -n",
+  "to sue, to take legal action"
+ ],
+ "verklagen": [
+  "verklagte",
+  "hat verklagt",
+  "",
+  "",
+  "to sue"
+ ],
+ "anklagen": [
+  "klagte an",
+  "hat angeklagt",
+  "",
+  "",
+  "to accuse, to charge"
+ ],
+ "sich beklagen": [
+  "beklagte sich",
+  "hat sich beklagt",
+  "Akk",
+  "",
+  "to complain"
+ ],
+ "aufteilen": [
+  "teilte auf",
+  "hat aufgeteilt",
+  "",
+  "die Aufteilung, -en",
+  "to divide, to distribute"
+ ],
+ "adj:zugänglich sein": [
+  "",
+  "",
+  "",
+  "",
+  "to be accessible",
+  "Die Daten müssen für alle Abteilungen zugänglich sein."
+ ],
+ "adj:gleichberechtigt": [
+  "",
+  "",
+  "",
+  "",
+  "equal, having equal rights",
+  "In unserem Team sind alle Mitglieder gleichberechtigt."
+ ],
+ "adj:erheblich": [
+  "",
+  "",
+  "",
+  "",
+  "considerable, significant",
+  "Die neue Software spart uns erheblich viel Zeit."
+ ],
+ "adj:sogenannt": [
+  "",
+  "",
+  "",
+  "",
+  "so-called",
+  "Viele Firmen nutzen eine sogenannte Hybrid-Cloud."
+ ],
+ "adj:geschlechtsspezifisch": [
+  "",
+  "",
+  "",
+  "",
+  "gender-specific",
+  "Die Studie zeigt geschlechtsspezifische Unterschiede bei der Berufswahl."
+ ],
+ "adj:durchschnittlich": [
+  "",
+  "",
+  "",
+  "",
+  "average, on average",
+  "Ein Ticket wird durchschnittlich in zwei Stunden gelöst."
+ ],
+ "adj:beschäftigt": [
+  "",
+  "",
+  "",
+  "",
+  "employed",
+  "Er ist bei einem IT-Dienstleister in Frankfurt beschäftigt."
+ ],
+ "adj:gering": [
+  "",
+  "",
+  "",
+  "",
+  "low, small",
+  "Das Risiko eines Datenverlusts ist gering."
+ ],
+ "adj:unterrepräsentiert": [
+  "",
+  "",
+  "",
+  "",
+  "underrepresented",
+  "Frauen sind in technischen Berufen noch unterrepräsentiert."
+ ],
+ "adj:brutto": [
+  "",
+  "",
+  "",
+  "",
+  "gross",
+  "Das Gehalt beträgt 4.000 Euro brutto im Monat."
+ ],
+ "adj:vergleichbar": [
+  "",
+  "",
+  "",
+  "",
+  "comparable",
+  "Die beiden Laptops sind in der Leistung vergleichbar."
+ ],
+ "adj:zugänglich": [
+  "",
+  "",
+  "",
+  "",
+  "accessible",
+  "Der Serverraum ist nur für Administratoren zugänglich."
+ ],
+ "adj:gleich": [
+  "",
+  "",
+  "",
+  "",
+  "equal, same",
+  "Für gleiche Arbeit sollte es gleiches Geld geben."
+ ],
+ "adj:heutzutage": [
+  "",
+  "",
+  "",
+  "",
+  "nowadays",
+  "Heutzutage arbeiten viele Teams komplett remote."
+ ],
+ "adj:häufig": [
+  "",
+  "",
+  "",
+  "",
+  "frequent, often",
+  "Dieser Fehler tritt häufig nach einem Update auf."
+ ],
+ "adj:die Auswahl": [
+  "",
+  "",
+  "",
+  "",
+  "selection, choice",
+  "Die Auswahl an Cloud-Anbietern ist riesig."
+ ],
+ "adj:riesig": [
+  "",
+  "",
+  "",
+  "",
+  "enormous, huge",
+  "Das Interesse an der neuen App war riesig."
+ ],
+ "adj:erfüllt": [
+  "",
+  "",
+  "",
+  "",
+  "fulfilled",
+  "In meinem jetzigen Job fühle ich mich erfüllt."
+ ],
+ "adj:die Berufung": [
+  "",
+  "",
+  "",
+  "",
+  "calling, vocation",
+  "Für sie ist die Arbeit als Ärztin eine Berufung."
+ ],
+ "sich verwirklichen": [
+  "verwirklichte sich",
+  "hat sich verwirklicht",
+  "Akk",
+  "die Selbstverwirklichung",
+  "to realize oneself"
+ ],
+ "adj:die These": [
+  "",
+  "",
+  "",
+  "",
+  "thesis, proposition",
+  "Die These, dass Homeoffice die Produktivität senkt, ist umstritten."
+ ],
+ "adj:etwas auf den Prüfstand stellen": [
+  "",
+  "",
+  "",
+  "",
+  "to put something to the test",
+  "Wir stellen unsere Backup-Strategie jedes Jahr auf den Prüfstand."
+ ],
+ "adj:sich über etwas im Klaren sein": [
+  "",
+  "",
+  "",
+  "",
+  "to be aware of something",
+  "Sind Sie sich über die Risiken im Klaren?"
+ ],
+ "adj:der Sternekoch": [
+  "",
+  "",
+  "",
+  "",
+  "star chef",
+  "Der Sternekoch arbeitet oft zwölf Stunden am Tag."
+ ],
+ "beinhalten": [
+  "beinhaltete",
+  "hat beinhaltet",
+  "",
+  "",
+  "to contain, to include"
+ ],
+ "adj:weit kommen": [
+  "",
+  "",
+  "",
+  "",
+  "to get far, to make progress",
+  "Mit guten Deutschkenntnissen kommt man in Deutschland weit."
+ ],
+ "sich unterhalten": [
+  "unterhielt sich",
+  "hat sich unterhalten",
+  "Akk",
+  "",
+  "to talk, to converse"
+ ],
+ "adj:die Begabung": [
+  "",
+  "",
+  "",
+  "",
+  "talent, aptitude",
+  "Sie hat eine besondere Begabung für Sprachen."
+ ],
+ "adj:die Liebe zu": [
+  "",
+  "",
+  "",
+  "",
+  "love for",
+  "Seine Liebe zur Technik hat ihn zur Informatik gebracht."
+ ],
+ "adj:der Kassensturz": [
+  "",
+  "",
+  "",
+  "",
+  "taking stock, financial assessment",
+  "Am Monatsende mache ich einen Kassensturz."
+ ],
+ "adj:der Hinblick": [
+  "",
+  "",
+  "",
+  "",
+  "regard, consideration",
+  "Im Hinblick auf die Kosten haben wir uns für die Cloud entschieden."
+ ],
+ "adj:die Erfolgschance": [
+  "",
+  "",
+  "",
+  "",
+  "chance of success",
+  "Mit einer guten Vorbereitung steigen die Erfolgschancen im Vorstellungsgespräch."
+ ],
+ "adj:das Berufsleben": [
+  "",
+  "",
+  "",
+  "",
+  "professional life, working life",
+  "Im Berufsleben ist Zuverlässigkeit sehr wichtig."
+ ],
+ "adj:der Personalmangel": [
+  "",
+  "",
+  "",
+  "",
+  "staff shortage",
+  "Wegen Personalmangel bleiben viele Tickets liegen."
+ ],
+ "adj:die Bankangestellte": [
+  "",
+  "",
+  "",
+  "",
+  "bank employee",
+  "Die Bankangestellte hat mir das Online-Banking erklärt."
+ ],
+ "adj:der Quereinstieg": [
+  "",
+  "",
+  "",
+  "",
+  "lateral entry (into a profession)",
+  "Der Quereinstieg in die IT ist mit einer Umschulung möglich."
+ ],
+ "hinschmeißen": [
+  "schmiss hin",
+  "hat hingeschmissen",
+  "",
+  "",
+  "to throw away, to give up"
+ ],
+ "adj:grundsätzlich": [
+  "",
+  "",
+  "",
+  "",
+  "basically, generally",
+  "Grundsätzlich arbeiten wir mit agilen Methoden."
+ ],
+ "entdecken": [
+  "entdeckte",
+  "hat entdeckt",
+  "",
+  "die Entdeckung, -en",
+  "to discover"
+ ],
+ "adj:die Anerkennung": [
+  "",
+  "",
+  "",
+  "",
+  "recognition",
+  "Gute Arbeit verdient Anerkennung."
+ ],
+ "adj:die Leidenschaft": [
+  "",
+  "",
+  "",
+  "",
+  "passion",
+  "Programmieren ist für mich eine Leidenschaft."
+ ],
+ "adj:dabei bleiben": [
+  "",
+  "",
+  "",
+  "",
+  "to stick with it",
+  "Der Anfang war schwer, aber ich bin dabei geblieben."
+ ],
+ "vereinen": [
+  "vereinte",
+  "hat vereint",
+  "",
+  "",
+  "to combine"
+ ],
+ "adj:erfüllend": [
+  "",
+  "",
+  "",
+  "",
+  "fulfilling",
+  "Kunden direkt zu helfen finde ich sehr erfüllend."
+ ],
+ "adj:die Versicherung": [
+  "",
+  "",
+  "",
+  "",
+  "insurance company",
+  "Er arbeitet als Entwickler bei einer großen Versicherung."
+ ],
+ "adj:der Bereich": [
+  "",
+  "",
+  "",
+  "",
+  "area, field",
+  "Ich möchte mich im Bereich Cloud Computing weiterentwickeln."
+ ],
+ "adj:im Laufe": [
+  "",
+  "",
+  "",
+  "",
+  "course, progression",
+  "Im Laufe des Projekts haben sich die Anforderungen geändert."
+ ],
+ "adj:übertrieben": [
+  "",
+  "",
+  "",
+  "",
+  "exaggerated",
+  "Die Angst vor der Umstellung war übertrieben."
+ ],
+ "adj:tätig sein": [
+  "",
+  "",
+  "",
+  "",
+  "to work, to be active",
+  "Sie ist seit zehn Jahren in der IT-Sicherheit tätig."
+ ],
+ "herausfinden": [
+  "fand heraus",
+  "hat herausgefunden",
+  "",
+  "",
+  "to find out"
+ ],
+ "adj:die Beschäftigung": [
+  "",
+  "",
+  "",
+  "",
+  "engagement, occupation, examination",
+  "Die Beschäftigung mit Cloud-Themen hat mir viel gebracht."
+ ],
+ "adj:eng gefasst": [
+  "",
+  "",
+  "",
+  "",
+  "narrowly defined",
+  "Die Stellenbeschreibung ist sehr eng gefasst."
+ ],
+ "adj:die Berufsmöglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "career possibility",
+  "Ein Informatikstudium bietet viele Berufsmöglichkeiten."
+ ],
+ "sich ergeben": [
+  "ergab sich",
+  "hat sich ergeben",
+  "Akk",
+  "",
+  "to arise, to result"
+ ],
+ "sich anschauen": [
+  "schaute sich an",
+  "hat sich angeschaut",
+  "Dat",
+  "",
+  "to look at, to examine"
+ ],
+ "adj:allgemein": [
+  "",
+  "",
+  "",
+  "",
+  "general",
+  "Das ist eine allgemeine Regel für alle Projekte."
+ ],
+ "gestalten": [
+  "gestaltete",
+  "hat gestaltet",
+  "",
+  "die Gestaltung, -en",
+  "to design, to create"
+ ],
+ "adj:sich im Beruf verwirklichen": [
+  "",
+  "",
+  "",
+  "",
+  "to realize oneself professionally",
+  "In der Softwareentwicklung kann ich mich im Beruf verwirklichen."
+ ],
+ "adj:im Hinblick auf": [
+  "",
+  "",
+  "",
+  "",
+  "with regard to",
+  "Im Hinblick auf den Datenschutz müssen wir den Vertrag prüfen."
+ ],
+ "adj:im Laufe des Berufslebens": [
+  "",
+  "",
+  "",
+  "",
+  "in the course of one's professional life",
+  "Im Laufe des Berufslebens wechseln viele Menschen mehrmals die Stelle."
+ ],
+ "adj:im Beruf Talent und Leidenschaft vereinen": [
+  "",
+  "",
+  "",
+  "",
+  "to connect talent with passion",
+  "Wer im Beruf Talent und Leidenschaft vereint, ist meistens zufrieden."
+ ],
+ "adj:in einem Beruf tätig sein": [
+  "",
+  "",
+  "",
+  "",
+  "to work in an area / field",
+  "Er ist seit Jahren in einem technischen Beruf tätig."
+ ],
+ "adj:hinter etwas stehen": [
+  "",
+  "",
+  "",
+  "",
+  "to lie behind something, to be the underlying reason",
+  "Hinter dem Ausfall steht ein Konfigurationsfehler."
+ ],
+ "adj:sich für einen Beruf entscheiden": [
+  "",
+  "",
+  "",
+  "",
+  "to choose, to decide on a profession",
+  "Ich habe mich für einen Beruf in der IT entschieden."
+ ],
+ "adj:das Fremdvertrauen": [
+  "",
+  "",
+  "",
+  "",
+  "trust in strangers, unfamiliar people",
+  "Online-Bewertungen setzen ein gewisses Fremdvertrauen voraus."
+ ],
+ "adj:das Misstrauen": [
+  "",
+  "",
+  "",
+  "",
+  "distrust",
+  "Nach dem Datenleck war das Misstrauen der Kunden groß."
+ ],
+ "adj:die Übereinstimmungen": [
+  "",
+  "",
+  "",
+  "",
+  "similarities, many things in common",
+  "Zwischen den beiden Angeboten gibt es viele Übereinstimmungen."
+ ],
+ "adj:die Erwartungen": [
+  "",
+  "",
+  "",
+  "",
+  "expectations",
+  "Das neue System hat unsere Erwartungen übertroffen."
+ ],
+ "adj:die Enttäuschungen": [
+  "",
+  "",
+  "",
+  "",
+  "disappointments",
+  "Nach mehreren Enttäuschungen hat er den Anbieter gewechselt."
+ ],
+ "adj:der Leistungssport": [
+  "",
+  "",
+  "",
+  "",
+  "competitive sport",
+  "Leistungssport verlangt jeden Tag viele Stunden Training."
+ ],
+ "adj:der Spitzensport": [
+  "",
+  "",
+  "",
+  "",
+  "elite sport",
+  "Im Spitzensport entscheiden oft Hundertstelsekunden."
+ ],
+ "adj:der Profisport": [
+  "",
+  "",
+  "",
+  "",
+  "professional sport",
+  "Im Profisport wird viel Geld mit Werbung verdient."
+ ],
+ "adj:der Breitensport": [
+  "",
+  "",
+  "",
+  "",
+  "recreational, mass sport",
+  "Breitensport hält viele Menschen nach der Arbeit fit."
+ ],
+ "adj:der Leistungssportler": [
+  "",
+  "",
+  "",
+  "",
+  "competitive athlete",
+  "Viele Leistungssportler müssen Studium und Training verbinden."
+ ],
+ "adj:der Profisportler": [
+  "",
+  "",
+  "",
+  "",
+  "professional athlete",
+  "Profisportler verdienen ihr Geld mit dem Sport."
+ ],
+ "adj:der Wettkampf": [
+  "",
+  "",
+  "",
+  "",
+  "competition",
+  "Vor einem wichtigen Wettkampf trainiert sie besonders hart."
+ ],
+ "adj:der Wettkampfdruck": [
+  "",
+  "",
+  "",
+  "",
+  "competitive pressure",
+  "Nicht jeder hält den Wettkampfdruck aus."
+ ],
+ "adj:die Mannschaft": [
+  "",
+  "",
+  "",
+  "",
+  "team",
+  "Unsere Firma hat eine eigene Mannschaft für den Firmenlauf."
+ ],
+ "adj:der Trainingsaufwand": [
+  "",
+  "",
+  "",
+  "",
+  "training effort",
+  "Der Trainingsaufwand für einen Marathon ist enorm."
+ ],
+ "adj:die Ausdauer": [
+  "",
+  "",
+  "",
+  "",
+  "endurance",
+  "Für lange Projekte braucht man auch im Job Ausdauer."
+ ],
+ "adj:die Kraft": [
+  "",
+  "",
+  "",
+  "",
+  "strength",
+  "Für diese Übung braucht man viel Kraft in den Armen."
+ ],
+ "adj:die Beweglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "flexibility",
+  "Dehnübungen verbessern die Beweglichkeit."
+ ],
+ "adj:die Schnelligkeit": [
+  "",
+  "",
+  "",
+  "",
+  "speed",
+  "Im Sprint zählt vor allem die Schnelligkeit."
+ ],
+ "adj:die Kondition": [
+  "",
+  "",
+  "",
+  "",
+  "physical fitness",
+  "Nach dem Winter ist meine Kondition nicht mehr so gut."
+ ],
+ "adj:die Leistungsfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "performance capacity",
+  "Ausreichend Schlaf erhöht die Leistungsfähigkeit."
+ ],
+ "adj:die Höchstleistung": [
+  "",
+  "",
+  "",
+  "",
+  "peak performance",
+  "Im Finale hat die Mannschaft eine Höchstleistung gezeigt."
+ ],
+ "adj:die Bestleistung": [
+  "",
+  "",
+  "",
+  "",
+  "personal best performance",
+  "Beim Firmenlauf hat sie ihre persönliche Bestleistung verbessert."
+ ],
+ "adj:die Niederlage": [
+  "",
+  "",
+  "",
+  "",
+  "defeat",
+  "Aus jeder Niederlage kann man etwas lernen."
+ ],
+ "adj:der Ehrgeiz": [
+  "",
+  "",
+  "",
+  "",
+  "ambition",
+  "Mit viel Ehrgeiz hat er die Zertifizierung im ersten Versuch bestanden."
+ ],
+ "adj:die Zielstrebigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "determination",
+  "Ihre Zielstrebigkeit hat sie schnell zur Teamleiterin gemacht."
+ ],
+ "adj:die Willenskraft": [
+  "",
+  "",
+  "",
+  "",
+  "will power",
+  "Um jeden Morgen zu laufen, braucht man Willenskraft."
+ ],
+ "adj:die Überlastung": [
+  "",
+  "",
+  "",
+  "",
+  "overexertion",
+  "Eine dauerhafte Überlastung kann zu Verletzungen führen."
+ ],
+ "adj:eine Leistung erbringen": [
+  "",
+  "",
+  "",
+  "",
+  "to achieve a performance",
+  "Das Team hat in der Krise eine starke Leistung erbracht."
+ ],
+ "adj:sich etwas zum Ziel setzen": [
+  "",
+  "",
+  "",
+  "",
+  "to set something as a goal",
+  "Ich habe mir zum Ziel gesetzt, bis Juni das Zertifikat zu machen."
+ ],
+ "adj:an seine Grenzen gehen": [
+  "",
+  "",
+  "",
+  "",
+  "to push oneself to the limit",
+  "Bei einem Marathon gehen viele Läufer an ihre Grenzen."
+ ],
+ "adj:leistungsfähig": [
+  "",
+  "",
+  "",
+  "",
+  "capable of high performance",
+  "Der neue Server ist deutlich leistungsfähiger."
+ ],
+ "adj:ehrgeizig": [
+  "",
+  "",
+  "",
+  "",
+  "ambitious",
+  "Sie ist sehr ehrgeizig und will schnell aufsteigen."
+ ],
+ "adj:zielstrebig": [
+  "",
+  "",
+  "",
+  "",
+  "determined",
+  "Er arbeitet zielstrebig auf seine Beförderung hin."
+ ],
+ "adj:belastbar": [
+  "",
+  "",
+  "",
+  "",
+  "resilient",
+  "In der IT-Hotline muss man sehr belastbar sein."
+ ],
+ "adj:leistungsorientiert": [
+  "",
+  "",
+  "",
+  "",
+  "performance oriented",
+  "Das Unternehmen zahlt eine leistungsorientierte Prämie."
+ ],
+ "adj:verletzungsanfällig": [
+  "",
+  "",
+  "",
+  "",
+  "prone to injury",
+  "Nach der Knie-OP ist er verletzungsanfälliger."
+ ],
+ "adj:gesundheitsgefährdend": [
+  "",
+  "",
+  "",
+  "",
+  "harmful to health",
+  "Doping ist stark gesundheitsgefährdend."
+ ],
+ "adj:der Ernährungsplan": [
+  "",
+  "",
+  "",
+  "",
+  "diet, nutrition plan",
+  "Viele Sportler halten sich streng an ihren Ernährungsplan."
+ ],
+ "adj:die Dopingkontrolle": [
+  "",
+  "",
+  "",
+  "",
+  "doping control",
+  "Nach dem Rennen gab es eine Dopingkontrolle."
+ ],
+ "adj:die Chancengleichheit": [
+  "",
+  "",
+  "",
+  "",
+  "equal opportunities",
+  "Ein faires Bewerbungsverfahren soll Chancengleichheit sichern."
+ ],
+ "adj:die Vereinbarkeit von Sport und Beruf": [
+  "",
+  "",
+  "",
+  "",
+  "compatibility of sport and career",
+  "Die Vereinbarkeit von Sport und Beruf ist für Amateure oft schwierig."
+ ],
+ "adj:die finanzielle Unterstützung": [
+  "",
+  "",
+  "",
+  "",
+  "financial support",
+  "Junge Sportler sind auf finanzielle Unterstützung angewiesen."
+ ],
+ "adj:ein ausgewogenes Verhältnis": [
+  "",
+  "",
+  "",
+  "",
+  "a balanced relationship",
+  "Zwischen Arbeit und Freizeit sollte ein ausgewogenes Verhältnis bestehen."
+ ],
+ "adj:der Regenerationsbedarf": [
+  "",
+  "",
+  "",
+  "",
+  "need for recovery",
+  "Nach einem harten Wettkampf ist der Regenerationsbedarf groß."
+ ],
+ "adj:die Leistungssteigerung": [
+  "",
+  "",
+  "",
+  "",
+  "performance enhancement, improvement",
+  "Durch das neue Training gab es eine deutliche Leistungssteigerung."
+ ],
+ "adj:die mentale Belastbarkeit": [
+  "",
+  "",
+  "",
+  "",
+  "mental resilience",
+  "Im Spitzensport ist mentale Belastbarkeit genauso wichtig wie Kraft."
+ ],
+ "adj:die Leistungsgrenze": [
+  "",
+  "",
+  "",
+  "",
+  "performance limit",
+  "Beim Stresstest hat der Server seine Leistungsgrenze erreicht."
+ ],
+ "adj:das Leistungsvermögen": [
+  "",
+  "",
+  "",
+  "",
+  "performance capacity",
+  "Mit dem Alter sinkt das körperliche Leistungsvermögen."
+ ],
+ "adj:das Leistungsniveau": [
+  "",
+  "",
+  "",
+  "",
+  "performance level",
+  "Das Leistungsniveau in der Liga ist sehr hoch."
+ ],
+ "adj:die Leistungsentwicklung": [
+  "",
+  "",
+  "",
+  "",
+  "performance development",
+  "Der Trainer dokumentiert die Leistungsentwicklung jeder Spielerin."
+ ],
+ "adj:der Leistungseinbruch": [
+  "",
+  "",
+  "",
+  "",
+  "drop in performance",
+  "Nach der Verletzung hatte er einen Leistungseinbruch."
+ ],
+ "adj:die Trainingssteuerung": [
+  "",
+  "",
+  "",
+  "",
+  "training management",
+  "Mit Smartwatches wird die Trainingssteuerung immer genauer."
+ ],
+ "adj:die Trainingsintensität": [
+  "",
+  "",
+  "",
+  "",
+  "training intensity",
+  "Vor dem Wettkampf wird die Trainingsintensität reduziert."
+ ],
+ "adj:die Trainingsbelastung": [
+  "",
+  "",
+  "",
+  "",
+  "training load",
+  "Eine zu hohe Trainingsbelastung führt oft zu Verletzungen."
+ ],
+ "adj:das Trainingslager": [
+  "",
+  "",
+  "",
+  "",
+  "training camp",
+  "Im Januar fährt die Mannschaft ins Trainingslager nach Spanien."
+ ],
+ "adj:die Wettkampfvorbereitung": [
+  "",
+  "",
+  "",
+  "",
+  "competition preparation",
+  "Zur Wettkampfvorbereitung gehört auch genug Schlaf."
+ ],
+ "adj:die Konkurrenzfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "competitiveness",
+  "Ohne Digitalisierung verliert die Firma ihre Konkurrenzfähigkeit."
+ ],
+ "adj:der Konkurrenzkampf": [
+  "",
+  "",
+  "",
+  "",
+  "competition, rivalry",
+  "Unter den Cloud-Anbietern herrscht ein harter Konkurrenzkampf."
+ ],
+ "adj:der Erfolgsdruck": [
+  "",
+  "",
+  "",
+  "",
+  "pressure to succeed",
+  "Der Erfolgsdruck vor dem Release war enorm."
+ ],
+ "adj:die Versagensangst": [
+  "",
+  "",
+  "",
+  "",
+  "fear of failure",
+  "Vor der Präsentation hatte er große Versagensangst."
+ ],
+ "adj:der Siegeswille": [
+  "",
+  "",
+  "",
+  "",
+  "will to win",
+  "Mit großem Siegeswillen hat das Team das Spiel noch gedreht."
+ ],
+ "adj:die Frustrationstoleranz": [
+  "",
+  "",
+  "",
+  "",
+  "tolerance for frustration",
+  "Beim Debuggen braucht man eine hohe Frustrationstoleranz."
+ ],
+ "adj:die mentale Vorbereitung": [
+  "",
+  "",
+  "",
+  "",
+  "mental preparation",
+  "Vor dem Vorstellungsgespräch hilft eine gute mentale Vorbereitung."
+ ],
+ "adj:die psychische Widerstandsfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "psychological resilience",
+  "Psychische Widerstandsfähigkeit hilft, mit Niederlagen umzugehen."
+ ],
+ "adj:die Stressbewältigung": [
+  "",
+  "",
+  "",
+  "",
+  "stress management",
+  "Sport ist für mich die beste Stressbewältigung."
+ ],
+ "adj:die Selbstmotivation": [
+  "",
+  "",
+  "",
+  "",
+  "self motivation",
+  "Im Homeoffice ist Selbstmotivation besonders wichtig."
+ ],
+ "adj:die Regenerationsphase": [
+  "",
+  "",
+  "",
+  "",
+  "recovery phase",
+  "Nach dem Wettkampf folgt eine Regenerationsphase."
+ ],
+ "adj:die Belastungsgrenze": [
+  "",
+  "",
+  "",
+  "",
+  "limit of physical strain",
+  "Viele Mitarbeiter sind an ihrer Belastungsgrenze."
+ ],
+ "adj:die Muskelverletzung": [
+  "",
+  "",
+  "",
+  "",
+  "muscle injury",
+  "Wegen einer Muskelverletzung fällt sie drei Wochen aus."
+ ],
+ "adj:die Verletzungsprävention": [
+  "",
+  "",
+  "",
+  "",
+  "injury prevention",
+  "Aufwärmen ist die einfachste Verletzungsprävention."
+ ],
+ "adj:die Sportmedizin": [
+  "",
+  "",
+  "",
+  "",
+  "sport medicine",
+  "In der Sportmedizin werden Verletzungen von Athleten behandelt."
+ ],
+ "adj:die Ernährungswissenschaft": [
+  "",
+  "",
+  "",
+  "",
+  "nutritional science",
+  "Sie hat Ernährungswissenschaft studiert und berät Sportler."
+ ],
+ "adj:die Nachwuchsförderung": [
+  "",
+  "",
+  "",
+  "",
+  "developing (young talent)",
+  "Der Verein investiert viel in die Nachwuchsförderung."
+ ],
+ "adj:die Talentförderung": [
+  "",
+  "",
+  "",
+  "",
+  "talent development",
+  "Unsere Firma hat ein Programm zur Talentförderung für Azubis."
+ ],
+ "adj:der Nachwuchssportler": [
+  "",
+  "",
+  "",
+  "",
+  "young, developing athlete",
+  "Nachwuchssportler bekommen oft ein Stipendium."
+ ],
+ "adj:der Karriereverlauf": [
+  "",
+  "",
+  "",
+  "",
+  "career progression",
+  "Ein Auslandsjahr kann den Karriereverlauf positiv beeinflussen."
+ ],
+ "adj:den Erfolgsdruck bewältigen": [
+  "",
+  "",
+  "",
+  "",
+  "cope with pressure to succeed",
+  "Mit Atemübungen kann man den Erfolgsdruck besser bewältigen."
+ ],
+ "adj:langfristig leistungsfähig bleiben": [
+  "",
+  "",
+  "",
+  "",
+  "remain capable of performing at a high level in the long term",
+  "Wer langfristig leistungsfähig bleiben will, braucht Pausen."
+ ],
+ "adj:langatmig": [
+  "",
+  "",
+  "",
+  "",
+  "long-winded, excessively long, boring because it takes too long",
+  "Die Präsentation war leider sehr langatmig."
+ ],
+ "adj:abscheulich": [
+  "",
+  "",
+  "",
+  "",
+  "disgusting, horrible",
+  "Der Kaffee aus dem Automaten schmeckt abscheulich."
+ ],
+ "adj:geschmackvoll": [
+  "",
+  "",
+  "",
+  "",
+  "tasteful, stylish",
+  "Das neue Büro ist geschmackvoll eingerichtet."
+ ],
+ "adj:erstklassig": [
+  "",
+  "",
+  "",
+  "",
+  "first class, excellent",
+  "Der Support des Anbieters ist erstklassig."
+ ],
+ "adj:minderwertig": [
+  "",
+  "",
+  "",
+  "",
+  "inferior, low quality",
+  "Billige Kabel sind oft minderwertig."
+ ],
+ "adj:aufregend": [
+  "",
+  "",
+  "",
+  "",
+  "exciting, thrilling",
+  "Der erste Tag im neuen Job war aufregend."
+ ],
+ "adj:einschläfernd": [
+  "",
+  "",
+  "",
+  "",
+  "sleep inducing",
+  "Der Vortrag war so monoton, dass er fast einschläfernd war."
+ ],
+ "adj:eindrucksvoll": [
+  "",
+  "",
+  "",
+  "",
+  "impressive",
+  "Die Demo der neuen Software war eindrucksvoll."
+ ],
+ "adj:ekelhaft": [
+  "",
+  "",
+  "",
+  "",
+  "disgusting",
+  "Im Kühlschrank der Teeküche riecht es ekelhaft."
+ ],
+ "adj:furchtbar": [
+  "",
+  "",
+  "",
+  "",
+  "terrible, awful",
+  "Der Verkehr heute Morgen war furchtbar."
+ ],
+ "adj:stilvoll": [
+  "",
+  "",
+  "",
+  "",
+  "stylish, elegant",
+  "Die Firmenfeier fand in einem stilvollen Hotel statt."
+ ],
+ "adj:spektakulär": [
+  "",
+  "",
+  "",
+  "",
+  "spectacular",
+  "Der Blick aus dem Büro im 30. Stock ist spektakulär."
+ ],
+ "adj:scheußlich": [
+  "",
+  "",
+  "",
+  "",
+  "horrible, dreadful",
+  "Das Wetter in Frankfurt war heute scheußlich."
+ ],
+ "adj:ungenießbar": [
+  "",
+  "",
+  "",
+  "",
+  "inedible, impossible to eat",
+  "Die Suppe war versalzen und ungenießbar."
+ ],
+ "adj:widerlich": [
+  "",
+  "",
+  "",
+  "",
+  "disgusting, revolting",
+  "Der Geruch im Keller war widerlich."
+ ],
+ "adj:tadellos": [
+  "",
+  "",
+  "",
+  "",
+  "flawless",
+  "Der Laptop ist gebraucht, aber in tadellosem Zustand."
+ ],
+ "adj:einwandfrei": [
+  "",
+  "",
+  "",
+  "",
+  "flawless",
+  "Nach dem Update funktioniert alles einwandfrei."
+ ],
+ "adj:generalüberholt": [
+  "",
+  "",
+  "",
+  "",
+  "refurbished",
+  "Wir kaufen generalüberholte Laptops für die Praktikanten."
+ ],
+ "naschen": [
+  "naschte",
+  "hat genascht",
+  "",
+  "",
+  "to snack"
+ ],
+ "verzehren": [
+  "verzehrte",
+  "hat verzehrt",
+  "",
+  "",
+  "to consume, to eat"
+ ],
+ "abbeißen": [
+  "biss ab",
+  "hat abgebissen",
+  "",
+  "",
+  "to bite off a piece"
+ ],
+ "knabbern": [
+  "knabberte",
+  "hat geknabbert",
+  "",
+  "",
+  "to munch, to nibble"
+ ],
+ "beschmieren": [
+  "beschmierte",
+  "hat beschmiert",
+  "",
+  "",
+  "to spread (like jam on bread)"
+ ],
+ "adj:etwas zu sich nehmen": [
+  "",
+  "",
+  "",
+  "",
+  "to eat something",
+  "Vor der Blutabnahme sollten Sie nichts zu sich nehmen."
+ ],
+ "schlürfen": [
+  "schlürfte",
+  "hat geschlürft",
+  "",
+  "",
+  "to slurp, to drink something"
+ ],
+ "knacken": [
+  "knackte",
+  "hat geknackt",
+  "",
+  "",
+  "to crack"
+ ],
+ "adj:das Antibiotikum": [
+  "",
+  "",
+  "",
+  "",
+  "antibiotic",
+  "Der Arzt hat mir ein Antibiotikum verschrieben."
+ ],
+ "adj:die Antibiotikaresistenz": [
+  "",
+  "",
+  "",
+  "",
+  "antibiotic resistance",
+  "Antibiotikaresistenzen gehören zu den größten Gesundheitsrisiken."
+ ],
+ "adj:der Krankheitserreger": [
+  "",
+  "",
+  "",
+  "",
+  "pathogen",
+  "Bakterien und Viren sind Krankheitserreger."
+ ],
+ "adj:die Virusinfektion": [
+  "",
+  "",
+  "",
+  "",
+  "viral infection",
+  "Gegen eine Virusinfektion helfen Antibiotika nicht."
+ ],
+ "adj:die Infektionskrankheit": [
+  "",
+  "",
+  "",
+  "",
+  "infectious disease",
+  "Impfungen schützen vor vielen Infektionskrankheiten."
+ ],
+ "adj:der Wirkstoff": [
+  "",
+  "",
+  "",
+  "",
+  "active ingredients",
+  "Der Wirkstoff wird über mehrere Stunden freigesetzt."
+ ],
+ "adj:die Dosierung": [
+  "",
+  "",
+  "",
+  "",
+  "dosage",
+  "Die Dosierung steht auf dem Beipackzettel."
+ ],
+ "adj:die Einnahme": [
+  "",
+  "",
+  "",
+  "",
+  "intake, taking medication",
+  "Die Einnahme sollte immer zur gleichen Uhrzeit erfolgen."
+ ],
+ "adj:verschreibungspflichtig": [
+  "",
+  "",
+  "",
+  "",
+  "prescription only",
+  "Antibiotika sind in Deutschland verschreibungspflichtig."
+ ],
+ "adj:die Unverträglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "intolerance",
+  "Bei einer Unverträglichkeit sollten Sie das Medikament absetzen."
+ ],
+ "adj:die allergische Reaktion": [
+  "",
+  "",
+  "",
+  "",
+  "allergic reaction",
+  "Nach der Einnahme hatte er eine allergische Reaktion."
+ ],
+ "adj:der Antibiotikamissbrauch": [
+  "",
+  "",
+  "",
+  "",
+  "misuse of antibiotics",
+  "Antibiotikamissbrauch fördert die Bildung von Resistenzen."
+ ],
+ "adj:die Überdosierung": [
+  "",
+  "",
+  "",
+  "",
+  "overdose",
+  "Eine Überdosierung kann gefährlich sein."
+ ],
+ "adj:die Unterdosierung": [
+  "",
+  "",
+  "",
+  "",
+  "underdosing",
+  "Eine Unterdosierung kann dazu führen, dass Bakterien überleben."
+ ],
+ "adj:die unnötige Einnahme": [
+  "",
+  "",
+  "",
+  "",
+  "unnecessary intake",
+  "Die unnötige Einnahme von Antibiotika sollte man vermeiden."
+ ],
+ "adj:resistenzfördernd": [
+  "",
+  "",
+  "",
+  "",
+  "promoting resistance",
+  "Ein zu früher Therapieabbruch ist resistenzfördernd."
+ ],
+ "adj:leichtfertig einnehmen": [
+  "",
+  "",
+  "",
+  "",
+  "take carelessly",
+  "Medikamente sollte man nie leichtfertig einnehmen."
+ ],
+ "adj:die Resistenzbildung": [
+  "",
+  "",
+  "",
+  "",
+  "development of resistance",
+  "Häufige Einnahme beschleunigt die Resistenzbildung."
+ ],
+ "adj:die Resistenzentwicklung": [
+  "",
+  "",
+  "",
+  "",
+  "development of resistance",
+  "Forscher beobachten die Resistenzentwicklung weltweit."
+ ],
+ "adj:die Wirksamkeit": [
+  "",
+  "",
+  "",
+  "",
+  "effectiveness",
+  "Die Wirksamkeit des Medikaments wurde in Studien belegt."
+ ],
+ "adj:wirkungslos": [
+  "",
+  "",
+  "",
+  "",
+  "ineffective",
+  "Bei Viren ist ein Antibiotikum wirkungslos."
+ ],
+ "adj:der Behandlungserfolg": [
+  "",
+  "",
+  "",
+  "",
+  "treatment success",
+  "Der Behandlungserfolg hängt auch von der Therapietreue ab."
+ ],
+ "adj:die Gesundheitsgefährdung": [
+  "",
+  "",
+  "",
+  "",
+  "health hazard",
+  "Schimmel im Büro ist eine Gesundheitsgefährdung."
+ ],
+ "adj:die globale Gesundheitskrise": [
+  "",
+  "",
+  "",
+  "",
+  "global health crisis",
+  "Resistente Keime könnten zu einer globalen Gesundheitskrise führen."
+ ],
+ "adj:langfristige Folgen haben": [
+  "",
+  "",
+  "",
+  "",
+  "have long-term consequences",
+  "Falsche Entscheidungen können langfristige Folgen haben."
+ ],
+ "adj:die Antibiotikaalternative": [
+  "",
+  "",
+  "",
+  "",
+  "alternative to antibiotics",
+  "Forscher suchen nach einer wirksamen Antibiotikaalternative."
+ ],
+ "adj:die pflanzliche Therapie": [
+  "",
+  "",
+  "",
+  "",
+  "herbal therapy",
+  "Bei leichten Erkältungen hilft oft eine pflanzliche Therapie."
+ ],
+ "adj:die Immuntherapie": [
+  "",
+  "",
+  "",
+  "",
+  "immunotherapy",
+  "Die Immuntherapie stärkt die körpereigene Abwehr."
+ ],
+ "adj:die Impfung": [
+  "",
+  "",
+  "",
+  "",
+  "vaccination",
+  "Die Grippe-Impfung bietet unsere Firma kostenlos an."
+ ],
+ "adj:die Impfprävention": [
+  "",
+  "",
+  "",
+  "",
+  "vaccine based prevention",
+  "Impfprävention senkt den Bedarf an Antibiotika."
+ ],
+ "adj:die Vorbeugung": [
+  "",
+  "",
+  "",
+  "",
+  "prevention",
+  "Zur Vorbeugung sollte man sich regelmäßig die Hände waschen."
+ ],
+ "adj:das Mikrobiom": [
+  "",
+  "",
+  "",
+  "",
+  "microbiome",
+  "Antibiotika können das Mikrobiom im Darm stören."
+ ],
+ "adj:die Immunabwehr": [
+  "",
+  "",
+  "",
+  "",
+  "immune defence",
+  "Genug Schlaf stärkt die Immunabwehr."
+ ],
+ "adj:die Wundversorgung": [
+  "",
+  "",
+  "",
+  "",
+  "wound care",
+  "In der Ersthelferschulung lernen wir die Wundversorgung."
+ ],
+ "adj:die lokale Behandlung": [
+  "",
+  "",
+  "",
+  "",
+  "local treatment",
+  "Bei kleinen Entzündungen reicht oft eine lokale Behandlung."
+ ],
+ "adj:die unterstützende Therapie": [
+  "",
+  "",
+  "",
+  "",
+  "supportive therapy",
+  "Probiotika werden als unterstützende Therapie eingesetzt."
+ ],
+ "adj:die medizinische Forschung": [
+  "",
+  "",
+  "",
+  "",
+  "medical research",
+  "Die medizinische Forschung nutzt immer mehr künstliche Intelligenz."
+ ],
+ "adj:der medizinische Fortschritt": [
+  "",
+  "",
+  "",
+  "",
+  "medical progress",
+  "Dank des medizinischen Fortschritts leben Menschen länger."
+ ],
+ "adj:das Therapieverfahren": [
+  "",
+  "",
+  "",
+  "",
+  "therapeutic method",
+  "Das neue Therapieverfahren wird noch getestet."
+ ],
+ "adj:die Therapiemöglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "treatment option",
+  "Der Arzt hat mir mehrere Therapiemöglichkeiten erklärt."
+ ],
+ "adj:die Behandlungsalternative": [
+  "",
+  "",
+  "",
+  "",
+  "treatment alternative",
+  "Gibt es eine Behandlungsalternative ohne Nebenwirkungen?"
+ ],
+ "adj:die Langzeitwirkung": [
+  "",
+  "",
+  "",
+  "",
+  "long-term effect",
+  "Die Langzeitwirkung des Wirkstoffs ist noch nicht bekannt."
+ ],
+ "adj:die Verträglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "tolerability",
+  "Die Verträglichkeit des Medikaments ist sehr gut."
+ ],
+ "adj:die medizinische Versorgung": [
+  "",
+  "",
+  "",
+  "",
+  "medical care",
+  "Auf dem Land ist die medizinische Versorgung oft schlechter."
+ ],
+ "adj:die Gesundheitsversorgung": [
+  "",
+  "",
+  "",
+  "",
+  "health care",
+  "Die Digitalisierung soll die Gesundheitsversorgung verbessern."
+ ],
+ "adj:wissenschaftlich belegt": [
+  "",
+  "",
+  "",
+  "",
+  "scientifically proven",
+  "Die Wirkung ist wissenschaftlich belegt."
+ ],
+ "adj:die Studienergebnisse": [
+  "",
+  "",
+  "",
+  "",
+  "study results",
+  "Die Studienergebnisse werden nächste Woche veröffentlicht."
+ ],
+ "adj:Risiken abwägen": [
+  "",
+  "",
+  "",
+  "",
+  "to weigh risks",
+  "Vor der Migration müssen wir die Risiken genau abwägen."
+ ],
+ "adj:eine Therapie in Betracht ziehen": [
+  "",
+  "",
+  "",
+  "",
+  "to consider a treatment",
+  "Wenn nichts hilft, kann man eine andere Therapie in Betracht ziehen."
+ ],
+ "adj:der Antibiotikaverbrauch": [
+  "",
+  "",
+  "",
+  "",
+  "antibiotic consumption",
+  "Der Antibiotikaverbrauch in der Tiermast ist hoch."
+ ],
+ "adj:der Arzneimittelverbrauch": [
+  "",
+  "",
+  "",
+  "",
+  "medication consumption",
+  "Der Arzneimittelverbrauch steigt im Winter."
+ ],
+ "adj:die Arzneimittelresistenz": [
+  "",
+  "",
+  "",
+  "",
+  "drug resistance",
+  "Arzneimittelresistenzen machen manche Infektionen schwer behandelbar."
+ ],
+ "adj:der Erregernachweis": [
+  "",
+  "",
+  "",
+  "",
+  "detection of pathogen",
+  "Ein Erregernachweis im Labor dauert oft mehrere Tage."
+ ],
+ "adj:der Schnelltest": [
+  "",
+  "",
+  "",
+  "",
+  "rapid test",
+  "Mit einem Schnelltest weiß man in 15 Minuten Bescheid."
+ ],
+ "adj:die Diagnose": [
+  "",
+  "",
+  "",
+  "",
+  "diagnosis",
+  "Erst nach der Diagnose beginnt die Behandlung."
+ ],
+ "adj:die gezielte Therapie": [
+  "",
+  "",
+  "",
+  "",
+  "targeted therapy",
+  "Ein Erregernachweis ermöglicht eine gezielte Therapie."
+ ],
+ "adj:die Fehldiagnose": [
+  "",
+  "",
+  "",
+  "",
+  "misdiagnosis",
+  "Eine Fehldiagnose kann zu einer falschen Behandlung führen."
+ ],
+ "adj:die Kombinationstherapie": [
+  "",
+  "",
+  "",
+  "",
+  "combination therapy",
+  "Bei schweren Infektionen wird oft eine Kombinationstherapie eingesetzt."
+ ],
+ "adj:die Nachbehandlung": [
+  "",
+  "",
+  "",
+  "",
+  "follow-up treatment",
+  "Nach der Operation ist eine Nachbehandlung nötig."
+ ],
+ "adj:die Intensivbehandlung": [
+  "",
+  "",
+  "",
+  "",
+  "intensive treatment",
+  "Der Patient braucht eine Intensivbehandlung."
+ ],
+ "adj:die Heilwirkung": [
+  "",
+  "",
+  "",
+  "",
+  "healing effect",
+  "Manchen Pflanzen wird eine Heilwirkung nachgesagt."
+ ],
+ "adj:der Wirkmechanismus": [
+  "",
+  "",
+  "",
+  "",
+  "mechanism of action",
+  "Der Wirkmechanismus des neuen Mittels ist noch nicht ganz klar."
+ ],
+ "adj:die Arzneimittelentwicklung": [
+  "",
+  "",
+  "",
+  "",
+  "drug development",
+  "Die Arzneimittelentwicklung dauert oft mehr als zehn Jahre."
+ ],
+ "adj:die Wirkstoffentwicklung": [
+  "",
+  "",
+  "",
+  "",
+  "development of an active substance",
+  "Bei der Wirkstoffentwicklung helfen heute Computermodelle."
+ ],
+ "adj:ein Medikament entwickeln": [
+  "",
+  "",
+  "",
+  "",
+  "to develop a medication",
+  "Das Labor will ein Medikament gegen resistente Keime entwickeln."
+ ],
+ "adj:einen Wirkstoff erforschen": [
+  "",
+  "",
+  "",
+  "",
+  "to research an active substance",
+  "Das Team erforscht einen Wirkstoff aus Bakterienviren."
+ ],
+ "adj:therapeutisches Potenzial": [
+  "",
+  "",
+  "",
+  "",
+  "therapeutic potential",
+  "Phagen haben großes therapeutisches Potenzial."
+ ],
+ "adj:die Behandlungsdauer": [
+  "",
+  "",
+  "",
+  "",
+  "duration of treatment",
+  "Die Behandlungsdauer beträgt meistens sieben Tage."
+ ],
+ "adj:die Therapiedauer verkürzen": [
+  "",
+  "",
+  "",
+  "",
+  "shorten treatment duration",
+  "Neue Mittel könnten die Therapiedauer verkürzen."
+ ],
+ "adj:die Therapie abbrechen": [
+  "",
+  "",
+  "",
+  "",
+  "to discontinue treatment",
+  "Man sollte die Therapie nicht ohne Rücksprache abbrechen."
+ ],
+ "adj:die Therapie fortsetzen": [
+  "",
+  "",
+  "",
+  "",
+  "to continue treatment",
+  "Trotz der Besserung muss sie die Therapie fortsetzen."
+ ],
+ "adj:die Therapietreue": [
+  "",
+  "",
+  "",
+  "",
+  "treatment adherence",
+  "Eine App mit Erinnerungen verbessert die Therapietreue."
+ ],
+ "adj:die Medikamenteneinnahme": [
+  "",
+  "",
+  "",
+  "",
+  "medication intake",
+  "Eine App erinnert ihn an die Medikamenteneinnahme."
+ ],
+ "adj:die Einnahmeempfehlung": [
+  "",
+  "",
+  "",
+  "",
+  "dosage, intake recommendation",
+  "Halten Sie sich an die Einnahmeempfehlung auf der Packung."
+ ],
+ "adj:die ärztliche Verordnung": [
+  "",
+  "",
+  "",
+  "",
+  "medical prescription",
+  "Das Medikament gibt es nur auf ärztliche Verordnung."
+ ],
+ "adj:der behandelnde Arzt": [
+  "",
+  "",
+  "",
+  "",
+  "treating physician",
+  "Sprechen Sie mit Ihrem behandelnden Arzt."
+ ],
+ "adj:die ärztliche Beratung": [
+  "",
+  "",
+  "",
+  "",
+  "medical consultation",
+  "Vor einer Reise in die Tropen ist eine ärztliche Beratung sinnvoll."
+ ],
+ "adj:die Gesundheitsaufklärung": [
+  "",
+  "",
+  "",
+  "",
+  "health education",
+  "Gesundheitsaufklärung in Schulen kann viel bewirken."
+ ],
+ "adj:das Gesundheitsbewusstsein": [
+  "",
+  "",
+  "",
+  "",
+  "health awareness",
+  "Das Gesundheitsbewusstsein vieler Menschen ist gestiegen."
+ ],
+ "adj:das Hygienebewusstsein": [
+  "",
+  "",
+  "",
+  "",
+  "hygiene awareness",
+  "Seit der Pandemie ist das Hygienebewusstsein im Büro größer."
+ ],
+ "adj:die Infektionsprävention": [
+  "",
+  "",
+  "",
+  "",
+  "infection prevention",
+  "Händewaschen ist die einfachste Infektionsprävention."
+ ],
+ "adj:die Hygienemaßnahme": [
+  "",
+  "",
+  "",
+  "",
+  "hygiene measure",
+  "Im Krankenhaus gelten strenge Hygienemaßnahmen."
+ ],
+ "adj:die Übertragungskette": [
+  "",
+  "",
+  "",
+  "",
+  "chain of transmission",
+  "Tests helfen, Übertragungsketten zu unterbrechen."
+ ],
+ "adj:die Ansteckungsgefahr": [
+  "",
+  "",
+  "",
+  "",
+  "risk of infection",
+  "Bei Fieber bleiben Sie wegen der Ansteckungsgefahr bitte zu Hause."
+ ],
+ "adj:die Ausbreitung von Infektionen": [
+  "",
+  "",
+  "",
+  "",
+  "spread of infections",
+  "Homeoffice kann die Ausbreitung von Infektionen bremsen."
+ ],
+ "adj:die globale Gesundheitsvorsorge": [
+  "",
+  "",
+  "",
+  "",
+  "global health prevention",
+  "Die WHO koordiniert die globale Gesundheitsvorsorge."
+ ],
+ "adj:die öffentliche Gesundheit": [
+  "",
+  "",
+  "",
+  "",
+  "public health",
+  "Resistente Keime sind ein Problem für die öffentliche Gesundheit."
+ ],
+ "adj:die Beilage": [
+  "",
+  "",
+  "",
+  "",
+  "side dish",
+  "Als Beilage gibt es heute Reis oder Kartoffeln."
+ ],
+ "adj:die Zuneigung": [
+  "",
+  "",
+  "",
+  "",
+  "affection, liking",
+  "Die Deutschen haben eine große Zuneigung zur Kartoffel."
+ ],
+ "adj:der Showdown": [
+  "",
+  "",
+  "",
+  "",
+  "final confrontation",
+  "Im Finale kam es zum Showdown zwischen den beiden Teams."
+ ],
+ "adj:der Bewohner / die Bewohnerin": [
+  "",
+  "",
+  "",
+  "",
+  "resident",
+  "Alle Bewohner teilen sich eine Küche."
+ ],
+ "adj:das Gürkchen": [
+  "",
+  "",
+  "",
+  "",
+  "small pickle",
+  "Zum Abendbrot gibt es Brot mit Käse und Gürkchen."
+ ],
+ "adj:der Zeuge / die Zeugin": [
+  "",
+  "",
+  "",
+  "",
+  "witness",
+  "Ein Zeuge hat den Unfall genau beobachtet."
+ ],
+ "adj:das Klischee": [
+  "",
+  "",
+  "",
+  "",
+  "stereotype",
+  "Das Klischee vom einsamen Programmierer stimmt nicht."
+ ],
+ "adj:die Knolle": [
+  "",
+  "",
+  "",
+  "",
+  "tuber",
+  "Die Kartoffel ist eine Knolle aus Südamerika."
+ ],
+ "adj:der Durchschnitt": [
+  "",
+  "",
+  "",
+  "",
+  "average",
+  "Im Durchschnitt isst jeder Deutsche etwa 60 Kilo Kartoffeln im Jahr."
+ ],
+ "adj:die Sättigungsbeilage": [
+  "",
+  "",
+  "",
+  "",
+  "starchy, filling side dish",
+  "Kartoffeln, Nudeln und Reis sind typische Sättigungsbeilagen."
+ ],
+ "adj:das Rätsel": [
+  "",
+  "",
+  "",
+  "",
+  "mystery, puzzle",
+  "Warum der Fehler nur montags auftritt, ist ein Rätsel."
+ ],
+ "adj:der Anbau": [
+  "",
+  "",
+  "",
+  "",
+  "cultivation",
+  "Der Anbau von Kartoffeln ist in Norddeutschland weit verbreitet."
+ ],
+ "adj:die Bauernschaft": [
+  "",
+  "",
+  "",
+  "",
+  "farming community",
+  "Die Bauernschaft war anfangs skeptisch gegenüber der Kartoffel."
+ ],
+ "adj:der Geschmack": [
+  "",
+  "",
+  "",
+  "",
+  "taste",
+  "Über Geschmack lässt sich streiten."
+ ],
+ "adj:die Beliebtheit": [
+  "",
+  "",
+  "",
+  "",
+  "popularity",
+  "Die Beliebtheit von Remote-Arbeit ist stark gestiegen."
+ ],
+ "adj:die Vielfalt": [
+  "",
+  "",
+  "",
+  "",
+  "diversity, variety",
+  "Die Vielfalt an Programmiersprachen ist groß."
+ ],
+ "adj:das Genre": [
+  "",
+  "",
+  "",
+  "",
+  "genre, category",
+  "Krimis sind ein beliebtes Genre im deutschen Fernsehen."
+ ],
+ "adj:der Stellvertreter": [
+  "",
+  "",
+  "",
+  "",
+  "representative, deputy",
+  "Während meines Urlaubs ist mein Kollege mein Stellvertreter."
+ ],
+ "adj:das Studierendenwohnheim": [
+  "",
+  "",
+  "",
+  "",
+  "student residence",
+  "Im Studierendenwohnheim ist das WLAN oft langsam."
+ ],
+ "zubereiten": [
+  "bereitete zu",
+  "hat zubereitet",
+  "",
+  "die Zubereitung, -en",
+  "to prepare (food)"
+ ],
+ "klären": [
+  "klärte",
+  "hat geklärt",
+  "",
+  "die Klärung, -en",
+  "to clarify, to settle"
+ ],
+ "aufklären": [
+  "klärte auf",
+  "hat aufgeklärt",
+  "",
+  "",
+  "to inform; to clear up"
+ ],
+ "erklären": [
+  "erklärte",
+  "hat erklärt",
+  "",
+  "",
+  "to explain"
+ ],
+ "ausmachen": [
+  "machte aus",
+  "hat ausgemacht",
+  "",
+  "",
+  "to constitute, to make up"
+ ],
+ "sich halten": [
+  "hielt sich",
+  "hat sich gehalten",
+  "Akk",
+  "",
+  "to persist, to remain"
+ ],
+ "behalten": [
+  "behielt",
+  "hat behalten",
+  "",
+  "",
+  "to keep"
+ ],
+ "enthalten": [
+  "enthielt",
+  "hat enthalten",
+  "",
+  "",
+  "to contain"
+ ],
+ "sich verhalten": [
+  "verhielt sich",
+  "hat sich verhalten",
+  "Akk",
+  "",
+  "to behave"
+ ],
+ "aufhalten": [
+  "hielt auf",
+  "hat aufgehalten",
+  "",
+  "",
+  "to hold up, to delay"
+ ],
+ "aufschrecken": [
+  "schreckte auf",
+  "hat aufgeschreckt",
+  "",
+  "",
+  "to alarm, to startle"
+ ],
+ "vergehen": [
+  "verging",
+  "ist vergangen",
+  "",
+  "",
+  "to pass"
+ ],
+ "ankämpfen gegen": [
+  "kämpfte an",
+  "hat angekämpft",
+  "",
+  "",
+  "to fight against"
+ ],
+ "verordnen": [
+  "verordnete",
+  "hat verordnet",
+  "",
+  "die Verordnung, -en",
+  "to order officially"
+ ],
+ "anbauen": [
+  "baute an",
+  "hat angebaut",
+  "",
+  "der Anbau",
+  "to cultivate, to grow"
+ ],
+ "befehlen": [
+  "befahl",
+  "hat befohlen",
+  "",
+  "der Befehl, -e",
+  "to command (to order)"
+ ],
+ "greifen zu": [
+  "griff zu",
+  "hat zu ... gegriffen",
+  "",
+  "",
+  "to resort to"
+ ],
+ "zugreifen": [
+  "griff zu",
+  "hat zugegriffen",
+  "",
+  "",
+  "to access; to help oneself"
+ ],
+ "eingreifen": [
+  "griff ein",
+  "hat eingegriffen",
+  "",
+  "",
+  "to intervene"
+ ],
+ "angreifen": [
+  "griff an",
+  "hat angegriffen",
+  "",
+  "",
+  "to attack"
+ ],
+ "begreifen": [
+  "begriff",
+  "hat begriffen",
+  "",
+  "",
+  "to grasp, to understand"
+ ],
+ "bewachen": [
+  "bewachte",
+  "hat bewacht",
+  "",
+  "",
+  "to guard"
+ ],
+ "wecken": [
+  "weckte",
+  "hat geweckt",
+  "",
+  "",
+  "to awaken, to arouse"
+ ],
+ "aufwecken": [
+  "weckte auf",
+  "hat aufgeweckt",
+  "",
+  "",
+  "to wake up (someone)"
+ ],
+ "erwecken": [
+  "erweckte",
+  "hat erweckt",
+  "",
+  "",
+  "to arouse, to give (an impression)"
+ ],
+ "mopsen": [
+  "mopste",
+  "hat gemopst",
+  "",
+  "",
+  "to steal (informal)"
+ ],
+ "wegsehen": [
+  "sah weg",
+  "hat weggesehen",
+  "",
+  "",
+  "to look away"
+ ],
+ "sich verbreiten": [
+  "verbreitete sich",
+  "hat sich verbreitet",
+  "Akk",
+  "",
+  "to spread"
+ ],
+ "sättigen": [
+  "sättigte",
+  "hat gesättigt",
+  "",
+  "",
+  "to satisfy hunger"
+ ],
+ "werben": [
+  "warb",
+  "hat geworben",
+  "",
+  "die Werbung",
+  "to advertise, to promote"
+ ],
+ "sich bewerben": [
+  "bewarb sich",
+  "hat sich beworben",
+  "Akk",
+  "",
+  "to apply"
+ ],
+ "abwerben": [
+  "warb ab",
+  "hat abgeworben",
+  "",
+  "",
+  "to poach (staff)"
+ ],
+ "anwerben": [
+  "warb an",
+  "hat angeworben",
+  "",
+  "",
+  "to recruit"
+ ],
+ "adj:gemeint sein": [
+  "",
+  "",
+  "",
+  "",
+  "to be meant",
+  "Mit \"Ende der Woche\" ist Freitag gemeint."
+ ],
+ "einsetzen": [
+  "setzte ein",
+  "hat eingesetzt",
+  "",
+  "",
+  "to use, to apply"
+ ],
+ "fusionieren": [
+  "fusionierte",
+  "hat fusioniert",
+  "",
+  "die Fusion, -en",
+  "to fuse, to combine"
+ ],
+ "einreißen": [
+  "riss ein",
+  "hat eingerissen",
+  "",
+  "",
+  "to tear down"
+ ],
+ "schaden": [
+  "schadete",
+  "hat geschadet",
+  "",
+  "der Schaden, ¨-",
+  "to harm"
+ ],
+ "adj:die berufliche Laufbahn": [
+  "",
+  "",
+  "",
+  "",
+  "professional career",
+  "Ihre berufliche Laufbahn begann im IT-Support."
+ ],
+ "adj:die Berufsorientierung": [
+  "",
+  "",
+  "",
+  "",
+  "career guidance",
+  "In der Schule gibt es Kurse zur Berufsorientierung."
+ ],
+ "adj:die berufliche Eignung": [
+  "",
+  "",
+  "",
+  "",
+  "professional suitability",
+  "Im Assessment Center wird die berufliche Eignung getestet."
+ ],
+ "adj:die Karriereentwicklung": [
+  "",
+  "",
+  "",
+  "",
+  "career development",
+  "Mein Mentor unterstützt mich bei meiner Karriereentwicklung."
+ ],
+ "adj:die Aufstiegsmöglichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "advancement opportunity",
+  "In kleinen Firmen sind die Aufstiegsmöglichkeiten oft begrenzt."
+ ],
+ "adj:die Arbeitsplatzsicherheit": [
+  "",
+  "",
+  "",
+  "",
+  "job security",
+  "Im öffentlichen Dienst ist die Arbeitsplatzsicherheit hoch."
+ ],
+ "adj:die persönliche Neigung": [
+  "",
+  "",
+  "",
+  "",
+  "personal inclination",
+  "Bei der Berufswahl sollte man auch die persönliche Neigung beachten."
+ ],
+ "adj:die Berufszufriedenheit": [
+  "",
+  "",
+  "",
+  "",
+  "job satisfaction",
+  "Flexible Arbeitszeiten erhöhen die Berufszufriedenheit."
+ ],
+ "adj:die berufliche Entfaltung": [
+  "",
+  "",
+  "",
+  "",
+  "professional development",
+  "Weiterbildungen bieten Raum für berufliche Entfaltung."
+ ],
+ "adj:das Geschlechterverhältnis": [
+  "",
+  "",
+  "",
+  "",
+  "gender relations",
+  "Das Geschlechterverhältnis im Team ist ausgeglichen."
+ ],
+ "adj:das Rollenklischee": [
+  "",
+  "",
+  "",
+  "",
+  "gender stereotype",
+  "Das Rollenklischee, dass Technik Männersache ist, ist veraltet."
+ ],
+ "adj:die Gleichstellung": [
+  "",
+  "",
+  "",
+  "",
+  "equality, equal status",
+  "Die Firma hat eine Beauftragte für Gleichstellung."
+ ],
+ "adj:die Geschlechtergerechtigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "gender justice",
+  "Gleiche Gehälter sind ein Schritt zu mehr Geschlechtergerechtigkeit."
+ ],
+ "adj:die traditionelle Rollenverteilung": [
+  "",
+  "",
+  "",
+  "",
+  "traditional division of roles",
+  "In vielen Familien gibt es noch eine traditionelle Rollenverteilung."
+ ],
+ "adj:der Wertewandel": [
+  "",
+  "",
+  "",
+  "",
+  "change in values",
+  "Der Wertewandel zeigt sich auch im Wunsch nach mehr Freizeit."
+ ],
+ "adj:die gesellschaftliche Vielfalt": [
+  "",
+  "",
+  "",
+  "",
+  "social diversity",
+  "Gesellschaftliche Vielfalt macht Teams oft kreativer."
+ ],
+ "adj:die soziale Ungleichheit": [
+  "",
+  "",
+  "",
+  "",
+  "social inequality",
+  "Bildung kann soziale Ungleichheit verringern."
+ ],
+ "adj:die Benachteiligung": [
+  "",
+  "",
+  "",
+  "",
+  "disadvantage, unfair treatment",
+  "Jede Benachteiligung wegen des Geschlechts ist verboten."
+ ],
+ "adj:das Vorurteil": [
+  "",
+  "",
+  "",
+  "",
+  "prejudice",
+  "Gegen Bewerber aus dem Ausland gibt es manchmal Vorurteile."
+ ],
+ "adj:die Voreingenommenheit": [
+  "",
+  "",
+  "",
+  "",
+  "bias",
+  "Anonyme Bewerbungen sollen Voreingenommenheit verhindern."
+ ],
+ "adj:die Befangenheit": [
+  "",
+  "",
+  "",
+  "",
+  "bias, lack of objectivity",
+  "Wegen Befangenheit darf er an der Bewertung nicht teilnehmen."
+ ],
+ "adj:die Herabwürdigung": [
+  "",
+  "",
+  "",
+  "",
+  "degradation, humiliation",
+  "Herabwürdigung von Kollegen wird bei uns nicht toleriert."
+ ],
+ "adj:die Gleichbehandlung": [
+  "",
+  "",
+  "",
+  "",
+  "equal treatment",
+  "Das Gesetz schreibt die Gleichbehandlung aller Beschäftigten vor."
+ ],
+ "adj:die Ungleichbehandlung": [
+  "",
+  "",
+  "",
+  "",
+  "unequal treatment",
+  "Ungleichbehandlung bei der Bezahlung ist unzulässig."
+ ],
+ "adj:die Chancengerechtigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "fairness of opportunities",
+  "Stipendien fördern die Chancengerechtigkeit."
+ ],
+ "adj:die Diskriminierungsfreiheit": [
+  "",
+  "",
+  "",
+  "",
+  "freedom from discrimination",
+  "Diskriminierungsfreiheit ist ein Ziel unserer Unternehmenskultur."
+ ],
+ "adj:die Benachteiligungsstruktur": [
+  "",
+  "",
+  "",
+  "",
+  "structure of disadvantage",
+  "Studien zeigen Benachteiligungsstrukturen auf dem Arbeitsmarkt."
+ ],
+ "adj:die Lohnungleichheit": [
+  "",
+  "",
+  "",
+  "",
+  "wage inequality",
+  "Die Lohnungleichheit zwischen Ost und West ist kleiner geworden."
+ ],
+ "adj:die Gehaltslücke": [
+  "",
+  "",
+  "",
+  "",
+  "pay gap",
+  "Die Gehaltslücke zwischen Männern und Frauen liegt bei etwa 16 Prozent."
+ ],
+ "adj:die stereotype Wahrnehmung": [
+  "",
+  "",
+  "",
+  "",
+  "stereotypical perception",
+  "Stereotype Wahrnehmung beeinflusst oft Personalentscheidungen."
+ ],
+ "adj:die Belastbarkeit": [
+  "",
+  "",
+  "",
+  "",
+  "resilience",
+  "In der Stellenanzeige wird Belastbarkeit erwartet."
+ ],
+ "adj:die Durchsetzungsfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "assertiveness",
+  "Als Projektleiterin braucht sie Durchsetzungsfähigkeit."
+ ],
+ "adj:das Einfühlungsvermögen": [
+  "",
+  "",
+  "",
+  "",
+  "empathy",
+  "Im Kundensupport ist Einfühlungsvermögen sehr wichtig."
+ ],
+ "adj:die Führungsstärke": [
+  "",
+  "",
+  "",
+  "",
+  "leadership strength",
+  "Er hat in der Krise echte Führungsstärke gezeigt."
+ ],
+ "adj:die Teamfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "teamwork ability",
+  "Teamfähigkeit steht in fast jeder Stellenanzeige."
+ ],
+ "adj:die Problemlösungskompetenz": [
+  "",
+  "",
+  "",
+  "",
+  "problem solving ability",
+  "In der IT ist Problemlösungskompetenz entscheidend."
+ ],
+ "adj:die Verantwortungsbereitschaft": [
+  "",
+  "",
+  "",
+  "",
+  "willingness to take responsibility",
+  "Für die Rolle als Teamleiter ist Verantwortungsbereitschaft wichtig."
+ ],
+ "adj:die Konfliktfähigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "ability to handle conflicts",
+  "Konfliktfähigkeit hilft bei schwierigen Kundengesprächen."
+ ],
+ "adj:die Fachkenntnisse": [
+  "",
+  "",
+  "",
+  "",
+  "specialist knowledge",
+  "Für die Stelle brauchen Sie Fachkenntnisse in Azure."
+ ],
+ "adj:der Fachkräftemangel": [
+  "",
+  "",
+  "",
+  "",
+  "shortage of skilled workers",
+  "Der Fachkräftemangel betrifft besonders die IT-Branche."
+ ],
+ "adj:die Arbeitsbelastung": [
+  "",
+  "",
+  "",
+  "",
+  "workload",
+  "Vor dem Release ist die Arbeitsbelastung sehr hoch."
+ ],
+ "adj:die Beförderung": [
+  "",
+  "",
+  "",
+  "",
+  "promotion",
+  "Nach zwei Jahren hat sie eine Beförderung bekommen."
+ ],
+ "adj:die flexible Arbeitszeitgestaltung": [
+  "",
+  "",
+  "",
+  "",
+  "flexible working hours",
+  "Eine flexible Arbeitszeitgestaltung erleichtert die Kinderbetreuung."
+ ],
+ "adj:die Elternzeit": [
+  "",
+  "",
+  "",
+  "",
+  "parental leave",
+  "Er nimmt nach der Geburt zwei Monate Elternzeit."
+ ],
+ "adj:die Karriereunterbrechung": [
+  "",
+  "",
+  "",
+  "",
+  "career interruption",
+  "Eine Karriereunterbrechung sollte man im Lebenslauf kurz erklären."
+ ],
+ "adj:die berufliche Wiedereingliederung": [
+  "",
+  "",
+  "",
+  "",
+  "reintegration into professional life",
+  "Nach langer Krankheit hilft ein Plan bei der beruflichen Wiedereingliederung."
+ ],
+ "adj:die Verfassung": [
+  "",
+  "",
+  "",
+  "",
+  "constitution",
+  "Das Grundgesetz ist die Verfassung der Bundesrepublik Deutschland."
+ ],
+ "adj:die Stunde Null": [
+  "",
+  "",
+  "",
+  "",
+  "zero hour, new beginning in DE 1945",
+  "Nach dem Krieg sprach man in Deutschland von der Stunde Null."
+ ],
+ "adj:die Siegermächte": [
+  "",
+  "",
+  "",
+  "",
+  "victorious powers",
+  "Nach 1945 teilten die Siegermächte Deutschland in vier Zonen."
+ ],
+ "adj:die Besatzungszone": [
+  "",
+  "",
+  "",
+  "",
+  "occupational zone",
+  "Hessen gehörte zur amerikanischen Besatzungszone."
+ ],
+ "adj:westlich": [
+  "",
+  "",
+  "",
+  "",
+  "western",
+  "Die drei westlichen Zonen bildeten 1949 die Bundesrepublik."
+ ],
+ "adj:das Bundesland": [
+  "",
+  "",
+  "",
+  "",
+  "federal state",
+  "Deutschland hat 16 Bundesländer."
+ ],
+ "adj:der Landtag": [
+  "",
+  "",
+  "",
+  "",
+  "state parliament",
+  "Der hessische Landtag sitzt in Wiesbaden."
+ ],
+ "adj:der Ministerpräsident": [
+  "",
+  "",
+  "",
+  "",
+  "minister president",
+  "Der Ministerpräsident leitet die Regierung eines Bundeslandes."
+ ],
+ "wählen": [
+  "wählte",
+  "hat gewählt",
+  "",
+  "die Wahl, -en",
+  "to elect, to choose"
+ ],
+ "auswählen": [
+  "wählte aus",
+  "hat ausgewählt",
+  "",
+  "",
+  "to select, to choose"
+ ],
+ "abwählen": [
+  "wählte ab",
+  "hat abgewählt",
+  "",
+  "",
+  "to vote out; to deselect"
+ ],
+ "adj:der Auftrag": [
+  "",
+  "",
+  "",
+  "",
+  "task, assignment",
+  "Wir haben vom Kunden einen neuen Auftrag bekommen."
+ ],
+ "entwerfen": [
+  "entwarf",
+  "hat entworfen",
+  "",
+  "der Entwurf, ¨-e",
+  "to draft, to design"
+ ],
+ "gelingen": [
+  "gelang",
+  "ist gelungen",
+  "",
+  "",
+  "to succeed"
+ ],
+ "adj:zerstört": [
+  "",
+  "",
+  "",
+  "",
+  "destroyed",
+  "Viele Städte waren 1945 fast vollständig zerstört."
+ ],
+ "adj:bestmöglich": [
+  "",
+  "",
+  "",
+  "",
+  "best possible",
+  "Wir wollen die Kunden bestmöglich unterstützen."
+ ],
+ "adj:unlösbar": [
+  "",
+  "",
+  "",
+  "",
+  "impossible to solve",
+  "Das Problem schien zuerst unlösbar."
+ ],
+ "adj:der Parlamentarische Rat": [
+  "",
+  "",
+  "",
+  "",
+  "Parliamentary Council",
+  "Der Parlamentarische Rat hat das Grundgesetz ausgearbeitet."
+ ],
+ "adj:insgesamt": [
+  "",
+  "",
+  "",
+  "",
+  "altogether, in total",
+  "Insgesamt haben 120 Mitarbeiter an der Umfrage teilgenommen."
+ ],
+ "adj:der Jurist / die Juristin": [
+  "",
+  "",
+  "",
+  "",
+  "lawyer, legal professional",
+  "Ein Jurist prüft den Vertrag mit dem Cloud-Anbieter."
+ ],
+ "adj:der Ökonom / die Ökonomin": [
+  "",
+  "",
+  "",
+  "",
+  "economist",
+  "Viele Ökonomen erwarten im nächsten Jahr mehr Wachstum."
+ ],
+ "adj:unter dem Nationalsozialismus": [
+  "",
+  "",
+  "",
+  "",
+  "under National Socialism",
+  "Unter dem Nationalsozialismus wurden viele Menschen verfolgt."
+ ],
+ "adj:das Berufsverbot": [
+  "",
+  "",
+  "",
+  "",
+  "professional ban",
+  "Viele Juristen bekamen damals ein Berufsverbot."
+ ],
+ "adj:inhaftiert": [
+  "",
+  "",
+  "",
+  "",
+  "imprisoned, detained",
+  "Er war mehrere Jahre inhaftiert."
+ ],
+ "adj:der Aufbau": [
+  "",
+  "",
+  "",
+  "",
+  "structure, construction",
+  "Nach dem Krieg begann der Aufbau einer Demokratie."
+ ],
+ "adj:die Diktatur": [
+  "",
+  "",
+  "",
+  "",
+  "dictatorship",
+  "Das Grundgesetz sollte eine neue Diktatur verhindern."
+ ],
+ "sich wiederholen": [
+  "wiederholte sich",
+  "hat sich wiederholt",
+  "Akk",
+  "",
+  "to happen, to recur again"
+ ],
+ "sich einsetzen für": [
+  "setzte sich ein",
+  "hat sich eingesetzt",
+  "Akk",
+  "",
+  "to campaign for, to advocate, to support for"
+ ],
+ "sich engagieren für": [
+  "engagierte sich",
+  "hat sich engagiert",
+  "Akk",
+  "",
+  "to be committed, to campaign for"
+ ],
+ "adj:die Formulierung": [
+  "",
+  "",
+  "",
+  "",
+  "wording, formulation",
+  "Die Formulierung im Vertrag ist missverständlich."
+ ],
+ "adj:in alle Lebensbereiche reichend": [
+  "",
+  "",
+  "",
+  "",
+  "extending into all areas of life",
+  "Die Digitalisierung ist ein in alle Lebensbereiche reichender Wandel."
+ ],
+ "adj:sich stark machen für": [
+  "",
+  "",
+  "",
+  "",
+  "to strongly advocate",
+  "Unsere Teamleiterin macht sich für Weiterbildungen stark."
+ ],
+ "adj:direkt nach": [
+  "",
+  "",
+  "",
+  "",
+  "immediately after",
+  "Direkt nach dem Meeting schicke ich Ihnen das Protokoll."
+ ],
+ "bezeichnen als": [
+  "bezeichnete",
+  "hat bezeichnet",
+  "",
+  "die Bezeichnung, -en",
+  "to describe, to call something"
+ ],
+ "vorlegen": [
+  "legte vor",
+  "hat vorgelegt",
+  "",
+  "",
+  "to present, to submit"
+ ],
+ "unterzeichnen": [
+  "unterzeichnete",
+  "hat unterzeichnet",
+  "",
+  "",
+  "to sign"
+ ],
+ "adj:die Verkündung": [
+  "",
+  "",
+  "",
+  "",
+  "proclamation, official announcement",
+  "Das Grundgesetz trat nach seiner Verkündung am 23. Mai 1949 in Kraft."
+ ],
+ "adj:gültig": [
+  "",
+  "",
+  "",
+  "",
+  "valid",
+  "Ihr Passwort ist noch 30 Tage gültig."
+ ],
+ "adj:bewusst": [
+  "",
+  "",
+  "",
+  "",
+  "deliberately, consciously",
+  "Wir haben uns bewusst gegen diese Lösung entschieden."
+ ],
+ "adj:vorläufig": [
+  "",
+  "",
+  "",
+  "",
+  "provisional, temporary",
+  "Das ist nur eine vorläufige Lösung."
+ ],
+ "adj:entsprechend": [
+  "",
+  "",
+  "",
+  "",
+  "corresponding, appropriate",
+  "Bitte passen Sie die Einstellungen entsprechend an."
+ ],
+ "adj:die Anpassung": [
+  "",
+  "",
+  "",
+  "",
+  "adjustment",
+  "Nach dem Test sind noch kleine Anpassungen nötig."
+ ],
+ "adj:die gesamtdeutsche Verfassung": [
+  "",
+  "",
+  "",
+  "",
+  "constitution of whole Germany",
+  "Das Grundgesetz sollte bis zu einer gesamtdeutschen Verfassung gelten."
+ ],
+ "adj:provisorisch": [
+  "",
+  "",
+  "",
+  "",
+  "provisional, temporary",
+  "Das Büro ist nur provisorisch eingerichtet."
+ ],
+ "adj:einen Auftrag übernehmen": [
+  "",
+  "",
+  "",
+  "",
+  "to take on a task",
+  "Unser Team übernimmt den Auftrag ab Januar."
+ ],
+ "adj:eine Verfassung entwerfen": [
+  "",
+  "",
+  "",
+  "",
+  "to draft a constitution",
+  "Der Parlamentarische Rat sollte eine Verfassung entwerfen."
+ ],
+ "adj:eine Aufgabe scheint unlösbar": [
+  "",
+  "",
+  "",
+  "",
+  "a task seems impossible to solve",
+  "Am Anfang schien die Aufgabe unlösbar."
+ ],
+ "adj:unter dem Nationalsozialismus leiden": [
+  "",
+  "",
+  "",
+  "",
+  "to suffer under National Socialism",
+  "Viele Familien haben unter dem Nationalsozialismus gelitten."
+ ],
+ "adj:eine zentrale Frage lautet": [
+  "",
+  "",
+  "",
+  "",
+  "one central question is",
+  "Eine zentrale Frage lautet: Wie schützen wir die Daten?"
+ ],
+ "adj:sich für etwas einsetzen": [
+  "",
+  "",
+  "",
+  "",
+  "to advocate, campaign for something",
+  "Ich setze mich für bessere Arbeitsbedingungen ein."
+ ],
+ "adj:in einen Entwurf aufgenommen werden": [
+  "",
+  "",
+  "",
+  "",
+  "to be incorporated into draft",
+  "Ihr Vorschlag wurde in den Entwurf aufgenommen."
+ ],
+ "adj:einem Entwurf zustimmen": [
+  "",
+  "",
+  "",
+  "",
+  "to approve a draft",
+  "Der Vorstand hat dem Entwurf zugestimmt."
+ ],
+ "adj:als historisch bezeichnen": [
+  "",
+  "",
+  "",
+  "",
+  "to describe something as historic",
+  "Viele bezeichnen den Tag als historisch."
+ ],
+ "adj:etwas bewusst wählen": [
+  "",
+  "",
+  "",
+  "",
+  "to deliberately choose something",
+  "Wir haben den Namen bewusst gewählt."
+ ],
+ "adj:aufgrund der Teilung": [
+  "",
+  "",
+  "",
+  "",
+  "due to division",
+  "Aufgrund der Teilung gab es zwei deutsche Staaten."
+ ],
+ "adj:seinen Charakter verlieren": [
+  "",
+  "",
+  "",
+  "",
+  "to lose its character",
+  "Durch die vielen Änderungen hat das Projekt seinen Charakter verloren."
+ ],
+ "adj:das Allheilmittel": [
+  "",
+  "",
+  "",
+  "",
+  "cure all, universal remedy",
+  "Künstliche Intelligenz ist kein Allheilmittel."
+ ],
+ "adj:der Wunsch": [
+  "",
+  "",
+  "",
+  "",
+  "desire, wish",
+  "Mein größter Wunsch ist ein Job im Bereich Cloud."
+ ],
+ "adj:gesund und aktiv halten": [
+  "",
+  "",
+  "",
+  "",
+  "to keep healthy and active",
+  "Regelmäßige Bewegung hält Körper und Geist gesund und aktiv."
+ ],
+ "scheitern": [
+  "scheiterte",
+  "ist gescheitert",
+  "",
+  "",
+  "to fail"
+ ],
+ "adj:das Mittel": [
+  "",
+  "",
+  "",
+  "",
+  "remedy",
+  "Bewegung ist ein gutes Mittel gegen Stress."
+ ],
+ "adj:zur Verfügung stehen": [
+  "",
+  "",
+  "",
+  "",
+  "to be available",
+  "Für Fragen stehe ich Ihnen gern zur Verfügung."
+ ],
+ "adj:die Erkrankung": [
+  "",
+  "",
+  "",
+  "",
+  "illness, disease",
+  "Rückenschmerzen sind die häufigste Erkrankung bei Büroangestellten."
+ ],
+ "adj:das Forschungsergebnis": [
+  "",
+  "",
+  "",
+  "",
+  "research result",
+  "Neue Forschungsergebnisse zeigen die Vorteile von Bewegung."
+ ],
+ "adj:die Heilkraft": [
+  "",
+  "",
+  "",
+  "",
+  "healing power",
+  "Der Bewegung wird eine große Heilkraft zugeschrieben."
+ ],
+ "erhalten": [
+  "erhielt",
+  "hat erhalten",
+  "",
+  "",
+  "to maintain, to preserve"
+ ],
+ "heranwachsen": [
+  "wuchs heran",
+  "ist herangewachsen",
+  "",
+  "",
+  "to grow, to develop"
+ ],
+ "adj:das Gewebe": [
+  "",
+  "",
+  "",
+  "",
+  "tissue",
+  "Beim Training wird das Gewebe besser durchblutet."
+ ],
+ "adj:die Ausschüttung": [
+  "",
+  "",
+  "",
+  "",
+  "release, secretion",
+  "Sport führt zur Ausschüttung von Glückshormonen."
+ ],
+ "adj:die Energiebereitstellung": [
+  "",
+  "",
+  "",
+  "",
+  "provision, supply of energy",
+  "Für die Energiebereitstellung braucht der Muskel Sauerstoff."
+ ],
+ "adj:die Herzfrequenz": [
+  "",
+  "",
+  "",
+  "",
+  "heart rate",
+  "Die Smartwatch misst die Herzfrequenz beim Laufen."
+ ],
+ "adj:der Stoffwechsel": [
+  "",
+  "",
+  "",
+  "",
+  "metabolism",
+  "Bewegung bringt den Stoffwechsel in Schwung."
+ ],
+ "adj:die Nahrungsaufnahme": [
+  "",
+  "",
+  "",
+  "",
+  "food intake",
+  "Nach dem Training ist die Nahrungsaufnahme besonders wichtig."
+ ],
+ "adj:die Fortpflanzung": [
+  "",
+  "",
+  "",
+  "",
+  "reproduction",
+  "Hormone steuern auch die Fortpflanzung."
+ ],
+ "adj:das Knochenwachstum": [
+  "",
+  "",
+  "",
+  "",
+  "bone growth",
+  "Sport fördert bei Kindern das Knochenwachstum."
+ ],
+ "adj:der Muskelaufbau": [
+  "",
+  "",
+  "",
+  "",
+  "muscle development",
+  "Für den Muskelaufbau braucht man Eiweiß."
+ ],
+ "adj:die Denkleistung": [
+  "",
+  "",
+  "",
+  "",
+  "mental, thinking performance",
+  "Ein kurzer Spaziergang verbessert die Denkleistung."
+ ],
+ "adj:die Gehirnleistung": [
+  "",
+  "",
+  "",
+  "",
+  "brain performance",
+  "Schlafmangel senkt die Gehirnleistung."
+ ],
+ "genügen": [
+  "genügte",
+  "hat genügt",
+  "",
+  "",
+  "to be sufficient"
+ ],
+ "adj:die Trainingseinheit": [
+  "",
+  "",
+  "",
+  "",
+  "training, exercise session",
+  "Ich schaffe drei Trainingseinheiten pro Woche."
+ ],
+ "adj:das Phänomen": [
+  "",
+  "",
+  "",
+  "",
+  "phenomenon",
+  "Dieses Phänomen kennt jeder, der schon einmal Sport machen wollte."
+ ],
+ "bevorzugen": [
+  "bevorzugte",
+  "hat bevorzugt",
+  "",
+  "",
+  "to prefer"
+ ],
+ "adj:das Erreichen": [
+  "",
+  "",
+  "",
+  "",
+  "achievement, reaching",
+  "Nach dem Erreichen des Ziels feierte das Team."
+ ],
+ "adj:zeitlich verzögert": [
+  "",
+  "",
+  "",
+  "",
+  "delayed in time",
+  "Die Wirkung von Sport tritt oft zeitlich verzögert ein."
+ ],
+ "adj:die Belohnung": [
+  "",
+  "",
+  "",
+  "",
+  "reward",
+  "Als Belohnung gab es für das Team einen Bonus."
+ ],
+ "adj:sich vor etwas drücken": [
+  "",
+  "",
+  "",
+  "",
+  "to avoid something, to get out of something",
+  "Er drückt sich immer vor der Dokumentation."
+ ],
+ "adj:der Entscheidungsprozess": [
+  "",
+  "",
+  "",
+  "",
+  "decision-making process",
+  "Der Entscheidungsprozess in großen Firmen dauert oft lange."
+ ],
+ "adj:miteinander konkurrieren": [
+  "",
+  "",
+  "",
+  "",
+  "to compete with each other",
+  "Im Gehirn konkurrieren Vernunft und Gefühl miteinander."
+ ],
+ "adj:das limbische System": [
+  "",
+  "",
+  "",
+  "",
+  "limbic system",
+  "Das limbische System steuert unsere Gefühle."
+ ],
+ "adj:in Gang setzen": [
+  "",
+  "",
+  "",
+  "",
+  "to activate, set in motion",
+  "Die E-Mail hat einen automatischen Prozess in Gang gesetzt."
+ ],
+ "adj:unbewusst": [
+  "",
+  "",
+  "",
+  "",
+  "unconscious",
+  "Viele Entscheidungen treffen wir unbewusst."
+ ],
+ "steuern": [
+  "steuerte",
+  "hat gesteuert",
+  "",
+  "die Steuerung, -en",
+  "to control"
+ ],
+ "ansteuern": [
+  "steuerte an",
+  "hat angesteuert",
+  "",
+  "",
+  "to head for; to control (a device)"
+ ],
+ "beisteuern": [
+  "steuerte bei",
+  "hat beigesteuert",
+  "",
+  "",
+  "to contribute"
+ ],
+ "versteuern": [
+  "versteuerte",
+  "hat versteuert",
+  "",
+  "",
+  "to pay tax on"
+ ],
+ "adj:der Vorfahr": [
+  "",
+  "",
+  "",
+  "",
+  "ancestor",
+  "Unsere Vorfahren mussten für ihr Essen viel laufen."
+ ],
+ "adj:die Nahrungsknappheit": [
+  "",
+  "",
+  "",
+  "",
+  "shortage of food",
+  "In Zeiten der Nahrungsknappheit war es klug, Energie zu sparen."
+ ],
+ "adj:um ... willen": [
+  "",
+  "",
+  "",
+  "",
+  "for the sake of",
+  "Um des lieben Friedens willen hat er nachgegeben."
+ ],
+ "adj:zuständig": [
+  "",
+  "",
+  "",
+  "",
+  "responsible",
+  "Wer ist für die Firewall zuständig?"
+ ],
+ "adj:evolutionsbiologisch": [
+  "",
+  "",
+  "",
+  "",
+  "from an evolutionary biological perspective",
+  "Evolutionsbiologisch ist Faulheit sinnvoll, weil sie Energie spart."
+ ],
+ "adj:ausgetrickst werden": [
+  "",
+  "",
+  "",
+  "",
+  "to be tricked, outsmarted",
+  "Mit einem einfachen Plan kann der innere Schweinehund ausgetrickst werden."
+ ],
+ "adj:die Trägheit": [
+  "",
+  "",
+  "",
+  "",
+  "inertia, sluggishness",
+  "Nach dem Mittagessen spüre ich oft eine gewisse Trägheit."
+ ],
+ "adj:dauerhaft": [
+  "",
+  "",
+  "",
+  "",
+  "permanent, lasting",
+  "Wir suchen eine dauerhafte Lösung, keine Notlösung."
+ ],
+ "adj:zunächst": [
+  "",
+  "",
+  "",
+  "",
+  "initially, at first",
+  "Zunächst müssen wir die Ursache finden."
+ ],
+ "adj:unbeliebt": [
+  "",
+  "",
+  "",
+  "",
+  "disliked, unpopular",
+  "Überstunden sind bei allen unbeliebt."
+ ],
+ "ausführen": [
+  "führte aus",
+  "hat ausgeführt",
+  "",
+  "",
+  "to carry out, perform"
+ ],
+ "adj:Überwindung kosten": [
+  "",
+  "",
+  "",
+  "",
+  "to require effort, self control to overcome",
+  "Es kostet mich Überwindung, im Winter morgens zu joggen."
+ ],
+ "adj:die Hirnaktivität": [
+  "",
+  "",
+  "",
+  "",
+  "brain activity",
+  "Beim Lernen steigt die Hirnaktivität."
+ ],
+ "adj:die Gedächtnisleistung": [
+  "",
+  "",
+  "",
+  "",
+  "memory performance",
+  "Regelmäßige Bewegung verbessert die Gedächtnisleistung."
+ ],
+ "erhöhen": [
+  "erhöhte",
+  "hat erhöht",
+  "",
+  "die Erhöhung, -en",
+  "to increase"
+ ],
+ "adj:empfehlenswert": [
+  "",
+  "",
+  "",
+  "",
+  "advisable, recommended",
+  "Eine Zwei-Faktor-Authentifizierung ist sehr empfehlenswert."
+ ],
+ "adj:von kurzer Dauer": [
+  "",
+  "",
+  "",
+  "",
+  "of short duration",
+  "Die Störung war zum Glück nur von kurzer Dauer."
+ ],
+ "adj:der innere Schweinehund": [
+  "",
+  "",
+  "",
+  "",
+  "inner resistance, tendency to be lazy",
+  "Heute habe ich meinen inneren Schweinehund besiegt und bin gelaufen."
+ ],
+ "überwinden": [
+  "überwand",
+  "hat überwunden",
+  "",
+  "",
+  "to overcome"
+ ],
+ "etablieren": [
+  "etablierte",
+  "hat etabliert",
+  "",
+  "",
+  "to establish"
+ ],
+ "adj:die Neurowissenschaft": [
+  "",
+  "",
+  "",
+  "",
+  "neuroscience",
+  "Die Neurowissenschaft untersucht, wie das Gehirn lernt."
  ]
 }
