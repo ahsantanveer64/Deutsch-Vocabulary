@@ -839,12 +839,13 @@ function render(){ if(cur==="A") k = "all";
   if(CH.includes(cur) && cur!=="A" && cur!=="RW" && !/^[RJ]\d+$/.test(cur)) lastCh = cur;
   $("#chrow").hidden = !(CH.includes(cur) && !G);
   syncNav(); syncB();
+  if(cur==="NV" && !q.trim()) k = "all";
   document.querySelectorAll("#seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k));
   document.querySelectorAll("#ord button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === ord));
   const NBC = CH.includes(cur) && !(cur!=="A" && cur!=="RW" && DATA.some(d => d.c===cur) && DATA.filter(d => d.c===cur).every(d => d.th)); // toggle "My Notebook / Sort by Topics" when every word of the category has a topic
   if(NBC) ord = "t";
   $("#ord").style.display = (G || cur==="S" || cur==="G" || NBC) ? "none" : "";
-  $("#seg").style.display = (G || cur==="G" || cur==="P") ? "none" : "";
+  $("#seg").style.display = (G || cur==="G" || cur==="P" || (cur==="NV" && !q.trim())) ? "none" : "";
   { const ob = document.querySelectorAll("#ord button"); ob[1].textContent = cur==="P" ? "Präposition" : "My Notebook"; ob[0].textContent = cur==="P" ? "My Notebook" : "Sort by Topics"; ob[1].style.order = cur==="P" ? "" : "-1"; }
   const hit = d => (k==="all" || cur==="P" || (k==="p" ? !!d.px : k==="r" ? !!d.rf : k==="s" ? STARS.has(starKey(d)) : kind(d)===k)) && (!s || (d.g+" "+d.en+" "+(d.n||"")+" "+(d.ex||"")+" "+(d.sy||"")+" "+(d.nv||"")+" "+(d.ds||"")+" "+(d.px||"")+" "+(d.al||"")+" "+(d.an||"")+" "+(d.ae||"")).toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s));
   const thead = `<thead><tr><th class="w">${cur==="A" && !s ? "Adjektiv" : (/^(R[234]|J1\d)$/.test(cur) && !s) ? "Redemittel" : "Vokabel · Präsens"}</th><th class="f1">${cur==="A" && !s ? "Partizip I / II" : "Präte&shy;ritum"}</th><th class="f2">Partizip II</th><th class="nn">${cur==="A" && !s ? "Gegenteil" : cur==="NV" && !s ? "Bedeutung" : "Nomen"}</th><th class="en">Eng&shy;lisch</th><th class="ex">Beispiel&shy;satz</th></tr></thead>`;

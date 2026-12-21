@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-21
+- C1 NVV tab: the word-type filter bar (Alle, Verben, Nomen, Andere, + Präp., sich, Markiert) is hidden there (Ahsan); search results still show it.
 - C1: the adjective groups (Gehobene Adjektive, Wichtige Adjektive, Adjektive: Lernen und Sprache, Adjektive: Arbeit und Einkommen, Bewerten und Essen) moved into the Adjektive tab (Ahsan); same word twice there is kept once, with meanings, notes, corrections and synonyms merged. The 14 rows that are not adjectives (eating verbs, anstreben, die Quote, die Schattenseite, 3 noun phrases) are now the Lesen group "Essen und weitere Wörter". Adjektive tab: 507 words.
 - C1: notebook pages 43 to 71 added (C1_1_Vocab_1.pdf), 521 rows in notebook order. Mein Themenheft: Leistungssport, Antibiotika-Alternativen, Berufswahl und Karriere. Lesen: Gleichberechtigung und Gender Pay Gap, Adjektive: Arbeit und Einkommen, Berufung und Berufswahl, Bewerten und Essen, Die Kartoffel, Das Grundgesetz, Sport als Allheilmittel, Der innere Schweinehund. 23 Wortfamilie rows (klagen, wählen, greifen, halten, steuern, werben, wecken, klären). 54 new adjectives also in the Adjektive tab. Genders, plurals and verb forms checked against Wiktionary, Duden and dict.cc; 31 notebook slips marked korrigiert (e.g. die Mannschaft, der Ernährungsplan, der Wirkmechanismus, westlich, beinhalten = to contain, knabbern / knacken: the k is spoken). Transcription in sources/C1/transcription/p43 to p69; sources/notebooks/C1_Heft_1.pdf now has all 71 pages.
 
