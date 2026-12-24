@@ -10636,5 +10636,149 @@
   "",
   "neuroscience",
   "Die Neurowissenschaft untersucht, wie das Gehirn lernt."
+ ],
+ "adj:interessant": [
+  "",
+  "",
+  "",
+  "",
+  "interesting",
+  "Der Vortrag über KI im Kundenservice war wirklich interessant."
+ ],
+ "adj:fesselnd": [
+  "",
+  "",
+  "",
+  "",
+  "gripping, captivating",
+  "Die Präsentation war so fesselnd, dass niemand auf sein Handy geschaut hat."
+ ],
+ "adj:mitreißend": [
+  "",
+  "",
+  "",
+  "",
+  "rousing, thrilling",
+  "Die Rede des Geschäftsführers beim Kick-off war mitreißend."
+ ],
+ "adj:packend": [
+  "",
+  "",
+  "",
+  "",
+  "gripping (film, story)",
+  "Die Doku über den Hackerangriff war von Anfang bis Ende packend."
+ ],
+ "adj:bewegend": [
+  "",
+  "",
+  "",
+  "",
+  "moving, touching",
+  "Die Abschiedsrede unserer Kollegin war sehr bewegend."
+ ],
+ "adj:aufwühlend": [
+  "",
+  "",
+  "",
+  "",
+  "stirring, disturbing",
+  "Der Bericht über die Arbeitsbedingungen in der Fabrik war aufwühlend."
+ ],
+ "adj:langweilig": [
+  "",
+  "",
+  "",
+  "",
+  "boring",
+  "Ohne Beispiele aus der Praxis wird jede Schulung schnell langweilig."
+ ],
+ "adj:schleppend": [
+  "",
+  "",
+  "",
+  "",
+  "sluggish, dragging",
+  "Das Meeting verlief schleppend, weil keiner eine Entscheidung treffen wollte."
+ ],
+ "adj:öde": [
+  "",
+  "",
+  "",
+  "",
+  "dull, tedious",
+  "Daten manuell in Excel zu kopieren ist eine öde Aufgabe."
+ ],
+ "adj:einförmig": [
+  "",
+  "",
+  "",
+  "",
+  "monotonous, dull",
+  "Die Arbeit am Fließband ist einförmig, deshalb wird sie oft automatisiert."
+ ],
+ "adj:nichtssagend": [
+  "",
+  "",
+  "",
+  "",
+  "bland, vacuous",
+  "Die Antwort des Pressesprechers war völlig nichtssagend."
+ ],
+ "adj:ermüdend": [
+  "",
+  "",
+  "",
+  "",
+  "tiring, tedious",
+  "Acht Stunden Videokonferenzen am Stück sind ermüdend."
+ ],
+ "adj:wie Pilze aus dem Boden schießen": [
+  "",
+  "",
+  "",
+  "",
+  "to spring up like mushrooms, to mushroom",
+  "In Berlin schießen KI-Start-ups gerade wie Pilze aus dem Boden."
+ ],
+ "adj:einer Sache auf den Grund gehen": [
+  "",
+  "",
+  "",
+  "",
+  "to get to the bottom of something",
+  "Wir müssen dem Fehler auf den Grund gehen, statt nur den Server neu zu starten."
+ ],
+ "adj:involviert sein": [
+  "",
+  "",
+  "",
+  "",
+  "to be involved",
+  "Ich war in die Planung der Cloud-Migration von Anfang an involviert."
+ ],
+ "adj:in eine Rolle schlüpfen": [
+  "",
+  "",
+  "",
+  "",
+  "to slip into a role, to play a role",
+  "Im Training schlüpfe ich in die Rolle eines verärgerten Kunden."
+ ],
+ "adj:über etwas reflektieren": [
+  "",
+  "",
+  "",
+  "",
+  "to reflect on something",
+  "Nach jedem Sprint reflektieren wir in der Retro über unsere Zusammenarbeit."
+ ],
+ "adj:etwas in Ordnung finden": [
+  "",
+  "",
+  "",
+  "",
+  "to find something acceptable, to be okay with something",
+  "Ich finde es in Ordnung, wenn wir das Meeting auf morgen verschieben."
  ]
 }

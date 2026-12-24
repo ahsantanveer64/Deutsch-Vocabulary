@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-12-24
+- C1: Kursbuch exercise "spannend": 12 adjectives in the Adjektive tab (interessant, fesselnd, mitreißend, packend, bewegend, aufwühlend, langweilig, schleppend, öde, einförmig, nichtssagend, ermüdend; theme Kunst, Musik & Medien, with Gegenteil and synonyms) and 6 expressions as Lesen group "Ausdrücke: spannend erzählen" (wie Pilze aus dem Boden schießen, einer Sache auf den Grund gehen, involviert sein, in eine Rolle schlüpfen, über etwas reflektieren, etwas in Ordnung finden). Meanings checked in dict.cc.
+
 ## 2026-12-21
 - C1 NVV tab: page selector "Seite Alle 1 to 11, Weitere" in place of the word-type bar (Ahsan, to learn page by page). Pages follow the Kontext C1 PDF (Seite 1 = Nr. 1 to 15 ... Seite 11 = Nr. 166 to 180); Weitere = Nr. 181 to 215 (Redemittel and Heft). Page ranges are NVP in data/C1/book.json; the chosen page is remembered.
 - C1 NVV tab: the word-type filter bar (Alle, Verben, Nomen, Andere, + Präp., sich, Markiert) is hidden there (Ahsan); search results still show it.

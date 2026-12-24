@@ -26,6 +26,7 @@
   "L12",
   "L13",
   "EW",
+  "KB",
   "A"
  ],
  "BERS": [
@@ -62,7 +63,8 @@
     "L11",
     "L12",
     "L13",
-    "EW"
+    "EW",
+    "KB"
    ]
   ]
  ],
@@ -91,7 +93,8 @@
   "L11": "LES",
   "L12": "LES",
   "L13": "LES",
-  "EW": "LES"
+  "EW": "LES",
+  "KB": "LES"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -119,7 +122,8 @@
   "L11": "Das Grundgesetz",
   "L12": "Sport als Allheilmittel",
   "L13": "Der innere Schweinehund",
-  "EW": "Essen und weitere Wörter"
+  "EW": "Essen und weitere Wörter",
+  "KB": "Ausdrücke: spannend erzählen"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -147,7 +151,8 @@
   "L11": "Grundgesetz",
   "L12": "Sport als Allheilmittel",
   "L13": "Innerer Schweinehund",
-  "EW": "Essen & weitere Wörter"
+  "EW": "Essen & weitere Wörter",
+  "KB": "Ausdrücke"
  },
  "SG": [
   {
