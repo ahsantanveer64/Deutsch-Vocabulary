@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- C1 NVV 4, 13, 25, 29: Verwechslungsgefahr note on Absicht / Ansicht / Aufsicht / Aussicht (Langenscheidt, LEO) (Ahsan).
 - C1 NVV 29: note adds "to give hope of something" and "not: to encourage (= ermutigen)" (Ahsan).
 - C1 NVV: every entry (215) now has a plain English explanation under the Bedeutung and a second own example sentence (Ahsan). NVV 194 mit etwas einhergehen: "px=mit + Dat" was in the synonym field, moved to the preposition field.
 - C1 NVV 29 etw in Aussicht stellen: Bedeutung from the Kontext PDF added (was missing), English note in plain words (PONS: to promise sb sth).
