@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- All books: hints, notes and korrigiert texts translated to English (375 different texts, 433 rows), e.g. Wortfamilie, Verwechslungsgefahr, "Heft: ... Richtig: ..." now "Notebook: ... Correct: ...". The labels Wortfamilie and Verwechslungsgefahr and all German words, forms and examples inside the notes stay German (Ahsan).
 - C1 NVV 19: Bedeutung note now in English (Ahsan: hints and tips in English).
 - C1 NVV 19: the difference to Beschwerde einreichen now sits in the Bedeutung column (new field meaning_note, shown under the Bedeutung in the NVV tab) and as a second example sentence; English shortened to "to report to the police" (Ahsan).
 - C1 NVV 19 Anzeige erstatten: English now "to report someone to the police, to press charges"; note on the difference to Beschwerde einlegen / einreichen (Duden).
