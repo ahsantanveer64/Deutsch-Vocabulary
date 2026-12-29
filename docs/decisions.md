@@ -4,6 +4,7 @@ Settled choices, so they are not undone later. Newest at the top of each section
 
 ## Site and workflow
 
+- 2026-12-29: Hints, tips and explanation notes are written in English so they are not missed; German stays for the words, examples and the Bedeutung (German synonym) itself (Ahsan).
 - 2026-12-21: In C1 all adjective lists from the notebook live in the Adjektive tab, not as groups in Mein Themenheft or Lesen. Non-adjectives from those pages go to the Lesen group "Essen und weitere Wörter" (Ahsan).
 - 2026-12-13: C1 tabs in this order: Wortschatz, NVV, Synonyme, Adjektive. The Adjektive tab holds the B2 adjectives and the C1 adjectives (copies of the notebook rows, notebook rows stay where they are) (Ahsan).
 - 2026-12-13: The Synonyme groups live in C1 (own tab), not in B2, so B2 stays smaller (Ahsan).
