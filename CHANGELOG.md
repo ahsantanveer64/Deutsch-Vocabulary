@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- C1 NVV 19: the difference to Beschwerde einreichen now sits in the Bedeutung column (new field meaning_note, shown under the Bedeutung in the NVV tab) and as a second example sentence; English shortened to "to report to the police" (Ahsan).
 - C1 NVV 19 Anzeige erstatten: English now "to report someone to the police, to press charges"; note on the difference to Beschwerde einlegen / einreichen (Duden).
 - All books: rows are tinted more clearly on hover, and a tap or click on a row marks it (darker tint, lines above and below, thick left bar) so you can find your place again; tap again to unmark. The marked row is remembered per book (wb-sel-B1/B2/C1). Works on phone too.
 
