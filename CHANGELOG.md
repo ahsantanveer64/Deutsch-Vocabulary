@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- 2026-12-29: C1: Kursbuch Modul 1 "Mein Beruf und ich" (1a, 1b). New Lesen group with 12 nouns (synonym pairs two-way, the 2 non-fitting words noted), 11 adjectives in the Adjektive tab (sorgfältig, präzise, unauffällig, unbemerkt, angestrengt, uninteressant, berufs-, krankheits-, alters-, ernährungs-, urlaubsbedingt) with an English note on -bedingt; komplex now lists vielschichtig.
 - C1 NVV 4, 13, 25, 29: Verwechslungsgefahr note on Absicht / Ansicht / Aufsicht / Aussicht (Langenscheidt, LEO) (Ahsan).
 - C1 NVV 29: note adds "to give hope of something" and "not: to encourage (= ermutigen)" (Ahsan).
 - C1 NVV: every entry (215) now has a plain English explanation under the Bedeutung and a second own example sentence (Ahsan). NVV 194 mit etwas einhergehen: "px=mit + Dat" was in the synonym field, moved to the preposition field.

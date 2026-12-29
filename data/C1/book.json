@@ -27,6 +27,7 @@
   "L13",
   "EW",
   "KB",
+  "MB",
   "A"
  ],
  "BERS": [
@@ -64,7 +65,8 @@
     "L12",
     "L13",
     "EW",
-    "KB"
+    "KB",
+    "MB"
    ]
   ]
  ],
@@ -94,7 +96,8 @@
   "L12": "LES",
   "L13": "LES",
   "EW": "LES",
-  "KB": "LES"
+  "KB": "LES",
+  "MB": "LES"
  },
  "TNAME": {
   "SO": "Schönheitsoperationen",
@@ -123,7 +126,8 @@
   "L12": "Sport als Allheilmittel",
   "L13": "Der innere Schweinehund",
   "EW": "Essen und weitere Wörter",
-  "KB": "Ausdrücke: spannend erzählen"
+  "KB": "Ausdrücke: spannend erzählen",
+  "MB": "Mein Beruf und ich: Wortschatz"
  },
  "TSHORT": {
   "SO": "Schönheitsoperationen",
@@ -152,7 +156,8 @@
   "L12": "Sport als Allheilmittel",
   "L13": "Innerer Schweinehund",
   "EW": "Essen & weitere Wörter",
-  "KB": "Ausdrücke"
+  "KB": "Ausdrücke",
+  "MB": "Mein Beruf und ich"
  },
  "SG": [
   {

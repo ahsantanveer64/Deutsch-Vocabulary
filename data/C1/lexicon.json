@@ -10780,5 +10780,181 @@
   "",
   "to find something acceptable, to be okay with something",
   "Ich finde es in Ordnung, wenn wir das Meeting auf morgen verschieben."
+ ],
+ "adj:die Charaktereigenschaft": [
+  "",
+  "",
+  "",
+  "",
+  "character trait",
+  "Geduld ist eine Charaktereigenschaft, die im Kundenservice hilft."
+ ],
+ "adj:das Persönlichkeitsmerkmal": [
+  "",
+  "",
+  "",
+  "",
+  "personality trait",
+  "Im Assessment Center werden auch Persönlichkeitsmerkmale getestet."
+ ],
+ "adj:die Formung": [
+  "",
+  "",
+  "",
+  "",
+  "shaping",
+  "Die ersten Berufsjahre tragen viel zur Formung der eigenen Arbeitsweise bei."
+ ],
+ "adj:die Prägung": [
+  "",
+  "",
+  "",
+  "",
+  "shape, form; influence, character",
+  "Seine Prägung durch das Studium in Japan merkt man an seiner genauen Arbeitsweise."
+ ],
+ "adj:das Handlungsschema": [
+  "",
+  "",
+  "",
+  "",
+  "action scheme, pattern of action",
+  "Für Sicherheitsvorfälle gibt es bei uns ein festes Handlungsschema."
+ ],
+ "adj:das Verhaltensmuster": [
+  "",
+  "",
+  "",
+  "",
+  "behaviour pattern",
+  "Die Software erkennt ungewöhnliche Verhaltensmuster im Netzwerk."
+ ],
+ "adj:die Reserve": [
+  "",
+  "",
+  "",
+  "",
+  "reserve",
+  "Für Notfälle haben wir immer zwei Laptops in Reserve."
+ ],
+ "adj:der Vorrat": [
+  "",
+  "",
+  "",
+  "",
+  "stock, supply",
+  "Unser Vorrat an Druckerpatronen ist fast leer."
+ ],
+ "adj:das Temperament": [
+  "",
+  "",
+  "",
+  "",
+  "temperament, temper",
+  "Unser Teamleiter hat viel Temperament, aber er bleibt immer fair."
+ ],
+ "adj:die Zuverlässigkeit": [
+  "",
+  "",
+  "",
+  "",
+  "reliability",
+  "Bei der Wahl eines Cloud-Anbieters zählt vor allem die Zuverlässigkeit."
+ ],
+ "adj:die Verlässlichkeit": [
+  "",
+  "",
+  "",
+  "",
+  "reliability, dependability",
+  "Kunden schätzen die Verlässlichkeit unseres Supports."
+ ],
+ "adj:sorgfältig": [
+  "",
+  "",
+  "",
+  "",
+  "careful, thorough",
+  "Bitte prüfen Sie den Vertrag sorgfältig, bevor Sie ihn unterschreiben."
+ ],
+ "adj:präzise": [
+  "",
+  "",
+  "",
+  "",
+  "precise, exact",
+  "Die Fehlerbeschreibung im Ticket war sehr präzise."
+ ],
+ "adj:unauffällig": [
+  "",
+  "",
+  "",
+  "",
+  "inconspicuous, unobtrusive",
+  "Das neue Sicherheitsupdate läuft unauffällig im Hintergrund."
+ ],
+ "adj:unbemerkt": [
+  "",
+  "",
+  "",
+  "",
+  "unnoticed",
+  "Der Angriff blieb wochenlang unbemerkt."
+ ],
+ "adj:angestrengt": [
+  "",
+  "",
+  "",
+  "",
+  "strained, intense",
+  "Nach acht Stunden vor dem Bildschirm waren meine Augen angestrengt."
+ ],
+ "adj:uninteressant": [
+  "",
+  "",
+  "",
+  "",
+  "uninteresting",
+  "Für Bewerber ist eine Stelle ohne Weiterbildung oft uninteressant."
+ ],
+ "adj:berufsbedingt": [
+  "",
+  "",
+  "",
+  "",
+  "work-related, occupational",
+  "Rückenschmerzen sind bei Büroarbeit oft berufsbedingt."
+ ],
+ "adj:krankheitsbedingt": [
+  "",
+  "",
+  "",
+  "",
+  "due to illness, disease-related",
+  "Wegen eines krankheitsbedingten Ausfalls übernehme ich diese Woche seine Tickets."
+ ],
+ "adj:altersbedingt": [
+  "",
+  "",
+  "",
+  "",
+  "age-related",
+  "Die Server werden altersbedingt im nächsten Jahr ausgetauscht."
+ ],
+ "adj:ernährungsbedingt": [
+  "",
+  "",
+  "",
+  "",
+  "diet-related, nutritional",
+  "Viele ernährungsbedingte Krankheiten kann man vorbeugen."
+ ],
+ "adj:urlaubsbedingt": [
+  "",
+  "",
+  "",
+  "",
+  "due to holiday",
+  "Wegen urlaubsbedingter Abwesenheit antworte ich erst nach dem 6. Januar."
  ]
 }
