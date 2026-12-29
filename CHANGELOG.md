@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- C1 NVV: every entry (215) now has a plain English explanation under the Bedeutung and a second own example sentence (Ahsan). NVV 194 mit etwas einhergehen: "px=mit + Dat" was in the synonym field, moved to the preposition field.
 - C1 NVV 29 etw in Aussicht stellen: Bedeutung from the Kontext PDF added (was missing), English note in plain words (PONS: to promise sb sth).
 - C1 NVV 23 / 24 (einen Auftrag geben / erteilen, etw in Auftrag geben): English notes on the difference (person vs thing), checked in Wiktionary.
 - C1 NVV 21 sich etw zur Aufgabe machen: Bedeutung now as in the Kontext PDF ("aktiv sein für etw. / sich für etw. einsetzen") with an English note on this sense of sich einsetzen (Duden: sich zum Ziel setzen). NVV 19: English back to the teacher's "to report someone, to file a complaint", plus "(with the police)".
