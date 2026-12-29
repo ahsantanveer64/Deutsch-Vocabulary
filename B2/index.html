@@ -112,7 +112,10 @@ thead th:first-child{border-top-left-radius:16px}
 thead th:last-child{border-top-right-radius:16px}
 td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
 tbody tr:last-child td{border-bottom:0}
-tbody tr.row:hover td{background:var(--hover)}
+tbody tr.row:hover td{background:color-mix(in srgb,var(--ink) 6%,#fff)!important}
+tbody tr.row{cursor:pointer}
+tbody tr.row.sel td{background:color-mix(in srgb,var(--ink) 13%,#fff)!important;border-top:1px solid var(--ink-2);border-bottom:1px solid var(--ink-2)}
+tbody tr.row.sel td:first-child{box-shadow:inset 6px 0 0 var(--ink)}
 tr.row td:first-child{box-shadow:inset 3px 0 0 var(--g,transparent)}
 tr.g-der{--g:var(--der)} tr.g-die{--g:var(--die)} tr.g-das{--g:var(--das)} tr.g-v{--g:var(--verb)}
 tr.grp td{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 12%,#fff),#fff 70%);padding:11px 16px;border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
@@ -357,6 +360,9 @@ tr.flash td{animation:flash 2.2s ease-out}
   tr.grp td{border-radius:10px;border:0;margin:18px 0 10px}
   td{border:0;padding:6px 16px}
   tbody tr.row:hover td{background:none}
+  tbody tr.row:hover{background:color-mix(in srgb,var(--ink) 6%,#fff)}
+  tbody tr.row.sel{background:color-mix(in srgb,var(--ink) 13%,#fff);border-color:var(--ink-2);border-left:6px solid var(--ink);box-shadow:0 0 0 2px var(--ink-soft)}
+  tbody tr.row.sel td,tbody tr.row:hover td{background:none!important;border:0}
   td[data-l]::before{content:attr(data-l);display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1px}
   td.empty-cell{display:none}
 }
@@ -835,6 +841,10 @@ let adjT = "all"; try { adjT = localStorage.getItem("wb-b2adj") || "all"; } catc
 function aWrap(inner){ const A = BASE.filter(d=>d.c==="A"); const ts = TORDER.filter(t => A.some(d=>d.t===t)).sort((a,b) => THEMES[a][0].localeCompare(THEMES[b][0],"de")); if(adjT!=="all" && !ts.includes(adjT)) adjT = "all"; const it = (t,lab,n,col) => `<button class="gitem" data-at="${t}" aria-current="${t===adjT}"><span class="gn"><i class="adot" style="--c:${col}"></i></span><span class="kt">${lab}</span><span class="kc">${n}</span></button>`; const nav = `<button class="gitem gall" data-at="all" aria-current="${adjT==="all"}"><span class="kt">Alle Adjektive</span><span class="kc">${A.length}</span></button><div class="gcat">Themen</div>` + ts.map(t => it(t,THEMES[t][0],A.filter(d=>d.t===t).length,THEMES[t][1])).join(""); const sel = `<select id="asel" class="ksel" aria-label="Thema wählen"><option value="all"${adjT==="all"?" selected":""}>Alle Adjektive (${A.length})</option>${ts.map(t => `<option value="${t}"${t===adjT?" selected":""}>${THEMES[t][0]} (${A.filter(d=>d.t===t).length})</option>`).join("")}</select>`; return `<div class="gwrap kwrap"><aside class="gnav knav">${nav}</aside><div class="ksz" title="Ziehen: Breite ändern · Doppelklick: zurücksetzen" aria-hidden="true"></div><div class="gmain">${sel}${inner}</div></div>`; }
 function kWrap(inner){ if(cur==="RW" || cur==="NV") return inner; if(cur==="A") return aWrap(inner); const [nav, sel] = kNav(); return `<div class="gwrap kwrap"><aside class="gnav knav">${nav}</aside><div class="ksz" title="Ziehen: Breite ändern · Doppelklick: zurücksetzen" aria-hidden="true"></div><div class="gmain">${sel}${inner}</div></div>`; }
 function syncB(){ $("#sheet").classList.toggle("rmn", cur==="R1" && !q.trim()); $("#sheet").classList.toggle("rmp", /^(R[234]|J1\d)$/.test(cur) && !q.trim()); $("#sheet").classList.toggle("adjv", cur==="A" && !q.trim()); document.body.classList.toggle("adjv-on", cur==="A" && !q.trim()); const b = CAT2B[cur]; const on = !!b && !$("#chrow").hidden; $("#brow").hidden = !on; document.querySelectorAll("#btabs .btab").forEach(x => x.setAttribute("aria-selected", x.dataset.b === b)); document.querySelectorAll("#tabs .tab").forEach(x => x.hidden = x.dataset.b !== b); }
+let selRow = null; try { selRow = localStorage.getItem("wb-sel-"+LVL); } catch(e) {}
+function markSel(){ document.querySelectorAll("tr.row.sel").forEach(t => t.classList.remove("sel")); if(selRow){ const t = document.getElementById(selRow); if(t) t.classList.add("sel"); } }
+document.addEventListener("click", e => { const tr = e.target.closest("#sheet tr.row"); if(!tr || !tr.id) return; if(e.target.closest("a,button,input,select,summary,label,.star,[data-say],[role=button]")) return; if(window.getSelection && String(window.getSelection()).length) return; selRow = selRow === tr.id ? null : tr.id; try { selRow ? localStorage.setItem("wb-sel-"+LVL, selRow) : localStorage.removeItem("wb-sel-"+LVL); } catch(err) {} markSel(); });
+new MutationObserver(markSel).observe(document.getElementById("sheet"), {childList:true});
 function render(){ if(cur==="A") k = "all";
   const s = q.trim().toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]);
   const G = !!s;

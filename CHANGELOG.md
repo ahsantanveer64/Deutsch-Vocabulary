@@ -2,6 +2,9 @@
 
 One line per change, newest first. Add a line here with every push.
 
+## 2026-12-29
+- All books: rows are tinted more clearly on hover, and a tap or click on a row marks it (darker tint, lines above and below, thick left bar) so you can find your place again; tap again to unmark. The marked row is remembered per book (wb-sel-B1/B2/C1). Works on phone too.
+
 ## 2026-12-24
 - C1: Kursbuch exercise "spannend": 12 adjectives in the Adjektive tab (interessant, fesselnd, mitreißend, packend, bewegend, aufwühlend, langweilig, schleppend, öde, einförmig, nichtssagend, ermüdend; theme Kunst, Musik & Medien, with Gegenteil and synonyms) and 6 expressions as Lesen group "Ausdrücke: spannend erzählen" (wie Pilze aus dem Boden schießen, einer Sache auf den Grund gehen, involviert sein, in eine Rolle schlüpfen, über etwas reflektieren, etwas in Ordnung finden). Meanings checked in dict.cc.
 
