@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- C1 NVV 21 sich etw zur Aufgabe machen: Bedeutung now as in the Kontext PDF ("aktiv sein für etw. / sich für etw. einsetzen") with an English note on this sense of sich einsetzen (Duden: sich zum Ziel setzen). NVV 19: English back to the teacher's "to report someone, to file a complaint", plus "(with the police)".
 - All books: hints, notes and korrigiert texts translated to English (375 different texts, 433 rows), e.g. Wortfamilie, Verwechslungsgefahr, "Heft: ... Richtig: ..." now "Notebook: ... Correct: ...". The labels Wortfamilie and Verwechslungsgefahr and all German words, forms and examples inside the notes stay German (Ahsan).
 - C1 NVV 19: Bedeutung note now in English (Ahsan: hints and tips in English).
 - C1 NVV 19: the difference to Beschwerde einreichen now sits in the Bedeutung column (new field meaning_note, shown under the Bedeutung in the NVV tab) and as a second example sentence; English shortened to "to report to the police" (Ahsan).
