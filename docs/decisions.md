@@ -71,3 +71,4 @@ Settled choices, so they are not undone later. Newest at the top of each section
 - Nomen-Verb-Verbindungen belong to C1 (Ahsan, 2026-11-26): the 190 entries from the B2 Redemittel PDF were moved into the C1 tab "Nomen-Verb-Verbindungen".
 - Nomen-Verb-Verbindungen are not vocabulary (Ahsan, 2026-11-29): in C1 they have their own top section next to Wortschatz, in the order of the Kontext C1 list, then the Redemittel-only entries, then the C1 notebook entries.
 - Grammar explanations are written in English (Ahsan, 2026-12-13): rules, notes, captions, reasons. Example sentences, grammar terms and connectors stay German.
+- B2 Beruf has three CV categories (J14 Integration & Schnittstellen, J15 Elektronik & Machine Learning, J16 Projekte erklären with copies from all books) and J17 Redemittel: Meine Projekte. Redemittel categories in Beruf are J10 to J13 and J17 (site/B2.html checks J1[0-37]); a new Redemittel category needs to be added to that check.

@@ -50,7 +50,11 @@
   "J11",
   "J12",
   "J13",
-  "RW"
+  "RW",
+  "J14",
+  "J15",
+  "J16",
+  "J17"
  ],
  "BERS": [
   [
@@ -120,10 +124,14 @@
     "J7",
     "J8",
     "J9",
+    "J14",
+    "J15",
+    "J16",
     "J10",
     "J11",
     "J12",
-    "J13"
+    "J13",
+    "J17"
    ]
   ]
  ],
@@ -177,7 +185,11 @@
   "J11": "BRG",
   "J12": "BRG",
   "J13": "BRG",
-  "RW": "RWT"
+  "RW": "RWT",
+  "J14": "BRG",
+  "J15": "BRG",
+  "J16": "BRG",
+  "J17": "BRG"
  },
  "TNAME": {
   "GE": "Diät und Ernährung",
@@ -229,7 +241,11 @@
   "J11": "Redemittel: Meetings",
   "J12": "Redemittel: E-Mail, Telefon & Präsentation",
   "J13": "Redemittel: Daten & Berichte präsentieren",
-  "RW": "Redewendungen"
+  "RW": "Redewendungen",
+  "J14": "IT-Projekte: Integration & Schnittstellen",
+  "J15": "IT-Projekte: Elektronik & Machine Learning",
+  "J16": "Aus allen Büchern: Projekte erklären",
+  "J17": "Redemittel: Meine Projekte im Lebenslauf"
  },
  "TSHORT": {
   "GE": "Diät und Ernährung",
@@ -281,7 +297,11 @@
   "J11": "Redemittel: Meetings",
   "J12": "Redemittel: E-Mail, Telefon & Präsentation",
   "J13": "Redemittel: Daten & Berichte präsentieren",
-  "RW": "Redewendungen"
+  "RW": "Redewendungen",
+  "J14": "Integration & Schnittstellen",
+  "J15": "Elektronik & Machine Learning",
+  "J16": "Projekte erklären (B1 bis C1)",
+  "J17": "Redemittel: Meine Projekte"
  },
  "SG": [],
  "THEMES": {
@@ -660,6 +680,66 @@
   "jb50": [
    "Im Vorstellungsgespräch",
    "#6a55d8"
+  ],
+  "jb51": [
+   "EDI, SAP & Migration",
+   "#1f6fd1"
+  ],
+  "jb52": [
+   "APIs, Skripte & Automatisierung",
+   "#3b8fa8"
+  ],
+  "jb54": [
+   "Elektronik & Fertigung",
+   "#56657f"
+  ],
+  "jb55": [
+   "Sensoren, Messen & Signale",
+   "#0f8c8c"
+  ],
+  "jb56": [
+   "Machine Learning",
+   "#6a55d8"
+  ],
+  "jb57": [
+   "Ziele & Nutzen",
+   "#2c9a5a"
+  ],
+  "jb58": [
+   "Umsetzung & Methoden",
+   "#1f6fd1"
+  ],
+  "jb59": [
+   "Probleme & Risiken",
+   "#d23f4f"
+  ],
+  "jb60": [
+   "Eigenschaften & Kompetenzen",
+   "#e0663a"
+  ],
+  "jb61": [
+   "Laufbahn & Lernen",
+   "#4a5bd6"
+  ],
+  "jb62": [
+   "Merck: Power BI & APIs",
+   "#1f6fd1"
+  ],
+  "jb63": [
+   "Heraeus: SEEBURGER & SAP",
+   "#3b8fa8"
+  ],
+  "jb64": [
+   "AMROY: Leiterplatten",
+   "#56657f"
+  ],
+  "jb65": [
+   "Studium & eigene Projekte",
+   "#6a55d8"
+  ],
+  "jb66": [
+   "Meine Arbeitsweise",
+   "#2c9a5a"
   ]
  },
  "NVP": []
