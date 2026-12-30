@@ -53,8 +53,7 @@
   "RW",
   "J14",
   "J15",
-  "J16",
-  "J17"
+  "J16"
  ],
  "BERS": [
   [
@@ -130,8 +129,7 @@
     "J10",
     "J11",
     "J12",
-    "J13",
-    "J17"
+    "J13"
    ]
   ]
  ],
@@ -188,8 +186,7 @@
   "RW": "RWT",
   "J14": "BRG",
   "J15": "BRG",
-  "J16": "BRG",
-  "J17": "BRG"
+  "J16": "BRG"
  },
  "TNAME": {
   "GE": "Diät und Ernährung",
@@ -244,8 +241,7 @@
   "RW": "Redewendungen",
   "J14": "IT-Projekte: Integration & Schnittstellen",
   "J15": "IT-Projekte: Elektronik & Machine Learning",
-  "J16": "Aus allen Büchern: Projekte erklären",
-  "J17": "Redemittel: Meine Projekte im Lebenslauf"
+  "J16": "Aus allen drei Büchern: Wortschatz für IT-Projekte"
  },
  "TSHORT": {
   "GE": "Diät und Ernährung",
@@ -300,8 +296,7 @@
   "RW": "Redewendungen",
   "J14": "Integration & Schnittstellen",
   "J15": "Elektronik & Machine Learning",
-  "J16": "Projekte erklären (B1 bis C1)",
-  "J17": "Redemittel: Meine Projekte"
+  "J16": "Aus B1, B2 & C1: Projekte erklären"
  },
  "SG": [],
  "THEMES": {
@@ -721,25 +716,17 @@
    "Laufbahn & Lernen",
    "#4a5bd6"
   ],
-  "jb62": [
-   "Merck: Power BI & APIs",
-   "#1f6fd1"
-  ],
-  "jb63": [
-   "Heraeus: SEEBURGER & SAP",
-   "#3b8fa8"
-  ],
-  "jb64": [
-   "AMROY: Leiterplatten",
+  "jb67": [
+   "Dokumente, Daten & Systeme",
    "#56657f"
   ],
-  "jb65": [
-   "Studium & eigene Projekte",
-   "#6a55d8"
+  "jb68": [
+   "Bestellung, Lieferung & Logistik",
+   "#c48a00"
   ],
-  "jb66": [
-   "Meine Arbeitsweise",
-   "#2c9a5a"
+  "jb69": [
+   "Prüfen, Ändern & Verbessern",
+   "#0f8c8c"
   ]
  },
  "NVP": []

@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- 2026-12-30: B2 Beruf: removed the CV sentences (Redemittel: Meine Projekte, no job titles or company lines). "Aus B1, B2 & C1: Projekte erklären" now holds 267 words already learned in the three books that fit the CV (documents and data, delivery and logistics, checking and changing, methods, problems, skills, learning), grouped by topic; synonyms linked both ways.
 - 2026-12-30: B2 Beruf, built from Ahsan's CV: 4 new categories. Integration & Schnittstellen (EDI, SAP, migration, APIs, 53 words), Elektronik & Machine Learning (PCB, sensors, ML, 45), Projekte erklären (101 work words copied from B1, B2 and C1), Redemittel: Meine Projekte (31 sentences about Merck, Heraeus, AMROY and his projects). All meanings checked in dict.cc, genders and plurals in Wiktionary; synonyms linked both ways.
 - 2026-12-29: C1: Kursbuch Modul 1 "Mein Beruf und ich" (1a, 1b). New Lesen group with 12 nouns (synonym pairs two-way, the 2 non-fitting words noted), 11 adjectives in the Adjektive tab (sorgfältig, präzise, unauffällig, unbemerkt, angestrengt, uninteressant, berufs-, krankheits-, alters-, ernährungs-, urlaubsbedingt) with an English note on -bedingt; komplex now lists vielschichtig.
 - C1 NVV 4, 13, 25, 29: Verwechslungsgefahr note on Absicht / Ansicht / Aufsicht / Aussicht (Langenscheidt, LEO) (Ahsan).
