@@ -3,6 +3,7 @@
 One line per change, newest first. Add a line here with every push.
 
 ## 2026-12-29
+- 2026-12-31: C1 NVV audio: the word button now reads Infinitiv and Perfekt in German, then the Urdu meaning (when the Urdu column is on). Own speaker button in the Urdu cell. Uses an Urdu voice of the device (ur-PK); without one it says so.
 - 2026-12-31: C1 NVV: Urdu column (اردو) next to Englisch for all 215 entries, meaning in context (from the checked English and Bedeutung, not word by word). Nastaliq font (Noto Nastaliq Urdu, OFL) saved in fonts/, right to left; on phones it shows under Englisch. Button اردو shows or hides it (remembered); Urdu is also searchable. Waiting for Ahsan's review.
 - 2026-12-30: B2 Beruf: removed the CV sentences (Redemittel: Meine Projekte, no job titles or company lines). "Aus B1, B2 & C1: Projekte erklären" now holds 267 words already learned in the three books that fit the CV (documents and data, delivery and logistics, checking and changing, methods, problems, skills, learning), grouped by topic; synonyms linked both ways.
 - 2026-12-30: B2 Beruf, built from Ahsan's CV: 4 new categories. Integration & Schnittstellen (EDI, SAP, migration, APIs, 53 words), Elektronik & Machine Learning (PCB, sensors, ML, 45), Projekte erklären (101 work words copied from B1, B2 and C1), Redemittel: Meine Projekte (31 sentences about Merck, Heraeus, AMROY and his projects). All meanings checked in dict.cc, genders and plurals in Wiktionary; synonyms linked both ways.
