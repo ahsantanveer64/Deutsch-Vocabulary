@@ -50,6 +50,8 @@ This repo holds everything needed to rebuild the site or reuse the content elsew
 | case, case_note | Case badge (A, D, W, DA) and its tooltip | |
 | note | Grey note under the meaning | |
 | correction | Red "korrigiert" note when the notebook had a mistake | |
+| meaning_note | Explanation under Bedeutung (C1 NVV tab) | |
+| urdu | Urdu meaning in context (C1 NVV for now), shown in its own column with the اردو button | |
 | question_pronoun, prep_no | Präpositionen tab: wo(r)- question and order number | |
 | antonym, antonym_english | Adjektive tab: opposite | |
 | participle, participle_type, participle_english | Adjektive tab: Partizip I / II | |

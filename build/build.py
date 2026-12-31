@@ -23,7 +23,7 @@ COLUMNS = [
     ("noun", "n"), ("plural", "pl"), ("example", "ex"), ("example_2", "ex2"),
     ("synonyms", "sy"), ("verb_link", "nv"), ("nvv_link", "nvl"), ("adj_link", "adl"),
     ("preposition", "px"), ("reflexive", "rf"), ("case", "cs"), ("case_note", "cn"),
-    ("note", "ds"), ("meaning_note", "bd"), ("correction", "fx"), ("question_pronoun", "q"), ("prep_no", "no"),
+    ("note", "ds"), ("meaning_note", "bd"), ("urdu", "ur"), ("correction", "fx"), ("question_pronoun", "q"), ("prep_no", "no"),
     ("antonym", "an"), ("antonym_english", "ae"),
     ("participle", "pz"), ("participle_type", "pzt"), ("participle_english", "pze"),
     ("everyday_word", "al"), ("who", "who"),

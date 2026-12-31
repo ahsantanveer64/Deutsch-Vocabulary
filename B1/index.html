@@ -377,6 +377,9 @@ table.measure{position:absolute!important;left:-99999px;top:0;visibility:hidden;
 table.measure th,table.measure td{white-space:nowrap!important;width:auto!important;max-width:none!important}
 .linkbtn{appearance:none;border:0;background:none;padding:0;font:inherit;color:var(--ink-2);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:640px){#seg{order:3}}
+@font-face{font-family:"Noto Nastaliq Urdu";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/noto-nastaliq-urdu-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFF}
+#sheet.urv th.w{width:20%}#sheet.urv th.f1,#sheet.urv th.f2{width:8%}#sheet.urv th.nn{width:15%}#sheet.urv th.en{width:12%}#sheet.urv th.ur{width:14%}#sheet.urv th.ex{width:23%}
+#urtg[hidden]{display:none!important}td.urdu span,.urin,th.ur{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif}td.urdu{text-align:right}td.urdu span{display:block;font-size:16px;line-height:2.3;color:#1f2a3d}th.ur{text-align:right;font-size:14px;letter-spacing:0;text-transform:none}.urin{display:block;margin-top:6px;text-align:right;font-size:15px;line-height:2.1;color:#1f2a3d}
 #nvpg[hidden]{display:none!important}#nvpg{flex-wrap:wrap;row-gap:2px}#nvpg button{min-width:30px;padding:3px 8px}@media (max-width:640px){#nvpg{order:3;max-width:100%}#nvpg button{padding:3px 6px;min-width:26px}}
 .gtgrid .gsub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gsub{display:block;margin-top:2px;font-size:12.5px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--sub)}
@@ -528,6 +531,7 @@ td.bed{font-size:14px;color:var(--text,#1c2433)}
           <button data-k="s" aria-pressed="false" title="Nur markierte Wörter"><span class="segstar">★</span><span class="segtxt"> Markiert</span></button>
         </div>
         <div class="seg pgsel" id="nvpg" role="group" aria-label="Seite im Arbeitsblatt" hidden></div>
+        <div class="seg urtg" id="urtg" role="group" aria-label="Urdu" hidden><button aria-pressed="true" title="Urdu-Bedeutung ein- oder ausblenden" lang="ur">اردو</button></div>
         <div class="seg speed" id="speed" role="group" aria-label="Audio-Tempo"><span class="sl" aria-hidden="true"><span class="spk spkicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>Audio</span><button data-r="0.95" aria-pressed="true">Normal</button><button data-r="0.7" aria-pressed="false">Langsam</button></div>
       </div>
     </div>
@@ -819,6 +823,8 @@ document.addEventListener("click", e => {
   const key = tr ? (tr.dataset.fo || (tr.querySelector(".famt") || {}).dataset?.fam) : null;
   [...FAMOPEN].forEach(k => { if(k !== key) setFam(k, false); });
 });
+let urOn = true; try { urOn = localStorage.getItem("wb-ur-"+LVL) !== "0"; } catch(e) {}
+const urCol = () => cur==="NV" && !q.trim() && urOn && DATA.some(d => d.ur);
 let nvPg = "all"; try { nvPg = localStorage.getItem("wb-nvpg-"+LVL) || "all"; } catch(e) {}
 const nvPage = d => { const n = nvNo(d); const p = NVP.find(x => n >= x[1] && n <= x[2]); return p ? String(p[0]) : "w"; };
 let NVNO = null; const nvNo = d => { if(!NVNO){ NVNO = new Map(); DATA.filter(x => x.c==="NV").sort((x,y) => (+x.o||0) - (+y.o||0)).forEach((x,n) => NVNO.set(x, n+1)); } return NVNO.get(d); };
@@ -831,7 +837,8 @@ function rowHTML0(d){
       ${d.c==="A" ? `<td class="form pzc${d.pz?"":" empty-cell"}" data-l="Partizip I / II">${d.pz ? `<span class="pzt">Partizip ${d.pzt}</span><span class="antw">${esc(d.pz)}</span>${spk(d.pz, "Partizip anhören")}<span class="ante">${esc(d.pze)}</span>` : ""}</td>` : `<td class="form${d.pt?"":" empty-cell"}" data-l="Präteritum">${form(d.pt)}</td>`}
       <td class="form${d.pp?"":" empty-cell"}" data-l="Partizip II">${form(d.pp)}</td>
       ${d.c==="A" ? `<td class="noun ant${d.an?"":" empty-cell"}" data-l="Gegenteil">${d.an ? `<span class="antw">${esc(d.an)}</span>${spk(d.an, "Gegenteil anhören")}<span class="ante">${esc(d.ae||"")}</span>` : (/^C1-/.test(d.old_c||"") ? "" : `<span class="syn no">kein gängiges Gegenteil</span>`)}</td>` : nvMode(d) ? `<td class="noun bed${d.sy||d.bd?"":" empty-cell"}" data-l="Bedeutung">${esc(d.sy||"")}${d.bd ? `<span class="desc">${esc(d.bd)}</span>` : ""}</td>` : `<td class="noun${d.n?"":" empty-cell"}" data-l="Nomen">${nounCol(d, kd)}</td>`}
-      <td class="gloss" data-l="Englisch">${esc(d.en)}${d.fx ? `<span class="desc fxd">${esc(d.fx)}</span>` : ""}${d.ds ? `<span class="desc">${esc(d.ds)}</span>` : ""}${d.q ? `<span class="qf" title="Frage und Antwort mit Pronomen">${esc(d.q).replace(/ · /g,"<br>")}</span>` : ""}${(d.c==="P"||d.c==="S") && OWN[vnorm(d.g)] && CH.includes(OWN[vnorm(d.g)].c) ? `<button class="jump" data-i="${OWN[vnorm(d.g)].i}">In deinem Wortschatz: ${label(OWN[vnorm(d.g)].c)} &rarr;</button>` : ""}</td>
+      <td class="gloss" data-l="Englisch">${esc(d.en)}${d.fx ? `<span class="desc fxd">${esc(d.fx)}</span>` : ""}${d.ds ? `<span class="desc">${esc(d.ds)}</span>` : ""}${d.ur && urOn && !urCol() ? `<span class="urin" lang="ur" dir="rtl">${esc(d.ur)}</span>` : ""}${d.q ? `<span class="qf" title="Frage und Antwort mit Pronomen">${esc(d.q).replace(/ · /g,"<br>")}</span>` : ""}${(d.c==="P"||d.c==="S") && OWN[vnorm(d.g)] && CH.includes(OWN[vnorm(d.g)].c) ? `<button class="jump" data-i="${OWN[vnorm(d.g)].i}">In deinem Wortschatz: ${label(OWN[vnorm(d.g)].c)} &rarr;</button>` : ""}</td>
+      ${urCol() && d.c==="NV" ? `<td class="urdu${d.ur?"":" empty-cell"}" data-l="اردو"><span lang="ur" dir="rtl">${esc(d.ur||"")}</span></td>` : urCol() ? `<td class="urdu empty-cell" data-l="اردو"></td>` : ""}
       <td class="sent${d.ex?"":" empty-cell"}" data-l="Beispiel">${d.ex ? `<div class="sentwrap"><span>${esc(d.ex)}</span>${spk(d.ex, "Satz anhören")}</div>` : form("")}${d.ex2 ? `<div class="sentwrap ex2"><span>${esc(d.ex2)}</span>${spk(d.ex2, "Satz anhören")}</div>` : ""}</td>
     </tr>`;
 }
@@ -861,14 +868,15 @@ function render(){ if(cur==="A") k = "all";
   if(NBC) ord = "t";
   $("#ord").style.display = (G || cur==="S" || cur==="G" || NBC) ? "none" : "";
   $("#seg").style.display = (G || cur==="G" || cur==="P" || (cur==="NV" && !q.trim())) ? "none" : "";
+  { const ub = $("#urtg"); ub.hidden = !(cur==="NV" && !q.trim() && DATA.some(d => d.ur)); ub.firstElementChild.setAttribute("aria-pressed", urOn); }
   { const pgb = $("#nvpg"); const on = cur==="NV" && !q.trim() && NVP.length > 0; pgb.hidden = !on;
     if(on && !pgb.childElementCount){ const last = DATA.filter(d => d.c==="NV").length; pgb.innerHTML = `<span class="sl">Seite</span><button data-p="all">Alle</button>` + NVP.map(x => `<button data-p="${x[0]}" title="Nr. ${x[1]} bis ${x[2]}">${x[0]}</button>`).join("") + (last > NVP[NVP.length-1][2] ? `<button data-p="w" title="Nr. ${NVP[NVP.length-1][2]+1} bis ${last}: Redemittel und Heft">Weitere</button>` : ""); }
     pgb.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.p === nvPg)); }
   { const ob = document.querySelectorAll("#ord button"); ob[1].textContent = cur==="P" ? "Präposition" : "My Notebook"; ob[0].textContent = cur==="P" ? "My Notebook" : "Sort by Topics"; ob[1].style.order = cur==="P" ? "" : "-1"; }
-  const hit = d => !(cur==="NV" && !s && nvPg!=="all" && d.c==="NV" && nvPage(d)!==nvPg) && (k==="all" || cur==="P" || (k==="p" ? !!d.px : k==="r" ? !!d.rf : k==="s" ? STARS.has(starKey(d)) : kind(d)===k)) && (!s || (d.g+" "+d.en+" "+(d.n||"")+" "+(d.ex||"")+" "+(d.sy||"")+" "+(d.nv||"")+" "+(d.ds||"")+" "+(d.px||"")+" "+(d.al||"")+" "+(d.an||"")+" "+(d.ae||"")).toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s));
-  const thead = `<thead><tr><th class="w">${cur==="A" && !s ? "Adjektiv" : (/^(R[234]|J1[0-3])$/.test(cur) && !s) ? "Redemittel" : "Vokabel · Präsens"}</th><th class="f1">${cur==="A" && !s ? "Partizip I / II" : "Präte&shy;ritum"}</th><th class="f2">Partizip II</th><th class="nn">${cur==="A" && !s ? "Gegenteil" : cur==="NV" && !s ? "Bedeutung" : "Nomen"}</th><th class="en">Eng&shy;lisch</th><th class="ex">Beispiel&shy;satz</th></tr></thead>`;
+  const hit = d => !(cur==="NV" && !s && nvPg!=="all" && d.c==="NV" && nvPage(d)!==nvPg) && (k==="all" || cur==="P" || (k==="p" ? !!d.px : k==="r" ? !!d.rf : k==="s" ? STARS.has(starKey(d)) : kind(d)===k)) && (!s || (d.g+" "+d.en+" "+(d.n||"")+" "+(d.ex||"")+" "+(d.sy||"")+" "+(d.nv||"")+" "+(d.ds||"")+" "+(d.px||"")+" "+(d.al||"")+" "+(d.an||"")+" "+(d.ae||"")+" "+(d.ur||"")).toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s));
+  const thead = `<thead><tr><th class="w">${cur==="A" && !s ? "Adjektiv" : (/^(R[234]|J1[0-3])$/.test(cur) && !s) ? "Redemittel" : "Vokabel · Präsens"}</th><th class="f1">${cur==="A" && !s ? "Partizip I / II" : "Präte&shy;ritum"}</th><th class="f2">Partizip II</th><th class="nn">${cur==="A" && !s ? "Gegenteil" : cur==="NV" && !s ? "Bedeutung" : "Nomen"}</th><th class="en">Eng&shy;lisch</th>${urCol() ? `<th class="ur" lang="ur" dir="rtl">اردو</th>` : ""}<th class="ex">Beispiel&shy;satz</th></tr></thead>`;
   if(G){
-    const hitS = d => (d.g+" "+d.en+" "+(d.n||"")+" "+(d.ex||"")+" "+(d.sy||"")+" "+(d.nv||"")+" "+(d.ds||"")+" "+(d.px||"")+" "+(d.al||"")+" "+(d.an||"")+" "+(d.ae||"")).toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s);
+    const hitS = d => (d.g+" "+d.en+" "+(d.n||"")+" "+(d.ex||"")+" "+(d.sy||"")+" "+(d.nv||"")+" "+(d.ds||"")+" "+(d.px||"")+" "+(d.al||"")+" "+(d.an||"")+" "+(d.ae||"")+" "+(d.ur||"")).toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s);
     const rows = DATA.filter(hitS);
     const ghits = GIDX.map(g => { const sn = g.parts.filter(x => x.toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s)); const inT = g.t.toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s); return (sn.length || inT) ? {g, sn} : null; }).filter(Boolean)
       .sort((a,b) => (b.g.t.toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s)) - (a.g.t.toLowerCase().replace(/[äöü]/g,c=>({ä:"a",ö:"o",ü:"u"})[c]).includes(s)) || b.sn.length - a.sn.length);
@@ -988,6 +996,7 @@ document.addEventListener("click", e => { const b = e.target.closest(".knav [dat
 document.addEventListener("change", e => { if(e.target.id !== "asel") return; adjT = e.target.value; try{ localStorage.setItem("wb-b1adj", adjT); }catch(err){} render(); });
 document.addEventListener("change", e => { if(e.target.id !== "ksel") return; cur = e.target.value; try{history.replaceState(null,"","#k"+cur)}catch(err){} render(); });
 $("#tabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if(!b) return; if(TTS) speechSynthesis.cancel(); playing = null; cur = b.dataset.c; q = ""; $("#q").value = ""; try{history.replaceState(null,"","#k"+cur)}catch(err){} render(); window.scrollTo({top:0}); });
+$("#urtg").addEventListener("click", () => { urOn = !urOn; try { localStorage.setItem("wb-ur-"+LVL, urOn ? "1" : "0"); } catch(err) {} render(); });
 $("#nvpg").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; nvPg = b.dataset.p; try { localStorage.setItem("wb-nvpg-"+LVL, nvPg); } catch(err) {} render(); });
 $("#seg").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; k = b.dataset.k; render(); });
 $("#q").addEventListener("input", e => { q = e.target.value; render(); });
@@ -996,13 +1005,14 @@ $("#q").addEventListener("input", e => { q = e.target.value; render(); });
 // Widths are measured on screen (getBoundingClientRect), so the font-size zoom does not distort dragging.
 let colW = null;
 try { localStorage.removeItem("wb-cols"); } catch(e) {} // old widths could be broken (saved while the verb columns were hidden): start fresh
-const colKey = () => "wb-colw" + ($("#sheet").classList.contains("nof") ? "-nof" : "");
+const colKey = () => "wb-colw" + ($("#sheet").classList.contains("nof") ? "-nof" : "") + (urCol() ? "-ur" : "");
 const visTh = () => [...document.querySelectorAll("#sheet thead th")].filter(t => !t.closest(".measure") && getComputedStyle(t).display !== "none");
 const loadW = () => { try { return JSON.parse(localStorage.getItem(colKey())); } catch(e) { return null; } };
 const saveW = w => { try { localStorage.setItem(colKey(), JSON.stringify(w.map(x => Math.round(x * 100) / 100))); } catch(e) {} };
 const setW = (ths, w) => ths.forEach((t, k) => t.style.width = w[k] + "%");
 const curW = ths => { const tw = ths[0].closest("table").getBoundingClientRect().width; return [tw, ths.map(t => t.getBoundingClientRect().width / tw * 100)]; };
 function applyCols(){
+  $("#sheet").classList.toggle("urv", urCol());
   { const sh = $("#sheet"), f = sh.querySelectorAll("td.form"); sh.classList.toggle("nof", f.length > 0 && !sh.querySelector("td.form:not(.empty-cell)")); } // no verb forms in this view: hide Präteritum and Partizip II
   document.querySelectorAll("#sheet thead th").forEach(t => { t.style.width = ""; const r = t.querySelector(".rz"); if(r) r.remove(); });
   const ths = visTh(); if(!ths.length) return;
